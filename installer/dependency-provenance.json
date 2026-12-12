@@ -1,0 +1,1835 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-12",
+  "scope": "Wonderkid Connector v0.1.11 for Windows. The inventory describes this release only.",
+  "technicalPolicy": {
+    "knownGameDerivedDistributionAllowed": false,
+    "sourceLicenseDoesNotGrantProcessedDataRights": true,
+    "purpose": "Exact provenance for embedded core files. Final public artifact validation and release authorization are separate.",
+    "finalArtifactApprovalIsSeparate": true
+  },
+  "components": [
+    {
+      "id": "node-runtime",
+      "name": "Node.js",
+      "version": "v24.22.1",
+      "sourceUrl": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-win-x64.zip",
+      "sourceCommit": null,
+      "license": "MIT and retained bundled third-party notices",
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "None to upstream runtime/code bytes unless separately recorded.",
+      "distributablePaths": [
+        "runtime/node/node.exe",
+        "runtime/node/LICENSE"
+      ],
+      "artifacts": [
+        {
+          "version": "v24.22.1",
+          "url": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-win-x64.zip",
+          "sha256": "d2046d28c2c3dcd211ac5145c0bf30e2047ef9dfb306693c8c6e2eccd8b95fa5",
+          "executableSha256": "d702daa815eabbff763c7d3808e235cf031cf2ca70211b56847bc72f51e240e5",
+          "signer": "OpenJS Foundation",
+          "distribution": "embedded",
+          "archive": true
+        }
+      ],
+      "sourceArchiveMembers": [
+        {
+          "member": "node-v24.22.1-win-x64/LICENSE",
+          "path": "runtime/node/LICENSE",
+          "bytes": 160555,
+          "sha256": "ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9"
+        },
+        {
+          "member": "node-v24.22.1-win-x64/node.exe",
+          "path": "runtime/node/node.exe",
+          "bytes": 93915464,
+          "sha256": "d702daa815eabbff763c7d3808e235cf031cf2ca70211b56847bc72f51e240e5"
+        }
+      ],
+      "noticePaths": [
+        "runtime/node/LICENSE"
+      ],
+      "verification": {
+        "status": "observed",
+        "limitations": []
+      },
+      "sourceChain": {
+        "status": "documented",
+        "evidence": []
+      },
+      "distributionPolicy": {
+        "embeddedAllowed": true,
+        "mirrorOrRepackageApproved": false,
+        "optionalUpstreamDownloadAllowed": false,
+        "commercialReleaseGate": null
+      },
+      "distributionRightsBasis": "Official Node.js runtime redistribution terms and full LICENSE retained; only exact archive members are admitted."
+    },
+    {
+      "id": "python-runtime",
+      "name": "CPython embedded runtime",
+      "version": "3.12.10",
+      "sourceUrl": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+      "sourceCommit": null,
+      "license": "Python-2.0 and retained bundled third-party notices",
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "python312._pth is replaced with the application module search paths; executable/library bytes are unchanged.",
+      "distributablePaths": [
+        "runtime/python/* (exact sourceArchiveMembers only)"
+      ],
+      "artifacts": [
+        {
+          "filename": "python-3.12.10-embed-amd64.zip",
+          "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+          "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
+          "distribution": "embedded",
+          "archive": true
+        }
+      ],
+      "sourceArchiveMembers": [
+        {
+          "member": "python.exe",
+          "path": "runtime/python/python.exe",
+          "bytes": 104952,
+          "sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a"
+        },
+        {
+          "member": "pythonw.exe",
+          "path": "runtime/python/pythonw.exe",
+          "bytes": 104304,
+          "sha256": "d72294fb338bc2fc8896d25a7395a4db466425427e1559e77185d5135a830681"
+        },
+        {
+          "member": "python312.dll",
+          "path": "runtime/python/python312.dll",
+          "bytes": 6945272,
+          "sha256": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120"
+        },
+        {
+          "member": "python3.dll",
+          "path": "runtime/python/python3.dll",
+          "bytes": 70376,
+          "sha256": "fb975a606e7fbf74f64260e3f60c3490b4f74a183c0926fd6ed1ac4c52ac7b1c"
+        },
+        {
+          "member": "vcruntime140.dll",
+          "path": "runtime/python/vcruntime140.dll",
+          "bytes": 120400,
+          "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+        },
+        {
+          "member": "vcruntime140_1.dll",
+          "path": "runtime/python/vcruntime140_1.dll",
+          "bytes": 49776,
+          "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
+        },
+        {
+          "member": "LICENSE.txt",
+          "path": "runtime/python/LICENSE.txt",
+          "bytes": 36874,
+          "sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+        },
+        {
+          "member": "pyexpat.pyd",
+          "path": "runtime/python/pyexpat.pyd",
+          "bytes": 205304,
+          "sha256": "d615e193d1affcdbfe504e90d3621cbdcff94bf72b79d899126534507fd6d27a"
+        },
+        {
+          "member": "select.pyd",
+          "path": "runtime/python/select.pyd",
+          "bytes": 33136,
+          "sha256": "d4d7181b11db0bd22a6cd5cda6f8583d1f5c77615fd0a6ca33350619d6e0438a"
+        },
+        {
+          "member": "unicodedata.pyd",
+          "path": "runtime/python/unicodedata.pyd",
+          "bytes": 1140592,
+          "sha256": "208ee1cd3cbad0828433ca7246b05be2b1ff5569983d27d296c0b38888585488"
+        },
+        {
+          "member": "winsound.pyd",
+          "path": "runtime/python/winsound.pyd",
+          "bytes": 31736,
+          "sha256": "100e8d676777603c7258daf9b2f23ef001f09f1596d8708de359326fff72bddd"
+        },
+        {
+          "member": "_asyncio.pyd",
+          "path": "runtime/python/_asyncio.pyd",
+          "bytes": 74096,
+          "sha256": "c77de90cad749087a0c5dc5e19d78d24f6ef44e7e5ac19b8420cfc0cea62395d"
+        },
+        {
+          "member": "_bz2.pyd",
+          "path": "runtime/python/_bz2.pyd",
+          "bytes": 86896,
+          "sha256": "65f610646d10d5babea080e060d244b546ec52c54012e5e937dc72dcc2e2e7bc"
+        },
+        {
+          "member": "_ctypes.pyd",
+          "path": "runtime/python/_ctypes.pyd",
+          "bytes": 127480,
+          "sha256": "0e56107a891100535f2da79d85a5ae65ff1227b4765bd108f8593ac1a1110d81"
+        },
+        {
+          "member": "_decimal.pyd",
+          "path": "runtime/python/_decimal.pyd",
+          "bytes": 262000,
+          "sha256": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d"
+        },
+        {
+          "member": "_elementtree.pyd",
+          "path": "runtime/python/_elementtree.pyd",
+          "bytes": 135160,
+          "sha256": "5009a9a53c03ef8387443b5cf6ce08e5c3a79727466a0b931c5bbca915bf89ca"
+        },
+        {
+          "member": "_hashlib.pyd",
+          "path": "runtime/python/_hashlib.pyd",
+          "bytes": 68976,
+          "sha256": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba"
+        },
+        {
+          "member": "_lzma.pyd",
+          "path": "runtime/python/_lzma.pyd",
+          "bytes": 161136,
+          "sha256": "e3deecc1f59a3b811c608861decd84de1e8df8bafd5e2b39188861318c5a38cf"
+        },
+        {
+          "member": "_msi.pyd",
+          "path": "runtime/python/_msi.pyd",
+          "bytes": 46584,
+          "sha256": "b49332bae154ebdd8c3d5e7ddfdde336d9c47f91ba028dc67bafb2420b3dbb5c"
+        },
+        {
+          "member": "_multiprocessing.pyd",
+          "path": "runtime/python/_multiprocessing.pyd",
+          "bytes": 37368,
+          "sha256": "2c636df7059cb0dd7e978dd735c7c5c8ddb09cf94754cf9e232296b96c5c545a"
+        },
+        {
+          "member": "_overlapped.pyd",
+          "path": "runtime/python/_overlapped.pyd",
+          "bytes": 57336,
+          "sha256": "662126ff80c3a1b4cedf74074029c12ae4743e6d3b37376e39ac70aacb7d4d3c"
+        },
+        {
+          "member": "_queue.pyd",
+          "path": "runtime/python/_queue.pyd",
+          "bytes": 33784,
+          "sha256": "48e76e0ad63f6932b4a77b5819f41c1e7595636ca8d9e824f0943a14b8bb5035"
+        },
+        {
+          "member": "_socket.pyd",
+          "path": "runtime/python/_socket.pyd",
+          "bytes": 85496,
+          "sha256": "3efa4636cf9e350856f6927d67a4c2564bf9bd2758a00bbf17d3aece5b60016d"
+        },
+        {
+          "member": "_sqlite3.pyd",
+          "path": "runtime/python/_sqlite3.pyd",
+          "bytes": 126184,
+          "sha256": "64b51df2805c58b023a875e8ae3be7ac7f61ef664f32ca6c90f6315da47ef0bc"
+        },
+        {
+          "member": "_ssl.pyd",
+          "path": "runtime/python/_ssl.pyd",
+          "bytes": 179432,
+          "sha256": "0bc527d2dbc50009f43b2ed5d5982c4f63f4b647647ffa9eda612dcda80f6040"
+        },
+        {
+          "member": "_uuid.pyd",
+          "path": "runtime/python/_uuid.pyd",
+          "bytes": 27128,
+          "sha256": "acce4f281d7ffb2dec0997527faf25b1df62ad7bd3032c568ddcf65c90edc867"
+        },
+        {
+          "member": "_wmi.pyd",
+          "path": "runtime/python/_wmi.pyd",
+          "bytes": 40304,
+          "sha256": "a980f1e7a29842bd946863fc2693fbeb555a9dc0f9e1630dfed9a2fcdef3ece2"
+        },
+        {
+          "member": "_zoneinfo.pyd",
+          "path": "runtime/python/_zoneinfo.pyd",
+          "bytes": 49656,
+          "sha256": "76f1439cda82ab6976df6ba505c4079444703f6d44d8b0259ce59c0ff4279fb4"
+        },
+        {
+          "member": "libcrypto-3.dll",
+          "path": "runtime/python/libcrypto-3.dll",
+          "bytes": 5231472,
+          "sha256": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7"
+        },
+        {
+          "member": "libffi-8.dll",
+          "path": "runtime/python/libffi-8.dll",
+          "bytes": 39696,
+          "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+        },
+        {
+          "member": "libssl-3.dll",
+          "path": "runtime/python/libssl-3.dll",
+          "bytes": 794992,
+          "sha256": "007142039f04d04e0ed607bda53de095e5bc6a8a10d26ecedde94ea7d2d7eefe"
+        },
+        {
+          "member": "sqlite3.dll",
+          "path": "runtime/python/sqlite3.dll",
+          "bytes": 1583608,
+          "sha256": "8daa45684bf6688fca28d956b2e8942f2fa98f656675ce68e6d61dd869848a7a"
+        },
+        {
+          "member": "python312.zip",
+          "path": "runtime/python/python312.zip",
+          "bytes": 3835482,
+          "sha256": "fb131c0ef7e35cc5250a74c8cd18744bf4115fb8163710711f3758d7df3d1f88"
+        },
+        {
+          "member": "python.cat",
+          "path": "runtime/python/python.cat",
+          "bytes": 574231,
+          "sha256": "5d85439736ae088d9680b391e2bca55ca7e9cc5b41a12ebe8e2f554506c7e72e"
+        }
+      ],
+      "noticePaths": [
+        "runtime/python/LICENSE.txt"
+      ],
+      "verification": {
+        "status": "observed",
+        "limitations": []
+      },
+      "sourceChain": {
+        "status": "documented",
+        "evidence": []
+      },
+      "distributionPolicy": {
+        "embeddedAllowed": true,
+        "mirrorOrRepackageApproved": false,
+        "optionalUpstreamDownloadAllowed": false,
+        "commercialReleaseGate": null
+      },
+      "distributionRightsBasis": "Official embedded distribution with LICENSE.txt retained. Application python312._pth is a separately recorded configuration change, not an unmodified upstream member."
+    },
+    {
+      "id": "pillow-runtime",
+      "name": "Pillow",
+      "version": "13.0.0",
+      "sourceUrl": "https://github.com/python-pillow/Pillow/tree/293218ad059d994baf1777d882911bed6a49704a",
+      "sourceCommit": "293218ad059d994baf1777d882911bed6a49704a",
+      "license": "MIT-CMU and complete bundled third-party notices",
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "None to upstream runtime/code bytes unless separately recorded.",
+      "distributablePaths": [
+        "runtime/python/ui-packages/PIL/AvifImagePlugin.py",
+        "runtime/python/ui-packages/PIL/BdfFontFile.py",
+        "runtime/python/ui-packages/PIL/BlpImagePlugin.py",
+        "runtime/python/ui-packages/PIL/BmpImagePlugin.py",
+        "runtime/python/ui-packages/PIL/BufrStubImagePlugin.py",
+        "runtime/python/ui-packages/PIL/ContainerIO.py",
+        "runtime/python/ui-packages/PIL/CurImagePlugin.py",
+        "runtime/python/ui-packages/PIL/DcxImagePlugin.py",
+        "runtime/python/ui-packages/PIL/DdsImagePlugin.py",
+        "runtime/python/ui-packages/PIL/EpsImagePlugin.py",
+        "runtime/python/ui-packages/PIL/ExifTags.py",
+        "runtime/python/ui-packages/PIL/FitsImagePlugin.py",
+        "runtime/python/ui-packages/PIL/FliImagePlugin.py",
+        "runtime/python/ui-packages/PIL/FontFile.py",
+        "runtime/python/ui-packages/PIL/FpxImagePlugin.py",
+        "runtime/python/ui-packages/PIL/FtexImagePlugin.py",
+        "runtime/python/ui-packages/PIL/GbrImagePlugin.py",
+        "runtime/python/ui-packages/PIL/GdImageFile.py",
+        "runtime/python/ui-packages/PIL/GifImagePlugin.py",
+        "runtime/python/ui-packages/PIL/GimpGradientFile.py",
+        "runtime/python/ui-packages/PIL/GimpPaletteFile.py",
+        "runtime/python/ui-packages/PIL/GribStubImagePlugin.py",
+        "runtime/python/ui-packages/PIL/Hdf5StubImagePlugin.py",
+        "runtime/python/ui-packages/PIL/IcnsImagePlugin.py",
+        "runtime/python/ui-packages/PIL/IcoImagePlugin.py",
+        "runtime/python/ui-packages/PIL/ImImagePlugin.py",
+        "runtime/python/ui-packages/PIL/Image.py",
+        "runtime/python/ui-packages/PIL/ImageChops.py",
+        "runtime/python/ui-packages/PIL/ImageCms.py",
+        "runtime/python/ui-packages/PIL/ImageColor.py",
+        "runtime/python/ui-packages/PIL/ImageDraw.py",
+        "runtime/python/ui-packages/PIL/ImageDraw2.py",
+        "runtime/python/ui-packages/PIL/ImageEnhance.py",
+        "runtime/python/ui-packages/PIL/ImageFile.py",
+        "runtime/python/ui-packages/PIL/ImageFilter.py",
+        "runtime/python/ui-packages/PIL/ImageFont.py",
+        "runtime/python/ui-packages/PIL/ImageGrab.py",
+        "runtime/python/ui-packages/PIL/ImageMath.py",
+        "runtime/python/ui-packages/PIL/ImageMode.py",
+        "runtime/python/ui-packages/PIL/ImageMorph.py",
+        "runtime/python/ui-packages/PIL/ImageOps.py",
+        "runtime/python/ui-packages/PIL/ImagePalette.py",
+        "runtime/python/ui-packages/PIL/ImagePath.py",
+        "runtime/python/ui-packages/PIL/ImageQt.py",
+        "runtime/python/ui-packages/PIL/ImageSequence.py",
+        "runtime/python/ui-packages/PIL/ImageShow.py",
+        "runtime/python/ui-packages/PIL/ImageStat.py",
+        "runtime/python/ui-packages/PIL/ImageText.py",
+        "runtime/python/ui-packages/PIL/ImageTk.py",
+        "runtime/python/ui-packages/PIL/ImageTransform.py",
+        "runtime/python/ui-packages/PIL/ImageWin.py",
+        "runtime/python/ui-packages/PIL/ImtImagePlugin.py",
+        "runtime/python/ui-packages/PIL/IptcImagePlugin.py",
+        "runtime/python/ui-packages/PIL/Jpeg2KImagePlugin.py",
+        "runtime/python/ui-packages/PIL/JpegImagePlugin.py",
+        "runtime/python/ui-packages/PIL/JpegPresets.py",
+        "runtime/python/ui-packages/PIL/McIdasImagePlugin.py",
+        "runtime/python/ui-packages/PIL/MicImagePlugin.py",
+        "runtime/python/ui-packages/PIL/MpegImagePlugin.py",
+        "runtime/python/ui-packages/PIL/MpoImagePlugin.py",
+        "runtime/python/ui-packages/PIL/MspImagePlugin.py",
+        "runtime/python/ui-packages/PIL/PSDraw.py",
+        "runtime/python/ui-packages/PIL/PaletteFile.py",
+        "runtime/python/ui-packages/PIL/PalmImagePlugin.py",
+        "runtime/python/ui-packages/PIL/PcdImagePlugin.py",
+        "runtime/python/ui-packages/PIL/PcfFontFile.py",
+        "runtime/python/ui-packages/PIL/PcxImagePlugin.py",
+        "runtime/python/ui-packages/PIL/PdfImagePlugin.py",
+        "runtime/python/ui-packages/PIL/PdfParser.py",
+        "runtime/python/ui-packages/PIL/PixarImagePlugin.py",
+        "runtime/python/ui-packages/PIL/PngImagePlugin.py",
+        "runtime/python/ui-packages/PIL/PpmImagePlugin.py",
+        "runtime/python/ui-packages/PIL/PsdImagePlugin.py",
+        "runtime/python/ui-packages/PIL/QoiImagePlugin.py",
+        "runtime/python/ui-packages/PIL/SgiImagePlugin.py",
+        "runtime/python/ui-packages/PIL/SpiderImagePlugin.py",
+        "runtime/python/ui-packages/PIL/SunImagePlugin.py",
+        "runtime/python/ui-packages/PIL/TarIO.py",
+        "runtime/python/ui-packages/PIL/TgaImagePlugin.py",
+        "runtime/python/ui-packages/PIL/TiffImagePlugin.py",
+        "runtime/python/ui-packages/PIL/TiffTags.py",
+        "runtime/python/ui-packages/PIL/WalImageFile.py",
+        "runtime/python/ui-packages/PIL/WebPImagePlugin.py",
+        "runtime/python/ui-packages/PIL/WmfImagePlugin.py",
+        "runtime/python/ui-packages/PIL/XVThumbImagePlugin.py",
+        "runtime/python/ui-packages/PIL/XbmImagePlugin.py",
+        "runtime/python/ui-packages/PIL/XpmImagePlugin.py",
+        "runtime/python/ui-packages/PIL/__init__.py",
+        "runtime/python/ui-packages/PIL/__main__.py",
+        "runtime/python/ui-packages/PIL/_avif.cp312-win_amd64.pyd",
+        "runtime/python/ui-packages/PIL/_avif.pyi",
+        "runtime/python/ui-packages/PIL/_binary.py",
+        "runtime/python/ui-packages/PIL/_deprecate.py",
+        "runtime/python/ui-packages/PIL/_imaging.cp312-win_amd64.pyd",
+        "runtime/python/ui-packages/PIL/_imaging.pyi",
+        "runtime/python/ui-packages/PIL/_imagingcms.cp312-win_amd64.pyd",
+        "runtime/python/ui-packages/PIL/_imagingcms.pyi",
+        "runtime/python/ui-packages/PIL/_imagingft.cp312-win_amd64.pyd",
+        "runtime/python/ui-packages/PIL/_imagingft.pyi",
+        "runtime/python/ui-packages/PIL/_imagingmath.cp312-win_amd64.pyd",
+        "runtime/python/ui-packages/PIL/_imagingmath.pyi",
+        "runtime/python/ui-packages/PIL/_imagingmorph.cp312-win_amd64.pyd",
+        "runtime/python/ui-packages/PIL/_imagingmorph.pyi",
+        "runtime/python/ui-packages/PIL/_imagingtk.cp312-win_amd64.pyd",
+        "runtime/python/ui-packages/PIL/_imagingtk.pyi",
+        "runtime/python/ui-packages/PIL/_tkinter_finder.py",
+        "runtime/python/ui-packages/PIL/_typing.py",
+        "runtime/python/ui-packages/PIL/_util.py",
+        "runtime/python/ui-packages/PIL/_version.py",
+        "runtime/python/ui-packages/PIL/_webp.cp312-win_amd64.pyd",
+        "runtime/python/ui-packages/PIL/_webp.pyi",
+        "runtime/python/ui-packages/PIL/features.py",
+        "runtime/python/ui-packages/PIL/py.typed",
+        "runtime/python/ui-packages/PIL/report.py",
+        "runtime/python/ui-packages/pillow-13.0.0.dist-info/licenses/LICENSE",
+        "runtime/python/ui-packages/pillow-13.0.0.dist-info/METADATA",
+        "runtime/python/ui-packages/pillow-13.0.0.dist-info/WHEEL",
+        "runtime/python/ui-packages/pillow-13.0.0.dist-info/top_level.txt",
+        "runtime/python/ui-packages/pillow-13.0.0.dist-info/RECORD",
+        "runtime/python/ui-packages/pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json"
+      ],
+      "artifacts": [
+        {
+          "filename": "pillow-13.0.0-cp312-cp312-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl",
+          "sha256": "ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b",
+          "bytes": 7272166,
+          "distribution": "embedded",
+          "archive": true
+        }
+      ],
+      "sourceArchiveMembers": [
+        {
+          "member": "PIL/AvifImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/AvifImagePlugin.py",
+          "bytes": 9718,
+          "sha256": "d64fe66e4ff27d628780faadd129f664d0e713d65a6bdcf4f946bd422d87d6ad"
+        },
+        {
+          "member": "PIL/BdfFontFile.py",
+          "path": "runtime/python/ui-packages/PIL/BdfFontFile.py",
+          "bytes": 3382,
+          "sha256": "68909057709d4a55dfbffed11595a4a3dfd074c24361b388a686d40c1867ba82"
+        },
+        {
+          "member": "PIL/BlpImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/BlpImagePlugin.py",
+          "bytes": 17032,
+          "sha256": "ba361f6039637e1136020155f042002882835ad3402084c9e027d6c063de1af8"
+        },
+        {
+          "member": "PIL/BmpImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/BmpImagePlugin.py",
+          "bytes": 20917,
+          "sha256": "cd3d30275991e278244b490db80c751342c5e555131204fb428b3875e54bc118"
+        },
+        {
+          "member": "PIL/BufrStubImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/BufrStubImagePlugin.py",
+          "bytes": 1745,
+          "sha256": "c8f042b828044ba702b1840d0093ed746b4f4db8d481e2576cba22a30fa18f1f"
+        },
+        {
+          "member": "PIL/ContainerIO.py",
+          "path": "runtime/python/ui-packages/PIL/ContainerIO.py",
+          "bytes": 4824,
+          "sha256": "bb8bb2fd765e650e4363c66a90c69ba10e92a4f44318ec075dad7bd222db8479"
+        },
+        {
+          "member": "PIL/CurImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/CurImagePlugin.py",
+          "bytes": 2852,
+          "sha256": "992c71d697e796375883d1a0261b3438f88844f54bea5e5c8d6167bbf8726590"
+        },
+        {
+          "member": "PIL/DcxImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/DcxImagePlugin.py",
+          "bytes": 2406,
+          "sha256": "0938ea04cb87adaced56786ee2239e5a4c875376838140a0c146d0790a777636"
+        },
+        {
+          "member": "PIL/DdsImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/DdsImagePlugin.py",
+          "bytes": 19819,
+          "sha256": "a03adf884e427d56e0f05638c11fa29cc84fe8ba72e6e3eee3de1b47d6e716ae"
+        },
+        {
+          "member": "PIL/EpsImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/EpsImagePlugin.py",
+          "bytes": 17627,
+          "sha256": "678faa7c7b712bfdf9c7b6536906ced6c66ab8c7a30374d85ca33030cd9730cc"
+        },
+        {
+          "member": "PIL/ExifTags.py",
+          "path": "runtime/python/ui-packages/PIL/ExifTags.py",
+          "bytes": 10301,
+          "sha256": "8a2248027fbdd9877ee789de6bf8b15e6df5eecc13b30f0f0637a46894ca0794"
+        },
+        {
+          "member": "PIL/FitsImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/FitsImagePlugin.py",
+          "bytes": 5536,
+          "sha256": "3b116af52aad541376f2125ef93785832dc7bb36fb67e815a85cc917d6abf317"
+        },
+        {
+          "member": "PIL/FliImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/FliImagePlugin.py",
+          "bytes": 5358,
+          "sha256": "62ee542fd7c0c79c567b933299c316676bdbd059697a84c004f88debc65f6c17"
+        },
+        {
+          "member": "PIL/FontFile.py",
+          "path": "runtime/python/ui-packages/PIL/FontFile.py",
+          "bytes": 4486,
+          "sha256": "58bf3a4021a8667f50c6cbc7974f7a14794b5bb4c26ba9a91a6e1855a00a8b63"
+        },
+        {
+          "member": "PIL/FpxImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/FpxImagePlugin.py",
+          "bytes": 7762,
+          "sha256": "a85c06b977caa670404b998193d75c7bfbcecec266e9a634095fdc1350289a09"
+        },
+        {
+          "member": "PIL/FtexImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/FtexImagePlugin.py",
+          "bytes": 3832,
+          "sha256": "0e8d7591b3a8b44352652b0f1e0d0aa49a6b21618a87345ef29450055e26ef7e"
+        },
+        {
+          "member": "PIL/GbrImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/GbrImagePlugin.py",
+          "bytes": 3166,
+          "sha256": "8de0ccf95823b05c8e8b04ecb84539938de70f61a85c30f58323af5710367981"
+        },
+        {
+          "member": "PIL/GdImageFile.py",
+          "path": "runtime/python/ui-packages/PIL/GdImageFile.py",
+          "bytes": 3041,
+          "sha256": "dd9031c22d100698bd9e9a0be41d86f0720eb512241c83c70ee6be3c77315c2c"
+        },
+        {
+          "member": "PIL/GifImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/GifImagePlugin.py",
+          "bytes": 40756,
+          "sha256": "041d5e36d20d6312f93e0a1c37ede1b23b253a0d68b0931df8b68a708596068c"
+        },
+        {
+          "member": "PIL/GimpGradientFile.py",
+          "path": "runtime/python/ui-packages/PIL/GimpGradientFile.py",
+          "bytes": 4183,
+          "sha256": "1e40e531e47d151f2f894dbd73f5b77a70803a6833e6bcc614e82cc6ef0dfe2f"
+        },
+        {
+          "member": "PIL/GimpPaletteFile.py",
+          "path": "runtime/python/ui-packages/PIL/GimpPaletteFile.py",
+          "bytes": 1965,
+          "sha256": "11ed314ce1879a6d15375338a7c175cd3b44292d6e5819987c4b1ca6392b01dd"
+        },
+        {
+          "member": "PIL/GribStubImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/GribStubImagePlugin.py",
+          "bytes": 1774,
+          "sha256": "ab11a4fb573e6407003cd220b03728c181ff8e94ee35adaa3b0194b170953a4d"
+        },
+        {
+          "member": "PIL/Hdf5StubImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/Hdf5StubImagePlugin.py",
+          "bytes": 1756,
+          "sha256": "25535b5b9b989001957216e4483096ca67ac0b646e65457f586d79d001db49b9"
+        },
+        {
+          "member": "PIL/IcnsImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/IcnsImagePlugin.py",
+          "bytes": 12885,
+          "sha256": "e6ca44bcfd36458185869db3941a79e96f64f79a16f2bbdd4612a92ed3bbe0bb"
+        },
+        {
+          "member": "PIL/IcoImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/IcoImagePlugin.py",
+          "bytes": 14235,
+          "sha256": "8e929e093d1f1c9925bdf0cf7bed986a94565ccf8bc14577315d4fb6284c973b"
+        },
+        {
+          "member": "PIL/ImImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/ImImagePlugin.py",
+          "bytes": 12233,
+          "sha256": "87ae476922b90329669da7a8f754e3d57480d69e0beb24641fa56a18a40395a2"
+        },
+        {
+          "member": "PIL/Image.py",
+          "path": "runtime/python/ui-packages/PIL/Image.py",
+          "bytes": 158236,
+          "sha256": "6646cf8a0aa91c440293112934d0e0802cd90c207a07137281a1926c3465e23f"
+        },
+        {
+          "member": "PIL/ImageChops.py",
+          "path": "runtime/python/ui-packages/PIL/ImageChops.py",
+          "bytes": 7355,
+          "sha256": "aa3f9d10bf3fa3323cbb36658e5553123da84dc7352821af075ba058c6f4ce72"
+        },
+        {
+          "member": "PIL/ImageCms.py",
+          "path": "runtime/python/ui-packages/PIL/ImageCms.py",
+          "bytes": 41232,
+          "sha256": "7da688dee7037961d3c346ef55a8dfec3a6d787b2c9093e9e6d34a2553a1f702"
+        },
+        {
+          "member": "PIL/ImageColor.py",
+          "path": "runtime/python/ui-packages/PIL/ImageColor.py",
+          "bytes": 9809,
+          "sha256": "96100944dee28c2b8b69ef70a26fe056e58550bb4f664d0d466e2382ed2b3a19"
+        },
+        {
+          "member": "PIL/ImageDraw.py",
+          "path": "runtime/python/ui-packages/PIL/ImageDraw.py",
+          "bytes": 36410,
+          "sha256": "01294915e47335edd158415c45c492d54bcef767b4dd51a21d576d9404461000"
+        },
+        {
+          "member": "PIL/ImageDraw2.py",
+          "path": "runtime/python/ui-packages/PIL/ImageDraw2.py",
+          "bytes": 7584,
+          "sha256": "9ecda8290d6bd903d610a1cfab92d73b549665e8bb19e93cf226fdff76a79f56"
+        },
+        {
+          "member": "PIL/ImageEnhance.py",
+          "path": "runtime/python/ui-packages/PIL/ImageEnhance.py",
+          "bytes": 3694,
+          "sha256": "9c6ec5314220bc03833fb234df6143d728431daf9b79e77ea0336850000d3e7b"
+        },
+        {
+          "member": "PIL/ImageFile.py",
+          "path": "runtime/python/ui-packages/PIL/ImageFile.py",
+          "bytes": 31184,
+          "sha256": "3de270f19469348052ec2f4937fd6f4cdd487ee998c15590a13fbb2b2032399c"
+        },
+        {
+          "member": "PIL/ImageFilter.py",
+          "path": "runtime/python/ui-packages/PIL/ImageFilter.py",
+          "bytes": 19533,
+          "sha256": "36c87a7656c2324b6b675eb82b0718e85d0a983abf35d713b8c1913d2489e0af"
+        },
+        {
+          "member": "PIL/ImageFont.py",
+          "path": "runtime/python/ui-packages/PIL/ImageFont.py",
+          "bytes": 65235,
+          "sha256": "0b8494851d5cd92126e88903fafdd505f163f4f454d72a1dacba0d141a4b123a"
+        },
+        {
+          "member": "PIL/ImageGrab.py",
+          "path": "runtime/python/ui-packages/PIL/ImageGrab.py",
+          "bytes": 8325,
+          "sha256": "086bfd888d5a4d3a64d4d9a21cea42ee1e408cb115cfbef0d79c03ddd2fbd70b"
+        },
+        {
+          "member": "PIL/ImageMath.py",
+          "path": "runtime/python/ui-packages/PIL/ImageMath.py",
+          "bytes": 10652,
+          "sha256": "934bf61017576ce1f7f5ff914314a9951a831c3590b683a0f8e17354ea79ff4e"
+        },
+        {
+          "member": "PIL/ImageMode.py",
+          "path": "runtime/python/ui-packages/PIL/ImageMode.py",
+          "bytes": 2480,
+          "sha256": "d6298e37f99ea7fdb5ed1996741d2bbc55c1c9b8c5e2e06da6aabaac90bd7049"
+        },
+        {
+          "member": "PIL/ImageMorph.py",
+          "path": "runtime/python/ui-packages/PIL/ImageMorph.py",
+          "bytes": 10702,
+          "sha256": "93b5d16d19caecb69e8124ba690c40e829e6ffcf8acee9bc09464469b00bbe7e"
+        },
+        {
+          "member": "PIL/ImageOps.py",
+          "path": "runtime/python/ui-packages/PIL/ImageOps.py",
+          "bytes": 28585,
+          "sha256": "cafa9bfb486530860c624c9399889a581b2e34b78927eb479a2fe359dd8e5819"
+        },
+        {
+          "member": "PIL/ImagePalette.py",
+          "path": "runtime/python/ui-packages/PIL/ImagePalette.py",
+          "bytes": 10410,
+          "sha256": "45c408096fb30600b27d3b9b1de85f9d1d645907102188a79e930d88d5bb8814"
+        },
+        {
+          "member": "PIL/ImagePath.py",
+          "path": "runtime/python/ui-packages/PIL/ImagePath.py",
+          "bytes": 391,
+          "sha256": "6679c9baf40db5b2918429abeb54c4984875bd5579ffdd163043cbf0ea72e65f"
+        },
+        {
+          "member": "PIL/ImageQt.py",
+          "path": "runtime/python/ui-packages/PIL/ImageQt.py",
+          "bytes": 7284,
+          "sha256": "6f270bf0f2411e2c5f4312b7e08009d93a50d4767e6e80f07f062f493bb34369"
+        },
+        {
+          "member": "PIL/ImageSequence.py",
+          "path": "runtime/python/ui-packages/PIL/ImageSequence.py",
+          "bytes": 2406,
+          "sha256": "fbe8d8911099d785df6f2c3ba7909ce60c814b0ca80e7ab26dae766ee9108f95"
+        },
+        {
+          "member": "PIL/ImageShow.py",
+          "path": "runtime/python/ui-packages/PIL/ImageShow.py",
+          "bytes": 10778,
+          "sha256": "f2029eb1dbd9eba059ce3443b8b12b7568332aeab9e33b3ecc74c4fb703ea99e"
+        },
+        {
+          "member": "PIL/ImageStat.py",
+          "path": "runtime/python/ui-packages/PIL/ImageStat.py",
+          "bytes": 5676,
+          "sha256": "cbafd84437cb1ce3717ff7c000bc83ef3f91dae63adbcd850ed1e2d2d288a4c4"
+        },
+        {
+          "member": "PIL/ImageText.py",
+          "path": "runtime/python/ui-packages/PIL/ImageText.py",
+          "bytes": 19169,
+          "sha256": "cbbdbc984427708ed8afe21c53141502b57dd6838eca813816d7f8faa594aa3b"
+        },
+        {
+          "member": "PIL/ImageTk.py",
+          "path": "runtime/python/ui-packages/PIL/ImageTk.py",
+          "bytes": 8441,
+          "sha256": "576f31c02699504d32328522ecc1f39ae00fdff5694e59492d57c27c940e95c9"
+        },
+        {
+          "member": "PIL/ImageTransform.py",
+          "path": "runtime/python/ui-packages/PIL/ImageTransform.py",
+          "bytes": 4102,
+          "sha256": "8d69d1d3ea19c71365ca94bcaba4641391d35203c263abac3dfcbcf189c422fa"
+        },
+        {
+          "member": "PIL/ImageWin.py",
+          "path": "runtime/python/ui-packages/PIL/ImageWin.py",
+          "bytes": 8345,
+          "sha256": "27fddec11b775f810e8c390093a916031f4a0a0766d037ecbb0d86b1baa8e530"
+        },
+        {
+          "member": "PIL/ImtImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/ImtImagePlugin.py",
+          "bytes": 2768,
+          "sha256": "43d604d4388ecd41dd06336d9575fee504bf1d5e0d12954f50c861da96159d2f"
+        },
+        {
+          "member": "PIL/IptcImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/IptcImagePlugin.py",
+          "bytes": 6719,
+          "sha256": "5a07318590623d9e2c26c1193960e56a2f5518e2f0f2767aa706c805d3505c43"
+        },
+        {
+          "member": "PIL/Jpeg2KImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/Jpeg2KImagePlugin.py",
+          "bytes": 15306,
+          "sha256": "2e1f0aab8c845a8110ae0a71fa70ab59bc4dece7fa63bf29765f105a5220091d"
+        },
+        {
+          "member": "PIL/JpegImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/JpegImagePlugin.py",
+          "bytes": 32951,
+          "sha256": "520455ec7590a7372ad0fe52d082f590adf598ef2ac3ffb3457d9c4a081769ad"
+        },
+        {
+          "member": "PIL/JpegPresets.py",
+          "path": "runtime/python/ui-packages/PIL/JpegPresets.py",
+          "bytes": 12611,
+          "sha256": "38bacfb90e0ca8ca81ecedcd00ced6feb2d200417cd0f45c468dc96e10b58a73"
+        },
+        {
+          "member": "PIL/McIdasImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/McIdasImagePlugin.py",
+          "bytes": 1988,
+          "sha256": "77159cb1e3322e6aaa8ab6c9c8b2965f694a551c6bead3ef5362ff73d698a14c"
+        },
+        {
+          "member": "PIL/MicImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/MicImagePlugin.py",
+          "bytes": 2793,
+          "sha256": "85490810328a3769d2185b43f6161cba8631b08002f1add5d6946f6cbcd9178c"
+        },
+        {
+          "member": "PIL/MpegImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/MpegImagePlugin.py",
+          "bytes": 2180,
+          "sha256": "f7525282c71c17714b05673bd4353a3f2330299064ae1f173b4bd3772d51b4a9"
+        },
+        {
+          "member": "PIL/MpoImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/MpoImagePlugin.py",
+          "bytes": 7208,
+          "sha256": "a77a2d046108a1adc47a4399d26cdb08f6808957f8ae5cbee56c046b2f0079bb"
+        },
+        {
+          "member": "PIL/MspImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/MspImagePlugin.py",
+          "bytes": 6348,
+          "sha256": "a5c3b0cfad52469b0ff1756398871d329d9e147e4474ccd50a102a63dd9cb2b8"
+        },
+        {
+          "member": "PIL/PSDraw.py",
+          "path": "runtime/python/ui-packages/PIL/PSDraw.py",
+          "bytes": 7745,
+          "sha256": "8303a61dfc2b1ce4a312385f267b877826400444ba31e7930db9c784404746f5"
+        },
+        {
+          "member": "PIL/PaletteFile.py",
+          "path": "runtime/python/ui-packages/PIL/PaletteFile.py",
+          "bytes": 1354,
+          "sha256": "6428748a8e9dedfa1a275f9c46baf20e19317aaa372b1dfba8db4e4f2ff4c66c"
+        },
+        {
+          "member": "PIL/PalmImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/PalmImagePlugin.py",
+          "bytes": 9042,
+          "sha256": "c1cf7ce4a8cc6318334f9dd0e4b8346e72f405f56787a727a60786394b208fe8"
+        },
+        {
+          "member": "PIL/PcdImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/PcdImagePlugin.py",
+          "bytes": 1842,
+          "sha256": "819b027170c8a845532b6cfe1962a9b53db9a455350143a0a6bdc9d3a7233c28"
+        },
+        {
+          "member": "PIL/PcfFontFile.py",
+          "path": "runtime/python/ui-packages/PIL/PcfFontFile.py",
+          "bytes": 7267,
+          "sha256": "566c39c442879ed989e35c4b04b04b170868ccf8ece9b73a3e175c32b34a5c9f"
+        },
+        {
+          "member": "PIL/PcxImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/PcxImagePlugin.py",
+          "bytes": 6681,
+          "sha256": "de3b85748748698e4e728738e1de606268a45c9f7d39442f5b395a94ddff5136"
+        },
+        {
+          "member": "PIL/PdfImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/PdfImagePlugin.py",
+          "bytes": 9486,
+          "sha256": "62c0eb2e3f64fcb2caf0fccedc58fb44b0054c00b8923ef9a64b3bfc4e5d37a1"
+        },
+        {
+          "member": "PIL/PdfParser.py",
+          "path": "runtime/python/ui-packages/PIL/PdfParser.py",
+          "bytes": 41113,
+          "sha256": "ea722a6d82bee2783fb8c8e73b83189ce4af553dbe0ac8e04138d85b77845a12"
+        },
+        {
+          "member": "PIL/PixarImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/PixarImagePlugin.py",
+          "bytes": 1868,
+          "sha256": "a78958489e99b851e177ae03b450e093509f549c25608105e463bdcf4c33df4b"
+        },
+        {
+          "member": "PIL/PngImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/PngImagePlugin.py",
+          "bytes": 55767,
+          "sha256": "a2e0daf92e893125153d8a012d30b9a6259e82fe36841ecda6ff1d2a809539de"
+        },
+        {
+          "member": "PIL/PpmImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/PpmImagePlugin.py",
+          "bytes": 12813,
+          "sha256": "0e5d73b94cd0abf6e1d88f241a86453b358bace042dfa68ce35214925c2a7c87"
+        },
+        {
+          "member": "PIL/PsdImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/PsdImagePlugin.py",
+          "bytes": 9324,
+          "sha256": "308f00e2cfb351e59d96a64e34e4be5a0aaa641365c7b52d83dfede1239c162b"
+        },
+        {
+          "member": "PIL/QoiImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/QoiImagePlugin.py",
+          "bytes": 9268,
+          "sha256": "60fca52a0771bfbd3d5c3bf46e7e3c0db787f80006154e180f68ceb019711399"
+        },
+        {
+          "member": "PIL/SgiImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/SgiImagePlugin.py",
+          "bytes": 6698,
+          "sha256": "1acf6d419b289ac80db952c8bf01bc3c13b7bfa93e6db968aa1cb0c5e6fefe81"
+        },
+        {
+          "member": "PIL/SpiderImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/SpiderImagePlugin.py",
+          "bytes": 10623,
+          "sha256": "7f8500ac64f2fbcf9cd884202262dfca77325cf3a354ed88bcdd7ffd9a033d6a"
+        },
+        {
+          "member": "PIL/SunImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/SunImagePlugin.py",
+          "bytes": 4772,
+          "sha256": "cddde6e2afdf7fc37808eac728b4206924e8776dc135fca6f7ee3a841f7fb1ed"
+        },
+        {
+          "member": "PIL/TarIO.py",
+          "path": "runtime/python/ui-packages/PIL/TarIO.py",
+          "bytes": 1708,
+          "sha256": "6a28227e29b71a09b083299061f98bb9b031b830f26e4aef027ac000dbcf259d"
+        },
+        {
+          "member": "PIL/TgaImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/TgaImagePlugin.py",
+          "bytes": 8383,
+          "sha256": "57fc21d319c1f23a5e36e2be04d049849b8cf9890b3f956dcd59acdf91a58235"
+        },
+        {
+          "member": "PIL/TiffImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/TiffImagePlugin.py",
+          "bytes": 90539,
+          "sha256": "760a92047f0ad1037e0c85b242b4486bdc1c46304615d748686177c3541826f7"
+        },
+        {
+          "member": "PIL/TiffTags.py",
+          "path": "runtime/python/ui-packages/PIL/TiffTags.py",
+          "bytes": 17894,
+          "sha256": "b0fff0431110dae372f9960305f689997dc60e50c8bae5dfb1fc236f0585a202"
+        },
+        {
+          "member": "PIL/WalImageFile.py",
+          "path": "runtime/python/ui-packages/PIL/WalImageFile.py",
+          "bytes": 5981,
+          "sha256": "647699a10bc2cb53f1c39ec2bce2a2706591afe08081b6000417be880ddbaab1"
+        },
+        {
+          "member": "PIL/WebPImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/WebPImagePlugin.py",
+          "bytes": 11457,
+          "sha256": "7dcc4c8cbb725266615082da2f060be254db4ff81527b01c05e29746b3ea4d72"
+        },
+        {
+          "member": "PIL/WmfImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/WmfImagePlugin.py",
+          "bytes": 5711,
+          "sha256": "39f197555b7be30242332561afff5f9aecd9b8d67dd61247ba4d9bb07d2c692a"
+        },
+        {
+          "member": "PIL/XVThumbImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/XVThumbImagePlugin.py",
+          "bytes": 2209,
+          "sha256": "aee34d7d9b0b869d2222b841026937876e78fd710aa4e39022aba9d2abd473b8"
+        },
+        {
+          "member": "PIL/XbmImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/XbmImagePlugin.py",
+          "bytes": 3849,
+          "sha256": "7c136acba923d8a8a193e3b7d8626e0bc1d23d576a651edc6ebe8e39105038d6"
+        },
+        {
+          "member": "PIL/XpmImagePlugin.py",
+          "path": "runtime/python/ui-packages/PIL/XpmImagePlugin.py",
+          "bytes": 5300,
+          "sha256": "1ae86981783d2a8c6234fe1aca13346129846b127c7099e59e5ed2b4caeebf40"
+        },
+        {
+          "member": "PIL/__init__.py",
+          "path": "runtime/python/ui-packages/PIL/__init__.py",
+          "bytes": 2122,
+          "sha256": "3fffff8502f4b59ca61d39cce713d55ffef046954262fce1abac3e97f3803734"
+        },
+        {
+          "member": "PIL/__main__.py",
+          "path": "runtime/python/ui-packages/PIL/__main__.py",
+          "bytes": 140,
+          "sha256": "5fc788a469661df9e9ef36b3a7999d6afdb6f08b5c7f696488c3f4b4b53a5fd7"
+        },
+        {
+          "member": "PIL/_avif.cp312-win_amd64.pyd",
+          "path": "runtime/python/ui-packages/PIL/_avif.cp312-win_amd64.pyd",
+          "bytes": 7893504,
+          "sha256": "3c31d65c8b3b4c91ac2838d5c843a6b2479d775b6904fe654d60b56d41772411"
+        },
+        {
+          "member": "PIL/_avif.pyi",
+          "path": "runtime/python/ui-packages/PIL/_avif.pyi",
+          "bytes": 66,
+          "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+        },
+        {
+          "member": "PIL/_binary.py",
+          "path": "runtime/python/ui-packages/PIL/_binary.py",
+          "bytes": 2728,
+          "sha256": "b95d3f4e5dde3d80029f4b27aa5b93139803ab2487989971054db7543d710e56"
+        },
+        {
+          "member": "PIL/_deprecate.py",
+          "path": "runtime/python/ui-packages/PIL/_deprecate.py",
+          "bytes": 2141,
+          "sha256": "dcede15593dee08f34af4e5cc29f286959faca1280e6dbbfea6901698924a680"
+        },
+        {
+          "member": "PIL/_imaging.cp312-win_amd64.pyd",
+          "path": "runtime/python/ui-packages/PIL/_imaging.cp312-win_amd64.pyd",
+          "bytes": 2662400,
+          "sha256": "7140f56d38dd6cd51512f8122386bcb914c5df2a82eb5f719c973527d9213cee"
+        },
+        {
+          "member": "PIL/_imaging.pyi",
+          "path": "runtime/python/ui-packages/PIL/_imaging.pyi",
+          "bytes": 924,
+          "sha256": "8d2446dead5dc2204ca8ec0884bb5305edcb30ac2c8b76244dc0dfb0a577d84d"
+        },
+        {
+          "member": "PIL/_imagingcms.cp312-win_amd64.pyd",
+          "path": "runtime/python/ui-packages/PIL/_imagingcms.cp312-win_amd64.pyd",
+          "bytes": 275456,
+          "sha256": "2640857cace64d69735bdcaa3987e9ad70f85168abc1a8662079c77ac44b5301"
+        },
+        {
+          "member": "PIL/_imagingcms.pyi",
+          "path": "runtime/python/ui-packages/PIL/_imagingcms.pyi",
+          "bytes": 4576,
+          "sha256": "e7f48329eecac13f5a6f911e1bec27e85e6cbff7ecd28db5db1a0f066dc7f88a"
+        },
+        {
+          "member": "PIL/_imagingft.cp312-win_amd64.pyd",
+          "path": "runtime/python/ui-packages/PIL/_imagingft.cp312-win_amd64.pyd",
+          "bytes": 2250752,
+          "sha256": "985228f6086171978abb5d04f2f625c489fdc9d7f0a92f2077a621ff184a599e"
+        },
+        {
+          "member": "PIL/_imagingft.pyi",
+          "path": "runtime/python/ui-packages/PIL/_imagingft.pyi",
+          "bytes": 1903,
+          "sha256": "535ae9c2a417d6150bbd3028f1f634fc8ad79e0f953ee09755a581523da9d73d"
+        },
+        {
+          "member": "PIL/_imagingmath.cp312-win_amd64.pyd",
+          "path": "runtime/python/ui-packages/PIL/_imagingmath.cp312-win_amd64.pyd",
+          "bytes": 21504,
+          "sha256": "01c6f9de6f0d6ed46d1df1d4a9cdf47e399306870453f26a5326368f7db0b3ad"
+        },
+        {
+          "member": "PIL/_imagingmath.pyi",
+          "path": "runtime/python/ui-packages/PIL/_imagingmath.pyi",
+          "bytes": 66,
+          "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+        },
+        {
+          "member": "PIL/_imagingmorph.cp312-win_amd64.pyd",
+          "path": "runtime/python/ui-packages/PIL/_imagingmorph.cp312-win_amd64.pyd",
+          "bytes": 12288,
+          "sha256": "e74547cf128ee13d81d7c4ef6d5be079f230062b5a8e9ec648afdc9ce228af39"
+        },
+        {
+          "member": "PIL/_imagingmorph.pyi",
+          "path": "runtime/python/ui-packages/PIL/_imagingmorph.pyi",
+          "bytes": 66,
+          "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+        },
+        {
+          "member": "PIL/_imagingtk.cp312-win_amd64.pyd",
+          "path": "runtime/python/ui-packages/PIL/_imagingtk.cp312-win_amd64.pyd",
+          "bytes": 14336,
+          "sha256": "e1c87f73e96d2269395624d03b3808300f4b0f795f5fad1ecc3d1492e5dcc7c2"
+        },
+        {
+          "member": "PIL/_imagingtk.pyi",
+          "path": "runtime/python/ui-packages/PIL/_imagingtk.pyi",
+          "bytes": 66,
+          "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+        },
+        {
+          "member": "PIL/_tkinter_finder.py",
+          "path": "runtime/python/ui-packages/PIL/_tkinter_finder.py",
+          "bytes": 558,
+          "sha256": "1f5530ddd57b8161c88ffa2c527245c56875691b10d8c74aa4d3f7bd0c10716d"
+        },
+        {
+          "member": "PIL/_typing.py",
+          "path": "runtime/python/ui-packages/PIL/_typing.py",
+          "bytes": 1001,
+          "sha256": "b2658d157a9fced3fe7deb919155779a9dfe96b6242951db1d7f39a399f555ea"
+        },
+        {
+          "member": "PIL/_util.py",
+          "path": "runtime/python/ui-packages/PIL/_util.py",
+          "bytes": 713,
+          "sha256": "78ff087e658999b13f3ea6d425be2a4ea18d2e2e334f44d369daebaa6ca483b6"
+        },
+        {
+          "member": "PIL/_version.py",
+          "path": "runtime/python/ui-packages/PIL/_version.py",
+          "bytes": 91,
+          "sha256": "ef8061e8a3ed8b658ee877f5693d4d2f6fae25b4a44a4e83c654cd528b55e68c"
+        },
+        {
+          "member": "PIL/_webp.cp312-win_amd64.pyd",
+          "path": "runtime/python/ui-packages/PIL/_webp.cp312-win_amd64.pyd",
+          "bytes": 415744,
+          "sha256": "bb9c64d38a6e4857bd3358e14dbe6cf3a4593b1efcd1185fdba1ef8931550896"
+        },
+        {
+          "member": "PIL/_webp.pyi",
+          "path": "runtime/python/ui-packages/PIL/_webp.pyi",
+          "bytes": 66,
+          "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+        },
+        {
+          "member": "PIL/features.py",
+          "path": "runtime/python/ui-packages/PIL/features.py",
+          "bytes": 11214,
+          "sha256": "377f0ed5a0d19df432fc38dc04160c8565863c48dfef72f676b269d44563d454"
+        },
+        {
+          "member": "PIL/py.typed",
+          "path": "runtime/python/ui-packages/PIL/py.typed",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "member": "PIL/report.py",
+          "path": "runtime/python/ui-packages/PIL/report.py",
+          "bytes": 105,
+          "sha256": "ea6ecd3afd5adb8e7bed9889a315fcf62a7925e3a07f63b517de5febed4ae5a3"
+        },
+        {
+          "member": "pillow-13.0.0.dist-info/licenses/LICENSE",
+          "path": "runtime/python/ui-packages/pillow-13.0.0.dist-info/licenses/LICENSE",
+          "bytes": 78481,
+          "sha256": "988ffe8ab3480b0f4e9a0ab2702bffd73d9fb6b47198043fb3ba101a62fac236"
+        },
+        {
+          "member": "pillow-13.0.0.dist-info/METADATA",
+          "path": "runtime/python/ui-packages/pillow-13.0.0.dist-info/METADATA",
+          "bytes": 9300,
+          "sha256": "140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5"
+        },
+        {
+          "member": "pillow-13.0.0.dist-info/WHEEL",
+          "path": "runtime/python/ui-packages/pillow-13.0.0.dist-info/WHEEL",
+          "bytes": 101,
+          "sha256": "547199cfb31450578b25778938b82f94e190e69e750e6c850e3b6d657fa1a30f"
+        },
+        {
+          "member": "pillow-13.0.0.dist-info/top_level.txt",
+          "path": "runtime/python/ui-packages/pillow-13.0.0.dist-info/top_level.txt",
+          "bytes": 4,
+          "sha256": "ae266aae4fa1c99aa1e5fd59d19c228b774a7f112c07286ef5c53d20e0c5f8d6"
+        },
+        {
+          "member": "pillow-13.0.0.dist-info/RECORD",
+          "path": "runtime/python/ui-packages/pillow-13.0.0.dist-info/RECORD",
+          "bytes": 9294,
+          "sha256": "8de8a68f4121ae55a3ca459a3305dd8aca90bb311a4d56deceb8edd804924640"
+        },
+        {
+          "member": "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+          "path": "runtime/python/ui-packages/pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+          "bytes": 21892,
+          "sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44"
+        }
+      ],
+      "noticePaths": [
+        "runtime/python/ui-packages/pillow-13.0.0.dist-info/licenses/LICENSE",
+        "runtime/python/ui-packages/pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json"
+      ],
+      "verification": {
+        "status": "observed",
+        "limitations": []
+      },
+      "sourceChain": {
+        "status": "source-recipe-notices-recorded",
+        "sourceArchive": {
+          "url": "https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz",
+          "sha256": "cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510"
+        },
+        "buildRecipe": "https://github.com/python-pillow/Pillow/blob/293218ad059d994baf1777d882911bed6a49704a/winbuild/build_prepare.py",
+        "evidence": [
+          "upstream/pillow-pypi.json",
+          "upstream/pillow-ref.json",
+          "archive-verification.json",
+          "pillow-feature-observation.json"
+        ],
+        "limitations": [
+          "The SBOM lists optional build features; it is not proof all are linked. Exact cp312 wheel observation: libimagequant=false, raqm=false, fribidi unavailable; no extra DLL was substituted. This is not a bit-reproducible build claim."
+        ]
+      },
+      "distributionPolicy": {
+        "embeddedAllowed": true,
+        "mirrorOrRepackageApproved": false,
+        "optionalUpstreamDownloadAllowed": false,
+        "commercialReleaseGate": null
+      },
+      "distributionRightsBasis": "Pillow MIT-CMU terms and complete upstream wheel third-party notices retained, with FreeType FTL and Independent JPEG Group acknowledgments. Pillow is used for local menu image conversion."
+    },
+    {
+      "id": "cpk-reader",
+      "name": "FootballLife-new-leagues CPK reader",
+      "version": "modstudio-0.2.5.1",
+      "sourceUrl": "https://github.com/Matozanato/FootballLife-new-leagues/tree/f732b6db5181f6f2ab01c1299ab77aabd54ff12c",
+      "sourceCommit": "f732b6db5181f6f2ab01c1299ab77aabd54ff12c",
+      "license": "MIT (upstream reader code only)",
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "No semantic change to vendored readers; copies compared equal after line-ending and trailing-whitespace normalization. Existing LICENSE and PROVENANCE files are preserved.",
+      "distributablePaths": [
+        "tools/vendor/cpk/cpkread.py",
+        "tools/vendor/cpk/LICENSE",
+        "tools/vendor/cpk/PROVENANCE.md"
+      ],
+      "artifacts": [
+        {
+          "sourcePath": "tools/vendor/cpk/cpkread.py",
+          "path": "tools/vendor/cpk/cpkread.py",
+          "bytes": 4928,
+          "sha256": "59750bcfa46abd318bddb6b47168fd7b3115e366b1ffaf114b9c9410567602a8",
+          "distribution": "embedded"
+        },
+        {
+          "sourcePath": "tools/vendor/cpk/LICENSE",
+          "path": "tools/vendor/cpk/LICENSE",
+          "bytes": 1067,
+          "sha256": "ac40fd219f48aa7ce18bc4d5cdb952eacf310ffa0ba50dc7137a63fa924cc2b8",
+          "distribution": "embedded"
+        },
+        {
+          "sourcePath": "tools/vendor/cpk/PROVENANCE.md",
+          "path": "tools/vendor/cpk/PROVENANCE.md",
+          "bytes": 1004,
+          "sha256": "9bc2a4ab68b66ae95aa1bd8eeb05b47218a8cbc2df5ec614f738f4f0e0dccec0",
+          "distribution": "embedded"
+        }
+      ],
+      "sourceArchiveMembers": [],
+      "noticePaths": [
+        "tools/vendor/cpk/LICENSE",
+        "tools/vendor/cpk/PROVENANCE.md"
+      ],
+      "verification": {
+        "status": "upstream-code-compared",
+        "comparisons": [
+          {
+            "file": "tools/vendor/cpk/cpkread.py",
+            "sha256": "59750bcfa46abd318bddb6b47168fd7b3115e366b1ffaf114b9c9410567602a8",
+            "upstreamSnapshot": "upstream/fl26-cpkread.py.txt",
+            "upstreamSha256": "59750bcfa46abd318bddb6b47168fd7b3115e366b1ffaf114b9c9410567602a8",
+            "equalAfterLineEndingAndTrailingWhitespaceNormalization": true
+          }
+        ],
+        "limitations": [
+          "Whitespace normalization is not a license clearance for third-party predecessors or game data."
+        ]
+      },
+      "sourceChain": {
+        "status": "documented",
+        "evidence": []
+      },
+      "distributionPolicy": {
+        "embeddedAllowed": true,
+        "mirrorOrRepackageApproved": false,
+        "optionalUpstreamDownloadAllowed": false,
+        "commercialReleaseGate": null
+      },
+      "distributionRightsBasis": "Existing upstream MIT LICENSE and provenance are retained unchanged. This permission does not license the game archives/data read by these tools."
+    },
+    {
+      "id": "barlow-font",
+      "name": "Barlow Condensed ExtraBold Italic and Barlow Semi Condensed SemiBold Italic",
+      "version": "reviewed file snapshots",
+      "sourceUrl": "https://github.com/jpt/barlow",
+      "sourceCommit": null,
+      "license": "OFL-1.1",
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "None to upstream runtime/code bytes unless separately recorded.",
+      "distributablePaths": [
+        "public/assets/fonts/barlow-condensed-extrabold-italic-latin.woff2",
+        "public/assets/fonts/OFL.txt",
+        "licenses/Barlow-OFL.txt"
+      ],
+      "artifacts": [
+        {
+          "sourcePath": "public/assets/fonts/barlow-condensed-extrabold-italic-latin.woff2",
+          "path": "public/assets/fonts/barlow-condensed-extrabold-italic-latin.woff2",
+          "bytes": 23780,
+          "sha256": "59b48100622b2dea5b10bbf9e98d02eecf20ea8ae000821877f2d470ec16ee55",
+          "distribution": "embedded"
+        },
+        {
+          "sourcePath": "public/assets/fonts/OFL.txt",
+          "path": "public/assets/fonts/OFL.txt",
+          "bytes": 4377,
+          "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+          "distribution": "embedded"
+        },
+        {
+          "sourcePath": "installer/brand/OFL.txt",
+          "path": "licenses/Barlow-OFL.txt",
+          "bytes": 4377,
+          "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+          "distribution": "embedded"
+        }
+      ],
+      "sourceArchiveMembers": [],
+      "noticePaths": [
+        "licenses/Barlow-OFL.txt",
+        "public/assets/fonts/OFL.txt"
+      ],
+      "verification": {
+        "status": "local-license-and-hash-recorded",
+        "limitations": [
+          "The exact upstream font commit was not established in this review; exact local file hashes and existing full OFL are preserved."
+        ]
+      },
+      "sourceChain": {
+        "status": "documented",
+        "evidence": []
+      },
+      "distributionPolicy": {
+        "embeddedAllowed": true,
+        "mirrorOrRepackageApproved": false,
+        "optionalUpstreamDownloadAllowed": false,
+        "commercialReleaseGate": null
+      },
+      "distributionRightsBasis": "SIL Open Font License 1.1 retained; original font family name/copyright preserved; not sold separately.",
+      "buildInputs": [
+        {
+          "sourcePath": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+          "path": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+          "bytes": 113004,
+          "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+        },
+        {
+          "path": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+          "sourcePath": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+          "bytes": 114036,
+          "sha256": "8d06b9fba9eea0e4f4eddfc81af1f88781b0754e8648323de573e85040b59dda"
+        }
+      ]
+    },
+    {
+      "id": "bemani-format-reference-adaptations",
+      "name": "Wonderkid pinned bemaniutils reader adaptations",
+      "version": "1e66fcd780afb3088ce8e78c88615a143db492ee + bounded FL27 specialization",
+      "sourceUrl": "https://github.com/DragonMinded/bemaniutils/tree/1e66fcd780afb3088ce8e78c88615a143db492ee",
+      "sourceCommit": "1e66fcd780afb3088ce8e78c88615a143db492ee",
+      "license": "Unlicense (referenced upstream implementations); local modifications separately described",
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "Current readers explicitly rebased onto the pinned licensed implementations; exact source-function diffs and all 20 generated native output hashes recorded. Pillow DXT decoding, strict bounds, append-only writer and local scalar operations documented separately.",
+      "distributablePaths": [
+        "tools/wonderkid_ui_codec.py",
+        "tools/wonderkid_ui_selection.py",
+        "licenses/bemaniutils-Unlicense.txt"
+      ],
+      "artifacts": [
+        {
+          "sourcePath": "tools/wonderkid_ui_codec.py",
+          "path": "tools/wonderkid_ui_codec.py",
+          "bytes": 17007,
+          "sha256": "beca26d72f0915df43380ca5bb020d6c5a33e47807c514291df56955cf24ee0f",
+          "distribution": "embedded",
+          "classification": "pinned-licensed-algorithm-adaptation-with-original-application-logic"
+        },
+        {
+          "sourcePath": "tools/wonderkid_ui_selection.py",
+          "path": "tools/wonderkid_ui_selection.py",
+          "bytes": 14111,
+          "sha256": "c763a2d14e746bc5aec639263ed3436974e6fc445cf14d346400fbb5085328bd",
+          "distribution": "embedded",
+          "classification": "pinned-licensed-algorithm-adaptation-with-original-application-logic"
+        },
+        {
+          "sourcePath": "installer/licenses/bemaniutils-Unlicense.txt",
+          "path": "licenses/bemaniutils-Unlicense.txt",
+          "bytes": 1211,
+          "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+          "distribution": "embedded-notice-only",
+          "license": "Unlicense",
+          "sourceUrl": "https://raw.githubusercontent.com/DragonMinded/bemaniutils/1e66fcd780afb3088ce8e78c88615a143db492ee/LICENSE",
+          "modifications": "Unchanged upstream license text."
+        }
+      ],
+      "sourceArchiveMembers": [],
+      "noticePaths": [
+        "licenses/bemaniutils-Unlicense.txt",
+        "licenses/dependency-source-notes.txt"
+      ],
+      "verification": {
+        "status": "current-licensed-adoption-and-byte-parity-verified",
+        "evidence": {
+          "path": "artifacts/reader-source-review-20261109/adoption.json",
+          "bytes": 14636,
+          "sha256": "a4d453db6bc5717a4184fd94a21ea2226055999e6b44cc68a4b5a942926a1366"
+        }
+      },
+      "sourceChain": {
+        "status": "complete-current-licensed-source-adoption",
+        "upstreamSnapshots": [
+          {
+            "path": "artifacts/reader-source-review-20261109/bemani-upstream/container.py.txt",
+            "bytes": 61533,
+            "sha256": "c89410e9b2e90e019e6ef27915035702c36ad44905a301917fa0dfbb30892392"
+          },
+          {
+            "path": "artifacts/reader-source-review-20261109/bemani-upstream/LICENSE.txt",
+            "bytes": 1211,
+            "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e"
+          },
+          {
+            "path": "artifacts/reader-source-review-20261109/bemani-upstream/README.md",
+            "bytes": 51340,
+            "sha256": "bdfb3c59c97c1c4b1984968965495793ecd9b9d80c6a3563fb2d3aee091b687b"
+          },
+          {
+            "path": "artifacts/reader-source-review-20261109/bemani-upstream/swf.py.txt",
+            "bytes": 130279,
+            "sha256": "1165ece2377276e6865d47e048391f51224fbf0f93a6e3672f9039a4ae330502"
+          },
+          {
+            "path": "artifacts/reader-source-review-20261109/bemani-upstream/tdxt.py.txt",
+            "bytes": 15435,
+            "sha256": "ecbe5c5f8ec26902c0dda9374e334bf8a8d2d7be4325c6787b29391fe654a1f4"
+          }
+        ],
+        "functionMapping": [
+          {
+            "upstream": {
+              "file": "container.py.txt",
+              "symbol": "TXP2File.decompress_legacy",
+              "startLine": 375,
+              "endLine": 435,
+              "normalizedLfSha256": "a76f704b22eb9e265e05f6f2c71e302cc252e78e50bce7f76f2c855e43a139e7"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "lzss_decode",
+              "startLine": 76,
+              "endLine": 123,
+              "normalizedLfSha256": "aaa5bb250dcd3ffd912517270bf6466061fe4c439a0b616db3fbed1e3a781e55"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/01-lzss_decode.diff",
+              "bytes": 4993,
+              "sha256": "cb4e52709572467c985dfdcde300d13c9b36cac7fa4e3f3f2c6cdc8be102bbc1"
+            }
+          },
+          {
+            "upstream": {
+              "file": "tdxt.py.txt",
+              "symbol": "TDXT.fromBytes",
+              "startLine": 68,
+              "endLine": 141,
+              "normalizedLfSha256": "91c10bb773ee2e4284e4732fe5f86d7915bbe635c8181e30fe27d520bc0a0aa7"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "decode_tdxt",
+              "startLine": 138,
+              "endLine": 172,
+              "normalizedLfSha256": "e17430bd8d42480ce4aa0ba79056110545fbbb683aade9123f463155384c578f"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/02-decode_tdxt.diff",
+              "bytes": 5191,
+              "sha256": "d2d720430dc2d78ccd51d2bfc9ce49df9358ecdb437df77d562594122f18b352"
+            }
+          },
+          {
+            "upstream": {
+              "file": "tdxt.py.txt",
+              "symbol": "TDXT._rawToImg",
+              "startLine": 144,
+              "endLine": 326,
+              "normalizedLfSha256": "86627f989b30ccf3577c89b7acb09fb185536c90fc9ba29ddfc8862f1c63f3d0"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "decode_tdxt",
+              "startLine": 138,
+              "endLine": 172,
+              "normalizedLfSha256": "e17430bd8d42480ce4aa0ba79056110545fbbb683aade9123f463155384c578f"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/03-decode_tdxt.diff",
+              "bytes": 9718,
+              "sha256": "74fd287d0dd6e5e1e769873b0575287a459f611e84039837c9913e44130ca0ca"
+            }
+          },
+          {
+            "upstream": {
+              "file": "container.py.txt",
+              "symbol": "TXP2File.__parse",
+              "startLine": 437,
+              "endLine": 921,
+              "normalizedLfSha256": "63294325c64df7cc349cb7c9367339a80147744e7ab007923021afc1fe405fd2"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "MenuFile.__init__",
+              "startLine": 238,
+              "endLine": 267,
+              "normalizedLfSha256": "bc0df76a0cdafa1bbf0a13717fe7d2490b733650dee00ce77900143cf3479784"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/04-MenuFile-__init__.diff",
+              "bytes": 26754,
+              "sha256": "aaa85b6db544e20aa45b0bffaa9013decfb97913659135b886e45b6fc5015318"
+            }
+          },
+          {
+            "upstream": {
+              "file": "container.py.txt",
+              "symbol": "TXP2File.descramble_pman",
+              "startLine": 307,
+              "endLine": 373,
+              "normalizedLfSha256": "17ca463d795e17c96156447fdd86f8ff5c6cd68c1de7d3545f6ad4e5103f0c4a"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "MenuFile.pman_names",
+              "startLine": 279,
+              "endLine": 298,
+              "normalizedLfSha256": "119ed7390f4c35d3639e28f1e8f13b3189fd39c46ea188d1e4e94d61816f52fc"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/05-MenuFile-pman_names.diff",
+              "bytes": 4069,
+              "sha256": "e413d0a990b58759497f468ff8957012b29d0e940919f3a39b0a76fe4e0c0169"
+            }
+          },
+          {
+            "upstream": {
+              "file": "container.py.txt",
+              "symbol": "TXP2File.__parse",
+              "startLine": 437,
+              "endLine": 921,
+              "normalizedLfSha256": "63294325c64df7cc349cb7c9367339a80147744e7ab007923021afc1fe405fd2"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "MenuFile.regions",
+              "startLine": 301,
+              "endLine": 315,
+              "normalizedLfSha256": "d65d839cece82a0975b0172e98442b8b44c117d79868c6af9d54b6c5cb8296fb"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/06-MenuFile-regions.diff",
+              "bytes": 25915,
+              "sha256": "ab1f95b5efe59b4b3c3777e40a57ce6a97a438e351009001bcafcc3667c8e0a2"
+            }
+          },
+          {
+            "upstream": {
+              "file": "swf.py.txt",
+              "symbol": "SWF.__descramble",
+              "startLine": 2634,
+              "endLine": 2668,
+              "normalizedLfSha256": "c3468c61f6526c5b6a3932dbaed322f179134dab034d4e11697f6879375d68de"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_selection.py",
+              "symbol": "swap_ranges",
+              "startLine": 37,
+              "endLine": 66,
+              "normalizedLfSha256": "0eb4406b2c06db0f482e8231412eac4cc7ede2d0d3029ff24927af5ea83467ac"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/07-swap_ranges.diff",
+              "bytes": 2660,
+              "sha256": "a7017871349bfbeecede81b5867cb3b54a0da1c6171b5f850be622ec19ed49b3"
+            }
+          },
+          {
+            "upstream": {
+              "file": "swf.py.txt",
+              "symbol": "SWF.__descramble_stringtable",
+              "startLine": 2670,
+              "endLine": 2700,
+              "normalizedLfSha256": "c1fa4d8f24bc05a26a6a4838cc558e8cfc0e9eff4c604d08b63d48531b8b5842"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_selection.py",
+              "symbol": "strings",
+              "startLine": 130,
+              "endLine": 147,
+              "normalizedLfSha256": "f2a1f153aecc1a0fbf7cc4f6228a51148d045128e7ca1d0f09e788c202795cd9"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/08-strings.diff",
+              "bytes": 2078,
+              "sha256": "473cb3e889afebbaefdfbf2c1bcf395ba94ef25ac8e264c5f0dc17a083ecd6a8"
+            }
+          },
+          {
+            "upstream": {
+              "file": "swf.py.txt",
+              "symbol": "SWF.__parse_tags",
+              "startLine": 2536,
+              "endLine": 2632,
+              "normalizedLfSha256": "d08bb247bbd8a876cec6d9c291614568ef7b1611e1b88c3a227a10f65d8f9e35"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_selection.py",
+              "symbol": "timeline",
+              "startLine": 150,
+              "endLine": 177,
+              "normalizedLfSha256": "65cb198b6019cc6906fe536f0f30242fdceb393b4386acdb2d23c95e9634ab36"
+            },
+            "diff": {
+              "path": "artifacts/reader-source-review-20261109/diffs/09-timeline.diff",
+              "bytes": 5605,
+              "sha256": "3ff977adfb69b6225a9a449f57609d9c04e561f4a301d21e019b2a718f0b6405"
+            }
+          },
+          {
+            "upstream": {
+              "file": "container.py.txt",
+              "symbol": "TXP2File.crc32",
+              "startLine": 292,
+              "endLine": 298,
+              "normalizedLfSha256": "a1a0857d6458ff8b99209863d1ee9c68203c99ab130c2a79c3089379cfa06bb0"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "texture_name_crc",
+              "startLine": 42,
+              "endLine": 49,
+              "normalizedLfSha256": "83971aea00e5e78a6388bc171f630258ac0442c39a9df34529eb6f9f42512cd3"
+            },
+            "adaptation": "Same six-bit ASCII checksum recurrence; delegates are inlined without changing the result."
+          },
+          {
+            "upstream": {
+              "file": "container.py.txt",
+              "symbol": "TXP2File.poly",
+              "startLine": 285,
+              "endLine": 289,
+              "normalizedLfSha256": "805edb9b57ffd2bac86d091070d0893fdb1eba0b6ad541036a8ae4ad9d58c906"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "texture_name_crc",
+              "startLine": 42,
+              "endLine": 49,
+              "normalizedLfSha256": "83971aea00e5e78a6388bc171f630258ac0442c39a9df34529eb6f9f42512cd3"
+            },
+            "adaptation": "Inline the high-bit polynomial selection inside the checksum loop."
+          },
+          {
+            "upstream": {
+              "file": "container.py.txt",
+              "symbol": "TXP2File.cap32",
+              "startLine": 281,
+              "endLine": 282,
+              "normalizedLfSha256": "2c9b6c09e4a86bcaa960880ccc76d0a1109bb3cb4d9f941ebcd44d95d55a65d8"
+            },
+            "current": {
+              "file": "tools/wonderkid_ui_codec.py",
+              "symbol": "texture_name_crc",
+              "startLine": 42,
+              "endLine": 49,
+              "normalizedLfSha256": "83971aea00e5e78a6388bc171f630258ac0442c39a9df34529eb6f9f42512cd3"
+            },
+            "adaptation": "Inline the unsigned 32-bit mask inside the checksum loop."
+          }
+        ],
+        "historicalConsultedRevision": null,
+        "historicalRevisionNotRecharacterized": true,
+        "currentImplementationRebased": true,
+        "sourcePermissionDoesNotGrantGameDataRights": true,
+        "upstreamPurposeStatementsRecordedSeparatelyFromLicense": true,
+        "noAffiliationClaim": true
+      },
+      "distributionPolicy": {
+        "embeddedAllowed": true,
+        "mirrorOrRepackageApproved": true,
+        "optionalUpstreamDownloadAllowed": false,
+        "commercialReleaseGate": null
+      },
+      "distributionRightsBasis": "Exact pinned Unlicense code adopted with documented modifications; full license retained. Current-source permission basis, not a historical or game-data ownership assertion."
+    }
+  ],
+  "buildTools": [
+    {
+      "schemaVersion": 1,
+      "name": "Innounp console",
+      "version": "2.71.3",
+      "supportedInnoVersion": "7.1.1",
+      "source": "https://github.com/jrathlev/InnoUnpacker-Windows-GUI",
+      "commit": "418937d9913c67b9abbe93a2e9e725a06f0f2be7",
+      "url": "https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/418937d9913c67b9abbe93a2e9e725a06f0f2be7/innounp-2/bin/innounp-2.zip",
+      "sha256": "f8e45c9676bebc7d7570108ab572673b541fcf7a7d3d24a04319ac6b5315b4e8",
+      "executableSha256": "ab58400460cfda503ec88702dd3d82f6ee207b28e0548c9f8861ef008f85b644",
+      "license": "GPL-2.0 (console tool; not the GUI's MIT license)",
+      "licenseUrl": "https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/418937d9913c67b9abbe93a2e9e725a06f0f2be7/innounp-2/sources/licenses/gpl.txt",
+      "licenseSha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "distribution": "build-tool-only; not included in the Wonderkid installer",
+      "arguments": [
+        "-x",
+        "-m",
+        "-a",
+        "-b",
+        "-q",
+        "-o"
+      ],
+      "executesInstaller": false,
+      "sourceCommit": "418937d9913c67b9abbe93a2e9e725a06f0f2be7",
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "Unmodified pinned console extractor; no installer execution.",
+      "distributionRightsBasis": "Audit-tool use only; GPL console and MIT GUI are different programs. No extractor binary/source is shipped in the Wonderkid payload.",
+      "artifacts": [
+        {
+          "url": "https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/418937d9913c67b9abbe93a2e9e725a06f0f2be7/innounp-2/bin/innounp-2.zip",
+          "sha256": "f8e45c9676bebc7d7570108ab572673b541fcf7a7d3d24a04319ac6b5315b4e8",
+          "distribution": "build-tool-only"
+        }
+      ]
+    },
+    {
+      "id": "inno-setup-build-tool",
+      "version": "7.1.1",
+      "url": "https://github.com/jrsoftware/issrc/releases/download/is-7_1_1/innosetup-7.1.1-x64.exe",
+      "sha256": "8a5a6711c3766a6e5fb74f280ba0e3551e719ce94538d901fdbd1f8f9920b3f0",
+      "signer": "Pyrsys B.V.",
+      "sourceUrl": "https://github.com/jrsoftware/issrc/tree/is-7_1_1",
+      "license": "LicenseRef-Inno-Setup",
+      "licenseUrl": "https://jrsoftware.org/files/is/license.txt",
+      "licenseSha256": "2e5346868c2a18434489824e11d65c3031620f792fefc415d05f19cd441abf5c",
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "Compiler unchanged; generated installer contains Wonderkid application script/payload.",
+      "distributionRightsBasis": "Inno Setup license permits application distribution while retaining existing copyright/website identifiers; compiler itself is build-tool-only.",
+      "distribution": "build-tool-only; generated setup stub retains upstream identifiers"
+    },
+    {
+      "id": "windows-csharp-compiler",
+      "name": "Microsoft.Net.Compilers.Toolset",
+      "version": "4.14.0",
+      "sha256": "2dc1461b1a6e95be9c1beceb4b263141b7bb90e704029344a0c2d1a5693d9007",
+      "signerThumbprint": "A3FF353E77E624540BEEB83335690535BE8DF56B",
+      "signatureStatus": "Valid",
+      "sourceUrl": "https://github.com/dotnet/roslyn/tree/8edf7bcd4f1594c3d68a6a567469f41dbd33dd1b",
+      "license": "MIT",
+      "referenceLicenseUrl": "https://github.com/Microsoft/dotnet/blob/master/LICENSE",
+      "distribution": "build-tool-only",
+      "compilerPath": "tasks/net472/csc.exe",
+      "archives": [
+        {
+          "id": "microsoft.net.compilers.toolset",
+          "version": "4.14.0",
+          "sha256": "941a9cf3ea618d88d01a3dd6b1a45a06bcf07716a9f81ce4031caa3edd24a845"
+        },
+        {
+          "id": "microsoft.netframework.referenceassemblies.net48",
+          "version": "1.0.3",
+          "sha256": "8a7e348538e7eb91351696911689f49e3d4f63f8bab517432bbe159b8b1104a2"
+        }
+      ],
+      "referenceInputs": [
+        {
+          "name": "mscorlib.dll",
+          "path": "build/.NETFramework/v4.8/mscorlib.dll",
+          "sha256": "6b35530467b914b0b195146ca1d1485ddd219afaad6461103f16f54e952f75a9"
+        },
+        {
+          "name": "System.dll",
+          "path": "build/.NETFramework/v4.8/System.dll",
+          "sha256": "2fe343569f794f2ca92ee14a41875571a9f21bf92637b8f8ee86306534209cca"
+        },
+        {
+          "name": "System.Windows.Forms.dll",
+          "path": "build/.NETFramework/v4.8/System.Windows.Forms.dll",
+          "sha256": "0b0bc1f2ebfefe0cf827b2e2a0caa3fb8c772d84df26ab8e40abe98e0f2eb300"
+        },
+        {
+          "name": "System.Drawing.dll",
+          "path": "build/.NETFramework/v4.8/System.Drawing.dll",
+          "sha256": "65a42d3e5bd4508e3c75133cd1967301a84b5dae6698f300cd831ff79c54b611"
+        },
+        {
+          "name": "System.Web.Extensions.dll",
+          "path": "build/.NETFramework/v4.8/System.Web.Extensions.dll",
+          "sha256": "7512218c4a6a83de0cdbb8a25240b8b5ee542f93ff9b31acfbf9f7399394450e"
+        },
+        {
+          "name": "System.Security.dll",
+          "path": "build/.NETFramework/v4.8/System.Security.dll",
+          "sha256": "c867ee14fef732c5803c67a5a00797ef62080b29ce71f6fb14e1af325c8d2a3d"
+        }
+      ],
+      "derivedFromUserInstallation": false,
+      "gameDataRightsGranted": false,
+      "modifications": "None",
+      "distributionRightsBasis": "The pinned Roslyn compiler and .NET Framework 4.8 reference assemblies are used only to build the launcher and session helper. The installer includes neither NuGet package."
+    }
+  ],
+  "fontOutputProvenance": {
+    "generator": "tools/export-wonderkid-wordmark.ps1",
+    "inputFont": "Windows Bahnschrift",
+    "fontBinaryDistributed": false,
+    "outputClassification": "Fixed word/phrase graphics; not MIT tool code and not a reusable font/glyph atlas.",
+    "rightsBasis": "Microsoft Windows-font FAQ permits graphical/logotype output subject to licensed-product restrictions; it does not grant font self-hosting, conversion-to-font, or game/app font embedding rights.",
+    "sourceUrl": "https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+    "evidence": [
+      "upstream/microsoft-font-faq.html",
+      "upstream/microsoft-bahnschrift.html"
+    ],
+    "limitations": [
+      "A specific artwork must still be tied to its generator/input snapshot in the distribution allowlist. This statement does not license every file in a branding folder."
+    ]
+  },
+  "evidenceRoot": "artifacts/dependency-license-review-20261109",
+  "evidenceIndexSha256": "15e68836ba2e57300877d6ebbb4de4ce9d38a6c7812789af5d0db006c90bc002",
+  "archiveVerificationSha256": "958a29164b003e21d5cecf3785f2eef6e99e81a9d1e5b783a5bdc1782367986b"
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "name": "Innounp console",
+  "version": "2.71.3",
+  "supportedInnoVersion": "7.1.1",
+  "source": "https://github.com/jrathlev/InnoUnpacker-Windows-GUI",
+  "commit": "418937d9913c67b9abbe93a2e9e725a06f0f2be7",
+  "url": "https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/418937d9913c67b9abbe93a2e9e725a06f0f2be7/innounp-2/bin/innounp-2.zip",
+  "sha256": "f8e45c9676bebc7d7570108ab572673b541fcf7a7d3d24a04319ac6b5315b4e8",
+  "executableSha256": "ab58400460cfda503ec88702dd3d82f6ee207b28e0548c9f8861ef008f85b644",
+  "license": "GPL-2.0 (console tool; not the GUI's MIT license)",
+  "licenseUrl": "https://raw.githubusercontent.com/jrathlev/InnoUnpacker-Windows-GUI/418937d9913c67b9abbe93a2e9e725a06f0f2be7/innounp-2/sources/licenses/gpl.txt",
+  "licenseSha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+  "distribution": "build-tool-only; not included in the Wonderkid installer",
+  "arguments": ["-x", "-m", "-a", "-b", "-q", "-o"],
+  "executesInstaller": false
+}

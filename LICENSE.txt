@@ -1,0 +1,62 @@
+Wonderkid Connector Source-Available License 1.0
+
+Scope
+
+These terms apply to the Wonderkid-authored Connector code in this repository,
+including its build scripts and configuration, and to that code in an official
+or modified build. The Licensor is the copyright holder of that code. The
+grants below are non-exclusive and free of charge.
+
+Personal use
+
+You may download, inspect and copy the source, modify it, compile it and run
+the original or modified Connector for your own personal use. You may keep
+private copies, installers and backups. You may reproduce the included
+Wonderkid artwork as needed to build and run your own copy. Keep this license
+and the applicable copyright and third-party notices with your copies.
+
+Forks and contributions
+
+You may maintain a source fork in the official repository's GitHub fork network
+and submit proposed changes to the official project. Respect the upstream
+repository's access restrictions. If you submit a contribution you own, you
+permit the maintainer to review it and include it in official free Connector
+source and releases under these terms. You retain ownership of your original
+contribution. GitHub's applicable platform rights continue to apply.
+
+Sharing and sale
+
+Anyone may share a link to the official repository or the official download.
+Apart from the source forks and contributions described above, distributing
+copies to others requires the Licensor's prior written permission, even when
+the copies are free. This covers source mirrors, executables and installers,
+including binaries attached to a fork's release page.
+
+You must obtain the Licensor's prior written permission to sell, license for
+a fee, or supply access for payment to any copy of the original or modified
+Connector, in source or compiled form. This includes a paid download, a paid
+bundle or access conditional on a subscription. Renaming a build or making
+changes to it does not remove this requirement. Direct permission requests
+to the project owner through the official Wonderkid Life organization at
+https://github.com/wonderkid-life and describe how you plan to distribute
+the software. Permission may also be given by a representative authorized
+in writing by the Licensor.
+
+Third-party rights and branding
+
+Third-party material remains under its own terms, including third-party
+portions of files that also contain Wonderkid code. See
+installer/THIRD-PARTY-NOTICES.txt, installer/dependency-provenance.json and
+the notices supplied with those materials. Those licenses continue to govern
+their respective portions, including the rights they grant to redistribute.
+
+The artwork permission above is limited to personal Connector builds.
+Wonderkid's name and logos may identify the original project. Presenting a
+fork as an official or endorsed release requires separate permission. Rights
+in the hosted Wonderkid game and in third-party game or mod content are
+outside this license.
+
+Rights reserved
+
+The Licensor reserves all other rights in the covered code. Rights that
+applicable law gives you independently of this license remain available.

@@ -1,0 +1,760 @@
+{
+  "crests": {
+    "yalikent": "ccb3ab05518a",
+    "korfez": "bfa7ac4d834a",
+    "cinar": "28e3d28d6e7b",
+    "demir": "ad732c0370a3",
+    "toros": "90d798a1b259",
+    "bogaz": "87116a14be82",
+    "ovakent": "eebbc39ef691",
+    "kuzey": "cc31d129d1f4"
+  },
+  "kits": {
+    "yalikent": {
+      "palettes": {
+        "home": {
+          "shirt": "#142848",
+          "patternColor": "#78c8f4",
+          "shorts": "#142848",
+          "socks": "#78c8f4"
+        },
+        "away": {
+          "shirt": "#f4f4e8",
+          "patternColor": "#142848",
+          "shorts": "#f4f4e8",
+          "socks": "#142848"
+        }
+      },
+      "homeMask": 74,
+      "awayMask": 65
+    },
+    "korfez": {
+      "palettes": {
+        "home": {
+          "shirt": "#087c48",
+          "patternColor": "#f8f8f0",
+          "shorts": "#f8f8f0",
+          "socks": "#087c48"
+        },
+        "away": {
+          "shirt": "#242830",
+          "patternColor": "#7ce4ac",
+          "shorts": "#242830",
+          "socks": "#7ce4ac"
+        }
+      },
+      "homeMask": 78,
+      "awayMask": 76
+    },
+    "cinar": {
+      "palettes": {
+        "home": {
+          "shirt": "#183c30",
+          "patternColor": "#e4b43c",
+          "shorts": "#183c30",
+          "socks": "#e4b43c"
+        },
+        "away": {
+          "shirt": "#e4b43c",
+          "patternColor": "#183c30",
+          "shorts": "#f8f4e8",
+          "socks": "#183c30"
+        }
+      },
+      "homeMask": 66,
+      "awayMask": 60
+    },
+    "demir": {
+      "palettes": {
+        "home": {
+          "shirt": "#bc202c",
+          "patternColor": "#20242c",
+          "shorts": "#20242c",
+          "socks": "#bc202c"
+        },
+        "away": {
+          "shirt": "#f8f4ec",
+          "patternColor": "#bc202c",
+          "shorts": "#f8f4ec",
+          "socks": "#bc202c"
+        }
+      },
+      "homeMask": 72,
+      "awayMask": 77
+    },
+    "toros": {
+      "palettes": {
+        "home": {
+          "shirt": "#ec6420",
+          "patternColor": "#182844",
+          "shorts": "#182844",
+          "socks": "#ec6420"
+        },
+        "away": {
+          "shirt": "#9cd8f4",
+          "patternColor": "#182844",
+          "shorts": "#182844",
+          "socks": "#9cd8f4"
+        }
+      },
+      "homeMask": 60,
+      "awayMask": 19
+    },
+    "bogaz": {
+      "palettes": {
+        "home": {
+          "shirt": "#5034a0",
+          "patternColor": "#fcd44c",
+          "shorts": "#5034a0",
+          "socks": "#fcd44c"
+        },
+        "away": {
+          "shirt": "#f8f4f0",
+          "patternColor": "#5034a0",
+          "shorts": "#5034a0",
+          "socks": "#f8f4f0"
+        }
+      },
+      "homeMask": 19,
+      "awayMask": 74
+    },
+    "ovakent": {
+      "palettes": {
+        "home": {
+          "shirt": "#f0bc28",
+          "patternColor": "#282420",
+          "shorts": "#282420",
+          "socks": "#f0bc28"
+        },
+        "away": {
+          "shirt": "#74304c",
+          "patternColor": "#74304c",
+          "shorts": "#f4ecd8",
+          "socks": "#74304c"
+        }
+      },
+      "homeMask": 65,
+      "awayMask": 0
+    },
+    "kuzey": {
+      "palettes": {
+        "home": {
+          "shirt": "#1844b0",
+          "patternColor": "#f4f8fc",
+          "shorts": "#1844b0",
+          "socks": "#f4f8fc"
+        },
+        "away": {
+          "shirt": "#a41844",
+          "patternColor": "#1c2438",
+          "shorts": "#1c2438",
+          "socks": "#a41844"
+        }
+      },
+      "homeMask": 81,
+      "awayMask": 72
+    }
+  },
+  "appearances": {
+    "gold-sweep-v2": {
+      "skinTone": 1,
+      "eyeColor": 7,
+      "hairColor": [
+        59,
+        44,
+        25
+      ],
+      "hairStyle": 1,
+      "hairLength": 3,
+      "hairWave": 1,
+      "hairFront": 3,
+      "hairPart": 2,
+      "hairCropped": 4,
+      "hairLine": 1,
+      "hairCropVariant": 1,
+      "hairVariant": 1,
+      "chinWidth": 5,
+      "chinHeight": 7,
+      "jawline": 6,
+      "cheekbones": 8,
+      "faceSize": 8,
+      "faceHeight": 8,
+      "headLength": 8,
+      "headWidth": 8,
+      "headDepth": 7,
+      "neckLength": 7,
+      "jawHeight": 7,
+      "chinDepth": 7,
+      "templeWidth": 10,
+      "eyeSpacing": 8,
+      "eyeCornerHeight": 8,
+      "eyeHeight": 7,
+      "noseHeight": 7,
+      "noseWidth": 6,
+      "lipWidth": 7,
+      "foreheadWidth": 3,
+      "browStyle": 2,
+      "browDensity": 1,
+      "beardType": 0
+    },
+    "dark-crop-v2": {
+      "skinTone": 4,
+      "eyeColor": 1,
+      "hairColor": [
+        12,
+        8,
+        5
+      ],
+      "hairStyle": 1,
+      "hairLength": 3,
+      "hairWave": 2,
+      "hairFront": 1,
+      "hairPart": 2,
+      "hairCropped": 4,
+      "hairLine": 1,
+      "hairCropVariant": 1,
+      "hairVariant": 1,
+      "chinWidth": 10,
+      "chinHeight": 7,
+      "jawline": 10,
+      "cheekbones": 7,
+      "faceSize": 8,
+      "faceHeight": 7,
+      "headLength": 7,
+      "headWidth": 10,
+      "headDepth": 8,
+      "neckLength": 7,
+      "jawHeight": 7,
+      "chinDepth": 8,
+      "templeWidth": 9,
+      "eyeSpacing": 8,
+      "eyeCornerHeight": 7,
+      "eyeHeight": 7,
+      "noseHeight": 7,
+      "noseWidth": 9,
+      "lipWidth": 9,
+      "foreheadWidth": 3,
+      "browStyle": 1,
+      "browDensity": 3,
+      "beardType": 11,
+      "beardThickness": 2,
+      "beardColor": [
+        12,
+        8,
+        5
+      ]
+    },
+    "brown-curls-v2": {
+      "skinTone": 3,
+      "eyeColor": 9,
+      "hairColor": [
+        29,
+        18,
+        10
+      ],
+      "hairStyle": 2,
+      "hairLength": 3,
+      "hairWave": 6,
+      "hairFront": 1,
+      "hairPart": 1,
+      "hairCropped": 4,
+      "hairLine": 1,
+      "hairCropVariant": 2,
+      "hairVariant": 1,
+      "chinWidth": 6,
+      "chinHeight": 8,
+      "jawline": 7,
+      "cheekbones": 10,
+      "faceSize": 7,
+      "faceHeight": 8,
+      "headLength": 8,
+      "headWidth": 7,
+      "headDepth": 8,
+      "neckLength": 7,
+      "jawHeight": 8,
+      "chinDepth": 8,
+      "templeWidth": 5,
+      "eyeSpacing": 8,
+      "eyeCornerHeight": 9,
+      "eyeHeight": 8,
+      "noseHeight": 7,
+      "noseWidth": 7,
+      "lipWidth": 7,
+      "foreheadWidth": 2,
+      "browStyle": 0,
+      "browDensity": 2,
+      "beardType": 0
+    },
+    "buzz-cut-v1": {
+      "headLength": 6,
+      "headWidth": 9,
+      "headDepth": 7,
+      "faceSize": 8,
+      "faceHeight": 6,
+      "neckLength": 7,
+      "jawline": 6,
+      "jawHeight": 6,
+      "cheekbones": 8,
+      "chinWidth": 8,
+      "chinHeight": 6,
+      "chinDepth": 6,
+      "templeWidth": 9,
+      "eyeSpacing": 8,
+      "eyeCornerHeight": 6,
+      "eyeHeight": 7,
+      "noseHeight": 6,
+      "noseWidth": 8,
+      "lipWidth": 8,
+      "foreheadWidth": 3,
+      "skinTone": 3,
+      "eyeColor": 3,
+      "hairColor": [
+        8,
+        6,
+        4
+      ],
+      "hairStyle": 1,
+      "hairLength": 1,
+      "hairWave": 1,
+      "hairFront": 1,
+      "hairPart": 1,
+      "hairCropped": 1,
+      "hairLine": 1,
+      "hairCropVariant": 1,
+      "hairVariant": 1,
+      "browStyle": 0,
+      "browDensity": 2,
+      "beardType": 1,
+      "beardThickness": 2,
+      "beardColor": [
+        8,
+        6,
+        4
+      ]
+    },
+    "brushed-back-v1": {
+      "headLength": 8,
+      "headWidth": 6,
+      "headDepth": 7,
+      "faceSize": 7,
+      "faceHeight": 8,
+      "neckLength": 6,
+      "jawline": 6,
+      "jawHeight": 7,
+      "cheekbones": 6,
+      "chinWidth": 7,
+      "chinHeight": 7,
+      "chinDepth": 7,
+      "templeWidth": 6,
+      "eyeSpacing": 6,
+      "eyeCornerHeight": 7,
+      "eyeHeight": 7,
+      "noseHeight": 8,
+      "noseWidth": 6,
+      "lipWidth": 7,
+      "foreheadWidth": 2,
+      "skinTone": 2,
+      "eyeColor": 8,
+      "hairColor": [
+        26,
+        13,
+        8
+      ],
+      "hairStyle": 1,
+      "hairLength": 4,
+      "hairWave": 1,
+      "hairFront": 3,
+      "hairPart": 4,
+      "hairCropped": 1,
+      "hairLine": 1,
+      "hairCropVariant": 1,
+      "hairVariant": 0,
+      "browStyle": 2,
+      "browDensity": 2,
+      "beardType": 14,
+      "beardThickness": 2,
+      "beardColor": [
+        26,
+        13,
+        8
+      ]
+    },
+    "afro-curls-v1": {
+      "headLength": 8,
+      "headWidth": 7,
+      "headDepth": 8,
+      "faceSize": 7,
+      "faceHeight": 8,
+      "neckLength": 7,
+      "jawline": 7,
+      "jawHeight": 8,
+      "cheekbones": 10,
+      "chinWidth": 6,
+      "chinHeight": 8,
+      "chinDepth": 8,
+      "templeWidth": 5,
+      "eyeSpacing": 7,
+      "eyeCornerHeight": 9,
+      "eyeHeight": 8,
+      "noseHeight": 8,
+      "noseWidth": 10,
+      "lipWidth": 9,
+      "foreheadWidth": 2,
+      "skinTone": 6,
+      "eyeColor": 0,
+      "hairColor": [
+        5,
+        4,
+        3
+      ],
+      "hairStyle": 4,
+      "hairLength": 4,
+      "hairWave": 7,
+      "hairFront": 3,
+      "hairPart": 1,
+      "hairCropped": 4,
+      "hairLine": 1,
+      "hairCropVariant": 2,
+      "hairVariant": 1,
+      "browStyle": 0,
+      "browDensity": 3,
+      "beardType": 2,
+      "beardThickness": 2,
+      "beardColor": [
+        5,
+        4,
+        3
+      ]
+    },
+    "gold-sweep-v1": {
+      "skinTone": 1,
+      "eyeColor": 7,
+      "hairColor": [
+        59,
+        44,
+        25
+      ],
+      "hairStyle": 1,
+      "hairLength": 3,
+      "hairWave": 1,
+      "hairFront": 3,
+      "hairPart": 2,
+      "hairCropped": 4,
+      "hairLine": 1,
+      "hairCropVariant": 1,
+      "hairVariant": 1,
+      "chinWidth": 5,
+      "chinHeight": 8,
+      "jawline": 6,
+      "cheekbones": 7,
+      "faceSize": 7,
+      "faceHeight": 8
+    },
+    "dark-crop-v1": {
+      "skinTone": 4,
+      "eyeColor": 1,
+      "hairColor": [
+        5,
+        4,
+        3
+      ],
+      "hairStyle": 1,
+      "hairLength": 2,
+      "hairWave": 1,
+      "hairFront": 1,
+      "hairPart": 1,
+      "hairCropped": 4,
+      "hairLine": 1,
+      "hairCropVariant": 1,
+      "hairVariant": 0,
+      "chinWidth": 11,
+      "chinHeight": 7,
+      "jawline": 11,
+      "cheekbones": 7,
+      "faceSize": 8,
+      "faceHeight": 6
+    },
+    "brown-curls-v1": {
+      "skinTone": 3,
+      "eyeColor": 9,
+      "hairColor": [
+        29,
+        18,
+        10
+      ],
+      "hairStyle": 2,
+      "hairLength": 3,
+      "hairWave": 6,
+      "hairFront": 1,
+      "hairPart": 1,
+      "hairCropped": 4,
+      "hairLine": 1,
+      "hairCropVariant": 2,
+      "hairVariant": 1,
+      "chinWidth": 4,
+      "chinHeight": 8,
+      "jawline": 9,
+      "cheekbones": 11,
+      "faceSize": 7,
+      "faceHeight": 8
+    }
+  },
+  "fields": {
+    "physical": {
+      "height": {
+        "min": 148,
+        "max": 205
+      },
+      "weight": {
+        "min": 45,
+        "max": 120
+      },
+      "foot": {
+        "options": [
+          "R",
+          "L"
+        ]
+      }
+    },
+    "appearance": {
+      "beardType": {
+        "min": 0,
+        "max": 19
+      },
+      "beardThickness": {
+        "min": 0,
+        "max": 3
+      },
+      "beardColor": {
+        "options": [
+          "#14100c",
+          "#392c1c",
+          "#745428",
+          "#b08951",
+          "#744130",
+          "#8e8985"
+        ]
+      },
+      "browStyle": {
+        "min": 0,
+        "max": 2
+      },
+      "browDensity": {
+        "min": 0,
+        "max": 3
+      },
+      "browThickness": {
+        "min": 0,
+        "max": 2
+      },
+      "browColor": {
+        "options": [
+          "#14100c",
+          "#392c1c",
+          "#745428",
+          "#b08951",
+          "#744130",
+          "#8e8985"
+        ]
+      },
+      "jawline": {
+        "min": 0,
+        "max": 14
+      },
+      "jawHeight": {
+        "min": 0,
+        "max": 14
+      },
+      "cheekbones": {
+        "min": 0,
+        "max": 14
+      },
+      "chinWidth": {
+        "min": 0,
+        "max": 14
+      },
+      "chinHeight": {
+        "min": 0,
+        "max": 14
+      },
+      "chinDepth": {
+        "min": 0,
+        "max": 14
+      },
+      "faceSize": {
+        "min": 0,
+        "max": 14
+      },
+      "faceHeight": {
+        "min": 0,
+        "max": 14
+      },
+      "templeWidth": {
+        "min": 0,
+        "max": 14
+      },
+      "eyeSpacing": {
+        "min": 0,
+        "max": 14
+      },
+      "eyeHeight": {
+        "min": 0,
+        "max": 14
+      },
+      "eyeCornerHeight": {
+        "min": 0,
+        "max": 14
+      },
+      "noseHeight": {
+        "min": 0,
+        "max": 14
+      },
+      "noseWidth": {
+        "min": 0,
+        "max": 14
+      },
+      "lipWidth": {
+        "min": 0,
+        "max": 14
+      },
+      "foreheadWidth": {
+        "min": 1,
+        "max": 3
+      },
+      "neckLength": {
+        "min": 0,
+        "max": 14
+      },
+      "neckSize": {
+        "min": 0,
+        "max": 14
+      },
+      "shoulderHeight": {
+        "min": 0,
+        "max": 14
+      },
+      "shoulderWidth": {
+        "min": 0,
+        "max": 14
+      },
+      "chestSize": {
+        "min": 0,
+        "max": 14
+      },
+      "waistSize": {
+        "min": 0,
+        "max": 14
+      },
+      "armSize": {
+        "min": 0,
+        "max": 14
+      },
+      "armLength": {
+        "min": 0,
+        "max": 14
+      },
+      "thighSize": {
+        "min": 0,
+        "max": 14
+      },
+      "calfSize": {
+        "min": 0,
+        "max": 14
+      },
+      "legLength": {
+        "min": 0,
+        "max": 14
+      },
+      "headLength": {
+        "min": 0,
+        "max": 14
+      },
+      "headWidth": {
+        "min": 0,
+        "max": 14
+      },
+      "headDepth": {
+        "min": 0,
+        "max": 14
+      },
+      "sleeves": {
+        "min": 0,
+        "max": 2
+      },
+      "undershirt": {
+        "min": 0,
+        "max": 2
+      },
+      "sockLength": {
+        "min": 0,
+        "max": 2
+      },
+      "undershorts": {
+        "min": 0,
+        "max": 3
+      },
+      "shirtUntucked": {
+        "min": 0,
+        "max": 1
+      },
+      "wristTape": {
+        "min": 0,
+        "max": 3
+      },
+      "wristTapeColor": {
+        "min": 0,
+        "max": 3
+      },
+      "ankleTape": {
+        "min": 0,
+        "max": 1
+      },
+      "gloves": {
+        "min": 0,
+        "max": 1
+      },
+      "gloveColor": {
+        "min": 0,
+        "max": 7
+      }
+    },
+    "motion": {
+      "celebration1": {
+        "min": 0,
+        "max": 162
+      },
+      "celebration2": {
+        "min": 0,
+        "max": 162
+      },
+      "runPosture": {
+        "min": 1,
+        "max": 5
+      },
+      "runArms": {
+        "min": 1,
+        "max": 10
+      },
+      "dribblePosture": {
+        "min": 1,
+        "max": 5
+      },
+      "dribbleArms": {
+        "min": 1,
+        "max": 10
+      },
+      "freeKick": {
+        "min": 1,
+        "max": 20
+      },
+      "penalty": {
+        "min": 1,
+        "max": 7
+      },
+      "corner": {
+        "min": 1,
+        "max": 10
+      }
+    }
+  }
+}

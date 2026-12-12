@@ -1,0 +1,21 @@
+Wonderkid Connector v0.1.11 — Windows preview
+
+Close Football Life and Connector before updating. Setup keeps your existing
+account connection, careers and any match result waiting to sync.
+
+Match recording is unavailable in this release.
+
+To play matches yourself, install SP Football Life 2027 by SmokePatch,
+apply Update 1.2 (27.1.2), then select the game folder in Connector.
+Browser simulation requires no installation. Setup includes Node.js and
+Python for match preparation and Pillow for local menu images.
+
+See THIRD-PARTY-NOTICES.txt and dependency-provenance.json in the installed
+application directory. Published Connector releases are available at:
+https://github.com/wonderkid-life/wonderkid-connector/releases
+
+Wonderkid is not affiliated with or endorsed by Konami, SmokePatch or
+New Star Games. Connector connects to https://wonderkid.life; you do not
+need to enter a website address or port.
+
+This preview installer is unsigned.

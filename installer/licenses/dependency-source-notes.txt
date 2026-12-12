@@ -1,0 +1,18 @@
+Wonderkid current dependency/source notes — v0.1.11
+
+This notice describes the current Wonderkid Connector distribution inputs.
+The package includes Node.js and the embedded Python runtime. The Windows
+compiler and its reference assemblies are build tools only.
+
+Pillow 13.0.0 core wheel retains its complete MIT-CMU and bundled-library notices
+and SBOM. Pillow converts menu images locally.
+https://github.com/python-pillow/Pillow/tree/293218ad059d994baf1777d882911bed6a49704a
+
+Existing reader/license notices are separate from rights to processed game data.
+Current menu algorithms adopt bemaniutils under the retained Unlicense:
+https://github.com/DragonMinded/bemaniutils/tree/1e66fcd780afb3088ce8e78c88615a143db492ee
+See dependency-provenance.json for exact current hashes and source mappings.
+
+No tool-code permission grants distribution rights to game CPK content,
+textures, motion/skeleton data or locally generated game-derived menu output.
+Wonderkid has no official affiliation with Konami, SmokePatch or New Star Games.

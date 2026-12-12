@@ -1,0 +1,349 @@
+{
+  "integrations/sider/wonderkid-highlight-events.lua": [
+    "11ed0bb879750bd342d4c06f2eb303bb2fffec5940f2e976efd8135f1dd288a4"
+  ],
+  "integrations/sider/wonderkid-highlight-video.lua": [
+    "6071fd5947972a52edc03f1c3de69a557cb6ae6881304e84fa65f2666d491ac5"
+  ],
+  "licenses/CityHash-MIT.txt": [
+    "3ed00dd93c75655599456c83cba2f69c6824fd53f24fc24206ba27b65057709d"
+  ],
+  "licenses/FoxEngineTemplates-MIT.txt": [
+    "accf06ac61da0e7d7e27541ad7301c94e08c8e1eeb56c90b44208f6cb60a42b4"
+  ],
+  "licenses/GzsTool-MIT.txt": [
+    "a79bcacec866c51391f1fd3642e08a8b9f46b7f376a5bc76b8712cb17cdc0c5d"
+  ],
+  "public/career-clubs.mjs": [
+    "fb8cf1c77fe7cf83c44462a21094500dd3d9c3a8124a85c390fbb4f208782b80"
+  ],
+  "public/club-crest.mjs": [
+    "9ae9de8e4f8f719ccb68ed7919378c5e839700c90121ea3e5e7d9b5b8a6025d1",
+    "cac12252d06e2ad00cb0f65fc8607c30fe0c4b453a52639acb09442e4aee758e"
+  ],
+  "public/club-kit-designs.mjs": [
+    "65be978d07de848f98f21649735671eb473c2c6bc52fa5b0b310ef5db1759e4b"
+  ],
+  "public/currency.mjs": [
+    "8ecc9795f9a31477764c930bc40453641033b0befce7925e5ef02a7996bd40d7",
+    "e5849fafeb7d5174acd782227546e371879f67fe6767749db602d91439fc1ed6"
+  ],
+  "public/fl26-equipment-catalog.mjs": [
+    "11e777225f30ae23e2135cc02e580c40347841b31d462e7e457ecd234164cb86"
+  ],
+  "public/kit-palette.mjs": [
+    "7e0470ebffa1d1f8a20e2602406b79fcb5dfc161070f4821c41118fe6b904aee",
+    "f01152c008e13fcf41487199266397443f3cc1533ac113fd086becbabca92226"
+  ],
+  "public/performance-data.mjs": [
+    "8be3358dd8afa8537f0eaf8a8942a661043f2b2ce0347930709b58530996aea3",
+    "a7ecd6dd41b62f84e00b089fead52c50bdee7db6bf6c1e7b52282a03b4c4de65"
+  ],
+  "public/player-appearance.mjs": [
+    "85bfcde6618090a79f1153339933b70f397a498cb1fccc5880c84a1c1468fc3c",
+    "aa2bda8a2175a1c89ac42857870c4ee40dad8d1321f8687ca268e463241fdb4e"
+  ],
+  "runtime/WonderkidCredential.exe": [
+    "9db3707cba98278ae9ecc215409aca331a56ef7e35177743d220788c68f1adc6",
+    "7157bee442b19e83cdc334e99bb50567d9785bab4e615186b5a70d26a42ff020",
+    "f6878197189b654ec532ac6f19b667572049115fda9bf628ef5f84354fa77720"
+  ],
+  "src/bridge/direct-match-acceptance.mjs": [
+    "2dcfc9a3b1e7f7adf3d43064a4cad930f0309ec919a47c978248dfb8b66f1d5d"
+  ],
+  "src/bridge/fl26-appearance.mjs": [
+    "7b5e13824157da74c18f7371745761a878e8ab7c5f34f8d63a80e42ed2024b31",
+    "c139ec4b4b5517f88d40a03f91e8a98f55eadfad87344840db33a8bd03b080d8"
+  ],
+  "src/bridge/fl26-commentary-loader.mjs": [
+    "d0ed3685df9605c0690f9739789c2f1d83c2bc4c00aa9e55ffaf89af163aa0ee"
+  ],
+  "src/bridge/fl26-commentary.mjs": [
+    "130c451159073f2666b7d105aa4b45cc37685f90d9d7eef32804db2a9372d59a",
+    "7da29e8c895ddbbbca380e364dd6c64d2a4f7a2801399c060c23e760b2977b7b"
+  ],
+  "src/bridge/fl26-crests.mjs": [
+    "6932c80af933d43c79284ee5b37051ecd60684e6e9579000860163a3c22e1f14",
+    "92d7d0b21bb36f5ab162ae07785add747ef4a07e35b3c9d2cce5d23770bb920f",
+    "af8aa07b9c454ab5f9b45e0bf1ce791e76290745def1ec560c5b83be1cdac5e2"
+  ],
+  "src/bridge/fl26-database.mjs": [
+    "1a921efd6b35632b941a9a9562f28b71cea568f0aaee9a8d65a7346c23fd3a3f",
+    "4d5aa5e20012e103587684eaf796f45ace5b5f6a16ac7fa3bb796ab572ee8035",
+    "f2148fdb6e77e8c397e517316587a42df8b6504ccbb2eaeb19f493a9eb34a49a"
+  ],
+  "src/bridge/fl26-kits.mjs": [
+    "21bbc2a22c6e005bdae1a2859dc22f2591cca4a7de04a574d34851d10a2b6366",
+    "365461c5c0caabf966d6792ef15f17a21e4e5a2938a583ca18735c9d920384dd",
+    "79e86c859854cd1c13038af8ba03dbab807e6c8b39fb557fe1fc3c9b6856535e",
+    "8a0e818d969cfe202d0eb7c0eda7c0b596c3ea4be49f629e64c0e0fc379da69c"
+  ],
+  "src/bridge/fl26-motion-preview.mjs": [
+    "43bd6b62be995820b96f3f5d96e0910bf5bfdc090b8791225e5abe0579847aa6",
+    "ff94f36c133500a8008c2602093c04920d7c2d7486dc36c26f939aeb06cc7295"
+  ],
+  "src/bridge/fl27-warm-session/lifecycle/highlight-events-factory.lua": [
+    "a1494f21d0e92644fe226803e356caa9defada9820b85545e44ae03ca65c7ab3"
+  ],
+  "src/bridge/fl27-warm-session/lifecycle/highlight-factory-manifest.json": [
+    "3c2a5b10ed92c0630fc76fb2c6671eb679bc0e1f889ac55aa91d90d897fcbfd7"
+  ],
+  "src/bridge/fl27-warm-session/lifecycle/highlight-video-factory.lua": [
+    "49854192ab2ad2620805ae2b3d4c91a95e42dda07c444515718cefc4710d997d"
+  ],
+  "src/bridge/fl27-warm-session/lifecycle/native-warm-highlight-jobs.mjs": [
+    "0b5c91f8ff581b6c3f77bd01989d72c69cde27e3d4581a332feb48f79bd6e3f4"
+  ],
+  "src/bridge/fl27-warm-session/lifecycle/native-warm-highlight-worker.py": [
+    "a24aeb3f9f9ff69b9b7a558a922cabaf9e15284283d6965e45e6a8d5105e42cd"
+  ],
+  "src/bridge/fl27-warm-session/lifecycle/native_warm_highlight_owned.py": [
+    "ca1f5a681395aeed11e019cdef9ab3c9169ee8132d037421ca1c6d8326014621"
+  ],
+  "src/bridge/fl27-warm-session/lifecycle/warm-highlight-settlement.lua": [
+    "fc558fb0c5f566860f4c4af9a48bf2a0d337bfe061efd09fa6605254dda30171"
+  ],
+  "src/bridge/fl27-warm-session/lifecycle/warm-highlight-worker.mjs": [
+    "1cc20016ee1bda60cbec8504e1023997610d712fd8948800a3b525f7443cef65"
+  ],
+  "src/bridge/fl27-warm-session/result-routing.mjs": [
+    "f8ffba93aa034096a7e719b80ddef29b10540687209820cf2346e526e807049e"
+  ],
+  "src/bridge/football-life.mjs": [
+    "2e568f9f34c210a62c1dfc9a2df2054366361c0efbcf3ebb38656623030aa8c4",
+    "2f869f963d1234e982bc11be96341405137da0b123db95e05b975f6c3ba2877b",
+    "5047dac350a20aa7f4855b238fb4b35d1faaa221994fcc2d6fa6c40356a5fb20",
+    "833f80ec4a16c9222c650ae21942cac95c51975358e11a9b6476953650523452",
+    "b4937cdd0c77f834b95493eb51a4de99735c2913e44b7d4f482822b8727fb036"
+  ],
+  "src/bridge/match-plan.mjs": [
+    "12d173c681daaa83bf05e2f9af62ae42c23909794c9b4e05235cfe04836c9837",
+    "39541bfea155573084ea5cfde9f29e1881ff5f132673c7ee86231460cc1879bd"
+  ],
+  "src/bridge/native-diagnostics.mjs": [
+    "4294c24fb55db381b164eae43ae792d792d2343ca5ea59c1d7cf76360761ea31",
+    "bdcdaa72c0a4d1904f2677809c8d3fe721ec2269c0ee532d31ba54c97993d454",
+    "f7e1ac22ea44531ebfd6be31ec703562d98851f1d8ec93ff838bb7ae79333cac"
+  ],
+  "src/bridge/native-highlight-files.mjs": [
+    "ca4910cde39ae6ab0698124dd9321379f81ec0d63ceaf48cde90265df99cc154"
+  ],
+  "src/bridge/native-highlight-jobs.mjs": [
+    "c5f4cc6658976ab690b82225c2ae71337b2f90b3ae1d309330dd35ecd638a378"
+  ],
+  "src/bridge/native-highlight-worker.mjs": [
+    "8183110dab880e73defa5c15da64db1b38d8895889d593613ea39dbceaa8bef3"
+  ],
+  "src/bridge/performance.mjs": [
+    "0ad7ae92428a94891fd4580ce8e81c32e474b494bd061996037646f286673016"
+  ],
+  "src/bridge/protocol.mjs": [
+    "020e7c7b771395bc029a8c44d0c97be74019cc0f1316fb218f82548985d1bc4f",
+    "7406a7cdd4fd6021ee903641b1b06a1ea17723149224d535afa9edaf877cc1fb"
+  ],
+  "src/bridge/stadium-preview.mjs": [
+    "471a0e7612fdf9a052b0a9d32ceb6eedbcfad97e939d2815cf54e4716f840edf"
+  ],
+  "src/bridge/startup-acceptance.mjs": [
+    "242694d039802059bcd162e681aa80b4a6128521a5e5913d93f1978790b8bc6e"
+  ],
+  "src/core/career-market.mjs": [
+    "d0d20730e52ab36919a71305247146304838a34681491ecf926ea783ff178b8a",
+    "eda6685290e344fcf7693c09e6fbc2336491b7065bb768f5ec01111516acc12c"
+  ],
+  "src/core/career.mjs": [
+    "215bd400c57c44233e12872830bb9287ff6b2ee0e1628b8b02f1d5967059a565",
+    "c203a18593b7f91fa709ad54a90a9da089612ad5ae0ab38b3a71118c18c70539"
+  ],
+  "src/core/club-coaches.mjs": [
+    "50742fe6ec8ee197ae49afdd296881fd678c180722c9514d428305639fdfbc5d",
+    "8b007a673df86ed72e67aa0ea67d8c5079f010ee64a0a0d12006c08e7f6656a0"
+  ],
+  "src/core/club-roster-identities.mjs": [
+    "24754f3932d20e936917586c80cd0c92f9940c7571774ee092d677ee9a7ee0a0",
+    "2d84f1bfb3544978bbdf805ee52b0c1fc75c6b423152a4bd489706fb17661725"
+  ],
+  "src/core/club-world.mjs": [
+    "2204db929d7194d261cef59000ff178f82d2d42c84ce187c4e8557e66fa977c0",
+    "9aa46778ad96c643f242d0591daddb1b0faded791060fe323b9095abcf501584"
+  ],
+  "src/core/economy.mjs": [
+    "0e893dda49ca692a6b00f3c1cd3d1f7dc384098867392ca44c72c0aa85e949a8",
+    "982ce4cb3b705249ce108e7cb4d3fd3f660e5eb12d634bd576f0a2fa85842edc"
+  ],
+  "src/core/expanded-story-catalog.mjs": [
+    "8ff933dd0b6f1d4cc12b604e76601b0f24a5da5649028b89b2cf69f7468f3164",
+    "ddb77a76e53d9628a92a94edd4f25dae8f1e792fe5ef04415a064d9537e74186"
+  ],
+  "src/core/legacy-english-data.mjs": [
+    "43c16d1f34ce8650c43f0652735beaebcf2a02fd91d391d169e9c58e915f4ce8"
+  ],
+  "src/core/legacy-english.mjs": [
+    "e35cac979f3cb822bb16bbb7abeaf72b3ae9b7fff1daf4231c89f12cf6e0273e"
+  ],
+  "src/core/lifestyle.mjs": [
+    "1b0d83cd00a25734419f2ceed8cfd8a4bf62189a644865ebb6509c06923b4d16",
+    "49f2ecb5d20e212bde1b69f4d26ddea4363b27626bf5624d4f543c919176cc42"
+  ],
+  "src/core/modern-life-catalog.mjs": [
+    "8f681c8e6afbfc01d47439f0ddabc96aa3e8c07d5bd37548d797ca8cc4eea69a",
+    "c15995ad13f6c83d3b4bc191342b09a308df76676fd5201996ecc2ac6bce0280"
+  ],
+  "src/core/modern-life.mjs": [
+    "303be9fc61dcfc87509114766c4f152af25b6e4af1c2265389d869d92fa917c0",
+    "d2aebc8a9b74187f8629e37115181539a7e64238596879c057999676d01e395f"
+  ],
+  "src/core/modern-story-catalog.mjs": [
+    "b8c86253098f060bb357757ab2d6387ae1f5376bc2f4ee28e6afb4b98c462293",
+    "f7720cbc168f111109b1df6d7c70c1dbb1761f53dc692e2b901b31da938cac1f"
+  ],
+  "src/core/pes-training.mjs": [
+    "d7e2c4174d6b170523f4c9e7d7e17fe31755ddf0829edf98d229f89e89aa5fae",
+    "f911f55fba25e1169c2279ca569c21e8dcd99ed387a2ac80cc9d66b998af80e3"
+  ],
+  "src/core/pes-trait-catalog.mjs": [
+    "09e7b4471d50d29ff8751ebf1f371450f7f97e5def6095e58cc2af19b46ef58f",
+    "aed61d0ffe2aab9391659fc425dc72f5f69160f4ee0a6de7ccdb1dc3ef9d8261"
+  ],
+  "src/core/pes-traits.mjs": [
+    "990e3176ca51d1d6e39b75ee36241d3a91b9a84c7f4dd3274b5d9f6a3f6c0536",
+    "a3c0c26103d3ab9e8c2bf5cbd98c58b2030132422abfa762da7028272eb53d6e"
+  ],
+  "src/core/player-customization.mjs": [
+    "6e478c519ac6ee080442234acdf785014ed55c42998bc3129f205ac36a85bc94",
+    "8ed56af017e6c8bb2ce63769a64c183a81ec9d618cc54e0c9c1010846508dbec"
+  ],
+  "src/core/player-development.mjs": [
+    "3024814198cc23cd9f8adadf3eb6d0cc40c0f859de775e745fb4167d5d316d12",
+    "52edc4d6185f612a065e0ec2fb647fa2676f36bdf6c54e98ff42095bdc0f69fc"
+  ],
+  "src/core/quick-match.mjs": [
+    "73f2cc4dfdec9157c6149dfef786a105c283418d9dcb15f3b19b9a87b8388707"
+  ],
+  "src/core/social-person-ages.mjs": [
+    "a1d6bd73aaeb09f8aa8905a5ca773a307c24892a4823c0edc385e8b016cdf43d"
+  ],
+  "src/core/weekday-social-expansion.mjs": [
+    "4f67bb47a5e3b2fb5d95ea8b92f8d3af4a2603469fc2802501ebe438e8f79847",
+    "ced1e5b8d8737ef86632d7632f6eb201cdd090e4f45dca05c5c2f74ca3e9baaa"
+  ],
+  "src/core/weekday-variety-catalog.mjs": [
+    "4463c728fd8ebaa2254a45ad16d00ad6c507aea3bad7b89f7efeb26efc9f4583",
+    "75baf46698fefa710197dfbf2ee6dd1403503f46a1dfff21090e86674eb66a77"
+  ],
+  "src/core/weekly-life-catalog.mjs": [
+    "2fc8c546f683e3217bca2525235fe22eaa2be65f6b858d06dfe38c16519d8ba7",
+    "514bd0f6e07df5368ae056ff02965285ac820cc640ef9caf39b26cfd12cfc77f"
+  ],
+  "src/core/weekly-life.mjs": [
+    "db0f7e9dbfcea403f7ccbd0c78373355d5f4e4a1d55e6193277c0e0c26dfd8da",
+    "f30701fa2e9b6ee4ebb9b6257d4dc0a835c10c40b4f08a247c360eab2d24f7c8"
+  ],
+  "src/core/world-identity.mjs": [
+    "7f37d30d2862f5e355ee05dbbaf69b03b2cf9fc49b9c97dcf9a56e091e9d13da"
+  ],
+  "src/storage/highlight-settings.mjs": [
+    "74fae7b58a050b0a0b5ca5be11c7ff02334bafdd91623a886d47188fff646cf9"
+  ],
+  "src/storage/highlights.mjs": [
+    "3b8572b69a65ddb2f367d6c5db647a41ab3743a6d622bdbeb5db61048825674f"
+  ],
+  "src/storage/native-highlight-archive.mjs": [
+    "dc6d39fbffabcefda8f159821cc8c27106ce8534846ea8089c62dcfea3c37d39"
+  ],
+  "src/storage/native-highlight-retention.mjs": [
+    "d300f2218e0354e69246a78f4509b19472ab62cf557a563ab51566b083ca7ff0"
+  ],
+  "src/storage/publish-native-highlights.mjs": [
+    "211e0db5aa378b724de0a147d7072be9d9eec77ea78e3e455ef43e885040cba2"
+  ],
+  "src/storage/store.mjs": [
+    "65bc18822f1b0588785fbce88f3a92d7dc6c6aaa73e1435ddff1453ef1d4f6a0",
+    "ed6582f7e298b53be459891a60e57c4e7e23f29587a66f908a67df6ad6883ac1"
+  ],
+  "tools/clip-native-highlight-playback.py": [
+    "1c2de7fd780c77b7051e36e76a1dde06543b0f3e7f5404e7fa1427fdd54ebae0"
+  ],
+  "tools/extract-fl26-appearance.py": [
+    "02db6721ee17fa5aa673c50b9776e8939c9a0d8eacabaee9a237caf2ce84df60",
+    "284b6d3d3edec9c89448b1f47c39ed36d0852a9e8d16d63cf611c6c3e8a0967b",
+    "6ad846fa74f53e4a327b7fd747fbd5e3798d25f681299878fad6f6e9255ba363"
+  ],
+  "tools/extract-fl26-commentary.py": [
+    "33679f8ba51fb30cb7a898131c51aab2e0a36e118521f7339f978c2ea7a04e9a",
+    "c0dfae2134ea6c367b25a514c502d2e73a223d8cfd12699ae8205f671883d67d"
+  ],
+  "tools/extract-fl26-kits.py": [
+    "1c12ba8d38879870ee6de02023bc2f47ed2cb4fd3c60f60b9e7a2f56dc2bb697",
+    "95fa82341e76870bda2bc1e4cf8879dcbf784152432ea553d1fdd8b6a1d5f475"
+  ],
+  "tools/extract-fl26-motion.py": [
+    "1ef41e59ceaf7350c248f2fdf62a81d95463226c6f4b055dcdeadcbb4d6e99ed"
+  ],
+  "tools/extract-fl26.py": [
+    "1eb5fae6ff097a3ec3d3b4df73e977fa46ebac5e4951ff4f823575bf18e97fd2",
+    "56b6c0af5e5af7d7b26ae652418be1dc6f3a39b4d53c9071b5287dd618515fb1"
+  ],
+  "tools/lib/native-goal-observer.mjs": [
+    "439d72638589dbfbbd39029b89021dcaeac65afe19e6cbc05a9d3b4b3c7ee59b",
+    "9bf3652de66b12635097058f3926d4db73fb7faea7b58640688ee83804af0efa"
+  ],
+  "tools/lib/native-highlight-capture.mjs": [
+    "5a99143bdce3d6d75ad3a072fd3f11809ac5350ac65cfc75052208d73296d60c"
+  ],
+  "tools/lib/native-ui-review.mjs": [
+    "182c22e33703d26b495556e69f2bd3e66baec8715f3407ddaacb075e825cc0c1",
+    "49987f92afda4f31965a35c781c9a50ffdad9d83604eddb4dec7e25e2fc38531"
+  ],
+  "tools/native-highlight-finalize.py": [
+    "4097ed184872d942ee690fdaa962280fa87b5911dbbe75fb3839bce46b1ad032"
+  ],
+  "tools/native-highlight-worker.py": [
+    "720afcd9d38e6cda2495e1b5b01036bc08dc58f59f5779517900c92d4de67615"
+  ],
+  "tools/native_highlight_owned.py": [
+    "410142e2b855271fee08f5b0d94b1660918eca1d718bd0d10cc7846f4a7d8f95"
+  ],
+  "tools/native_video_encoder.py": [
+    "b6b6888450e0ca88b083994c499f8a208fc504030157d458e52eac22cbafb7b8"
+  ],
+  "tools/native_video_mp4.py": [
+    "6de363a434363476e54f25ef6f2a5c8c21376e0b16afed928d68fc3adf142e5c"
+  ],
+  "tools/native_video_pixels.py": [
+    "a2084c5fe7f56fcc880d06e1f6440616fcbc23a42e83c1e95ca56f86f7590d76"
+  ],
+  "tools/prepare-native-highlight-runtime.ps1": [
+    "2459a5889f314c87e1e44ee31eee5b8261fed47f3f97de4056fa78afe09399bc"
+  ],
+  "tools/record-native-engine.py": [
+    "da0eb7cfbe73b4e768bd06c2e6427ffb183f5b8281ef24d124dd21187bc3ac8f"
+  ],
+  "tools/record-native-window.py": [
+    "880c95938fd9989bee23a5d841709732eee3f6e27e2ab8884896a4e7a9266250"
+  ],
+  "tools/vendor/fl26/LICENSE": [
+    "ac40fd219f48aa7ce18bc4d5cdb952eacf310ffa0ba50dc7137a63fa924cc2b8"
+  ],
+  "tools/vendor/fl26/PROVENANCE.md": [
+    "cfd005a7d82594ddd7554d714c0e7ce88f64fc72e2afb41e5ff684af9ac2b5c5"
+  ],
+  "tools/vendor/fl26/cpkread.py": [
+    "59750bcfa46abd318bddb6b47168fd7b3115e366b1ffaf114b9c9410567602a8"
+  ],
+  "tools/vendor/pes_gani/LICENSE": [
+    "999d264edb7c0e586e385e261072461a399b25be6d2198433c3ce71a0c5f176d"
+  ],
+  "tools/vendor/pes_gani/PROVENANCE.md": [
+    "e0dc08c0a65b5caa79f9ee0c1c38b378e7a3208390d92cfbc6ad4a66785f1881"
+  ],
+  "tools/vendor/pes_gani/foxhash.py": [
+    "afadb50675a383cfa7e5c23ede7dc8ca501c30425b4f241e2e4631be21752627"
+  ],
+  "tools/verify-native-highlights.py": [
+    "4b1eed102afde8c7274efb029fe23ec34c4b40d09839c65ef2742ba086fe8b87"
+  ],
+  "tools/wonderkid_motion.py": [
+    "801622c1176a9bbe22d94ef862fdb52fb3ce09e6d448f39010de416728c3823e"
+  ]
+}

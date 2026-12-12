@@ -1,0 +1,2108 @@
+{
+  "schemaVersion": 3,
+  "enabled": true,
+  "mode": "local-cpk-recipe",
+  "themeId": "wonderkid-matchday-v16",
+  "nativeBuild": "fl27-27.0.0.0",
+  "gameExecutableHashes": [
+    "327c6df6c485f4993111f3dbb84315b49447aba5b120caf4267d7a0324983454",
+    "64382330cc98f0231dac69d4e977b1113a3b0aa244614a65b99415a36542a2c0",
+    "ef263e8533d7bf1470c7e67b33a3ccdb5b31114bdf57ea47c3cb75b6a09642d1"
+  ],
+  "webHeatmap": "web-density-v1",
+  "recordsBackdrop": "matchday-print-v5",
+  "recipe": {
+    "path": "recipe.json",
+    "bytes": 131644,
+    "sha256": "e2c30603ce58ad2d9ef3f002647266c457ad1e3f2f5a7d9de6feec54f3ec4376"
+  },
+  "converterFiles": [
+    {
+      "path": "tools/runtime-wonderkid-ui.py",
+      "bytes": 4549,
+      "sha256": "a75b9d427c9479bd9a9af12f18d3fb4fa3798459cf4ad2e1a417f0a00a6248fc"
+    },
+    {
+      "path": "tools/wonderkid_local_recipe.py",
+      "bytes": 12791,
+      "sha256": "c027ae3e10a3031d90c68c4f5a05edd3cde16c5e742d3345527968b09fc94f6b"
+    },
+    {
+      "path": "tools/wonderkid_local_source.py",
+      "bytes": 5087,
+      "sha256": "97725780b4e25d3b8cd81f9583e304c56c51e54a1ba966676b4ecc95a1045b28"
+    },
+    {
+      "path": "tools/wonderkid_ui_codec.py",
+      "bytes": 17007,
+      "sha256": "beca26d72f0915df43380ca5bb020d6c5a33e47807c514291df56955cf24ee0f"
+    },
+    {
+      "path": "tools/wonderkid_ui_common.py",
+      "bytes": 13754,
+      "sha256": "ff8d12446fbe46d00c7576bf8c15de79516a822ab8c74f961b216fc5466aa19d"
+    },
+    {
+      "path": "tools/wonderkid_ui_selection.py",
+      "bytes": 14111,
+      "sha256": "c763a2d14e746bc5aec639263ed3436974e6fc445cf14d346400fbb5085328bd"
+    },
+    {
+      "path": "tools/wonderkid_ui_pause_selection.py",
+      "bytes": 11431,
+      "sha256": "1048f1816893009881bcbecbc1482bc83a1adac42f45e283aff591df6e4e02bf"
+    },
+    {
+      "path": "tools/wonderkid_ui_footer.py",
+      "bytes": 6155,
+      "sha256": "fabd9ae911f2262c5d0f3359a992659b28e5f94b1ff11df7b7074400fc18b6ed"
+    },
+    {
+      "path": "tools/wonderkid_matchday_tips.py",
+      "bytes": 6169,
+      "sha256": "1d00e64334226d34a161fed283c598276bf7f0e4fdcb02a9f8d0c300aee87051"
+    },
+    {
+      "path": "tools/wonderkid_matchday_layout.py",
+      "bytes": 16778,
+      "sha256": "d238027bb7cfeb2aeb264abfb9df30634d9da2a65869195caf3139078726f4cb"
+    },
+    {
+      "path": "tools/wonderkid_matchday_type.py",
+      "bytes": 10583,
+      "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+    },
+    {
+      "path": "tools/vendor/cpk/cpkread.py",
+      "bytes": 4928,
+      "sha256": "59750bcfa46abd318bddb6b47168fd7b3115e366b1ffaf114b9c9410567602a8"
+    }
+  ],
+  "artwork": [
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplangamefield.png",
+      "bytes": 10245,
+      "sha256": "db1ca1f16af133c3fcbcd92d32d38a0f9f845e6c1f5e93f81c0bcb8b746f0ce9",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          }
+        ],
+        "operation": "Original field drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplangamefield-ts.png",
+      "bytes": 10245,
+      "sha256": "db1ca1f16af133c3fcbcd92d32d38a0f9f845e6c1f5e93f81c0bcb8b746f0ce9",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          }
+        ],
+        "operation": "Original field drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplan-mainchoiceplate-0.png",
+      "bytes": 704,
+      "sha256": "28fed011b5ed74be7c1924c4b5241a1e2ec97681b689d065466dd49a7d9fd7cf",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          }
+        ],
+        "operation": "Original tactic choice surface"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplan-mainchoiceplate-1.png",
+      "bytes": 764,
+      "sha256": "8098b9510ceb23e78a37dd6cfdb93d39694b4849b605bd9ca9136f518e918e0b",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          }
+        ],
+        "operation": "Original tactic choice surface"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-9.png",
+      "bytes": 722,
+      "sha256": "1305a6b7c4bc31f5b8f9054f58614cc831331e10fdff7c14308779a7edf71045",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down-right-selected.png",
+            "bytes": 900,
+            "sha256": "4270162e2cfb195bea61e0d55e9cf2f896c7cd8af2f621c0ed2528d5c390561e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-8.png",
+      "bytes": 791,
+      "sha256": "b428a906fd326212309ecc4d149036b69d2cf78e939ef7ea9462c15bc7922d48",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-right-selected.png",
+            "bytes": 852,
+            "sha256": "f9387724f5ffb95904ab5b4a825c68b4eb1bf072f8b8d6124600ebf547c9ba50"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-7.png",
+      "bytes": 779,
+      "sha256": "a991944e5984f9c834970c1e115a7dbb6b338d99675a252365165faa4324643c",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-right-selected.png",
+            "bytes": 867,
+            "sha256": "d94871765fe28a84a3bc1a2e5303f2d7f61487e28a7bc6d4956782169b6bb80b"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-6.png",
+      "bytes": 770,
+      "sha256": "a74f7777bf4c9bffe00edb7ba432eab0903e90314e4272e4642a704440fc2f9a",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-selected.png",
+            "bytes": 1090,
+            "sha256": "e4e2d20a0b20bd4a4ea54221953f4e132fc271d397edb7116a68c3bf93b686e5"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-4.png",
+      "bytes": 818,
+      "sha256": "e5a5ba5bc9f6bfceeae8fb5204012505e3e24f582236c560fa6a423823280a14",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down.png",
+            "bytes": 1119,
+            "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-3.png",
+      "bytes": 800,
+      "sha256": "8de6518d44f091ab8edc2b83843d5f99b8ace5ab5d2636b3e0c12f1a2f8a3e38",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down-right.png",
+            "bytes": 944,
+            "sha256": "ecff27bdc8c8582656019ece5c9ec2f51d2d51dafeb2747b0e1cb3a1dcc82125"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-2.png",
+      "bytes": 846,
+      "sha256": "469a52c6e0b95022ff5a05c539b3892344940064bafa5967ae8af566b4133be1",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-right.png",
+            "bytes": 870,
+            "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-1.png",
+      "bytes": 852,
+      "sha256": "e4ed6a220c8f9bfe837685a1ebdf81a725f5e7913611223b1397940b39acf496",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-right.png",
+            "bytes": 944,
+            "sha256": "97a0c961307344a350c41d848db04ab9c81d4a69804d81bac9dad4264eb8b570"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-gameplan-gmplaniconcondition-0.png",
+      "bytes": 846,
+      "sha256": "df7fa663fbabe3145c399558fe1529f576a9e008ccd038aadaddf958f6fd6618",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up.png",
+            "bytes": 1134,
+            "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-matchmenu-matchmenu-plate-plate-4-0.png",
+      "bytes": 692,
+      "sha256": "f0dc2e8795f827e62da9328f62b9c72aa54455b4e60faed8df0e3983463cb527",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          }
+        ],
+        "operation": "Original idle/selected menu surface"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-matchmenu-matchmenu-plate-plate-4-1.png",
+      "bytes": 573,
+      "sha256": "5ed3f0a0978adfb47dadac6a4e10357da68e5e522499ce6b28f0dd7842d9cc2f",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          }
+        ],
+        "operation": "Original idle/selected menu surface"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-pausemenu-pausemenu-plate-info.png",
+      "bytes": 10088,
+      "sha256": "f1302ac30c1aa384416f0562a5a17bddc4e7287e45c9be16524f9dcd6fe9ea08",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_web_surfaces.py",
+            "bytes": 7429,
+            "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+          },
+          {
+            "path": "tools/build-wonderkid-final-ui.py",
+            "bytes": 7127,
+            "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+          }
+        ],
+        "operation": "Original paper/ink pause panel or selected tile; final footer seam"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-pausemenu-pausemenu-plate-plate-3-0.png",
+      "bytes": 543,
+      "sha256": "669f808adfe86b493839da4d3244f08390d307396c7b3f606a4370a182b5fadd",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_web_surfaces.py",
+            "bytes": 7429,
+            "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+          },
+          {
+            "path": "tools/build-wonderkid-final-ui.py",
+            "bytes": 7127,
+            "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+          }
+        ],
+        "operation": "Original paper/ink pause panel or selected tile; final footer seam"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-pausemenu-pausemenu-plate-plate-3-1.png",
+      "bytes": 524,
+      "sha256": "700969812b5afdb27ca9616fb77d40ee52b28fa821cb98acb336a483ab593dea",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_web_surfaces.py",
+            "bytes": 7429,
+            "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+          },
+          {
+            "path": "tools/build-wonderkid-final-ui.py",
+            "bytes": 7127,
+            "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+          }
+        ],
+        "operation": "Original paper/ink pause panel or selected tile; final footer seam"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-pausemenu-pausemenu-plate-plate-4-0.png",
+      "bytes": 527,
+      "sha256": "9bb5ccf979179cdc48d900613888f6a54fa0265a370df23a0e5da774e881767c",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_web_surfaces.py",
+            "bytes": 7429,
+            "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+          },
+          {
+            "path": "tools/build-wonderkid-final-ui.py",
+            "bytes": 7127,
+            "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+          }
+        ],
+        "operation": "Original paper/ink pause panel or selected tile; final footer seam"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-pausemenu-pausemenu-plate-plate-4-1.png",
+      "bytes": 524,
+      "sha256": "cdbd59d486e47193716949f8ed05f891887f6fe1fae9f8508732a691ebae2bdb",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_web_surfaces.py",
+            "bytes": 7429,
+            "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+          },
+          {
+            "path": "tools/build-wonderkid-final-ui.py",
+            "bytes": 7127,
+            "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+          }
+        ],
+        "operation": "Original paper/ink pause panel or selected tile; final footer seam"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-resultplayerstats-resultplayerstats-pitch.png",
+      "bytes": 11674,
+      "sha256": "2cd0095d4bdc60348b37e41dbf08372bc0349a4e933d78cbcacc1d0ace8fae50",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_web_surfaces.py",
+            "bytes": 7429,
+            "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+          }
+        ],
+        "operation": "Original field geometry, supersampled and resized"
+      }
+    },
+    {
+      "path": "artwork/common-menu-general-titlepressstart-tex-titlepressstart-pes-logo.png",
+      "bytes": 6740,
+      "sha256": "2fcf5eac75e6c8836231dfa74a323e7f0ba735b8ad75ca1aa3220031530a77c9",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-identity.py",
+            "bytes": 15004,
+            "sha256": "4bf9cec03d1dca95d92c00e6a84cb95f2a7fc3ec833685698733118523fd0580"
+          },
+          {
+            "path": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+            "bytes": 21183,
+            "sha256": "c5ed0820fcea5a5ddef38ecb47db0841d36e7c98310c4548672dd7a401d27e5c"
+          }
+        ],
+        "operation": "Original W2027 logo on a solid color canvas"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-corner-0-0.png",
+      "bytes": 94,
+      "sha256": "5e9f7fe560c8c06241bff5bb1864bb4fa0645b029b638a10096406f29092d7cc",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_hud.py",
+            "bytes": 13922,
+            "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+          }
+        ],
+        "operation": "Original square panel corner drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-corner-0-1.png",
+      "bytes": 95,
+      "sha256": "99cd50b2bd481f836b67ee078580440e110c16d51bd788bbc32d6c9aae499208",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_hud.py",
+            "bytes": 13922,
+            "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+          }
+        ],
+        "operation": "Original square panel corner drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-corner-1-0.png",
+      "bytes": 94,
+      "sha256": "0b83e55734f043eb8f3c6ed1d552edd41f20906ecc121aa3f03a4fc41d717558",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_hud.py",
+            "bytes": 13922,
+            "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+          }
+        ],
+        "operation": "Original square panel corner drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-corner-1-1.png",
+      "bytes": 95,
+      "sha256": "a8358cf7421ab86ab523c4d9f42131853258e9981682238dff26d24ece258b5e",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_hud.py",
+            "bytes": 13922,
+            "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+          }
+        ],
+        "operation": "Original square panel corner drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-corner-2-0.png",
+      "bytes": 94,
+      "sha256": "211d2d9788ac7a782c13a051d6f36e0ede25944e1029ff12766d0d25fa089287",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_hud.py",
+            "bytes": 13922,
+            "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+          }
+        ],
+        "operation": "Original square panel corner drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-corner-2-1.png",
+      "bytes": 95,
+      "sha256": "826089c2116c7ce4d9c47738f48c4d2995b59bf3e5e418206c3776da0921e7bb",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_hud.py",
+            "bytes": 13922,
+            "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+          }
+        ],
+        "operation": "Original square panel corner drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-corner-3-0.png",
+      "bytes": 94,
+      "sha256": "644edbbeffcebd03172be35686248ce14590dfb2669687ec6a3bad1fb75611e0",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_hud.py",
+            "bytes": 13922,
+            "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+          }
+        ],
+        "operation": "Original square panel corner drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-corner-3-1.png",
+      "bytes": 95,
+      "sha256": "14b57d9941002dbda49c2f0cc3343b9fd6e9a568f3d5435335510a37b9b970e4",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_hud.py",
+            "bytes": 13922,
+            "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+          }
+        ],
+        "operation": "Original square panel corner drawing"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-wordmark-0.png",
+      "bytes": 4219,
+      "sha256": "a3db249fc9b7d299349310ccf21abee3e0323dcbb9ed2599957942c8533f9d2c",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-identity.py",
+            "bytes": 15004,
+            "sha256": "4bf9cec03d1dca95d92c00e6a84cb95f2a7fc3ec833685698733118523fd0580"
+          },
+          {
+            "path": "branding/wonderkid-game-ui-v1/w2027/w2027-broadcast-1024.png",
+            "bytes": 29880,
+            "sha256": "590ab46092063b35dd15cdb941cd9061ff62a3778d683cbe9231340512e1fc6a"
+          }
+        ],
+        "operation": "Fit original outlined W2027 logo"
+      }
+    },
+    {
+      "path": "artwork/common-menu-licence-game2dpes-wordmark-1.png",
+      "bytes": 4219,
+      "sha256": "a3db249fc9b7d299349310ccf21abee3e0323dcbb9ed2599957942c8533f9d2c",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-identity.py",
+            "bytes": 15004,
+            "sha256": "4bf9cec03d1dca95d92c00e6a84cb95f2a7fc3ec833685698733118523fd0580"
+          },
+          {
+            "path": "branding/wonderkid-game-ui-v1/w2027/w2027-broadcast-1024.png",
+            "bytes": 29880,
+            "sha256": "590ab46092063b35dd15cdb941cd9061ff62a3778d683cbe9231340512e1fc6a"
+          }
+        ],
+        "operation": "Fit original outlined W2027 logo"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-cmnplate-cmnplatebasepopupw-0.png",
+      "bytes": 121,
+      "sha256": "43b26fff2ac59861fa88db7b96b5b596d9fa787387ee491d9e29aeb541eed783",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_common.py",
+            "bytes": 13755,
+            "sha256": "8cb25af8a0b155cd84cd98a6670913acd0ab99908a6a5a4692e1b57f3048e5a5"
+          }
+        ],
+        "operation": "Original flat square corner with transparent 3px inset"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-cmnplate-cmnplatechoiceareap-0.png",
+      "bytes": 101,
+      "sha256": "fc685174629fd0b97646c33795811d832ababc42d7918a44e384d3ed1e91c83c",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_common.py",
+            "bytes": 13755,
+            "sha256": "8cb25af8a0b155cd84cd98a6670913acd0ab99908a6a5a4692e1b57f3048e5a5"
+          }
+        ],
+        "operation": "Original flat square corner with transparent 3px inset"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-cmntexture-cmnheader-logo-0.png",
+      "bytes": 5208,
+      "sha256": "95b9927ae37baafd5252695cf92440a7267e2f6d1c0f7787f4c1f5e3dd3e58c4",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-identity.py",
+            "bytes": 15004,
+            "sha256": "4bf9cec03d1dca95d92c00e6a84cb95f2a7fc3ec833685698733118523fd0580"
+          },
+          {
+            "path": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+            "bytes": 21183,
+            "sha256": "c5ed0820fcea5a5ddef38ecb47db0841d36e7c98310c4548672dd7a401d27e5c"
+          }
+        ],
+        "operation": "Fit original W2027 logo into transparent canvas"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-cmntexture-cmnheader-logo-2.png",
+      "bytes": 5208,
+      "sha256": "95b9927ae37baafd5252695cf92440a7267e2f6d1c0f7787f4c1f5e3dd3e58c4",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-identity.py",
+            "bytes": 15004,
+            "sha256": "4bf9cec03d1dca95d92c00e6a84cb95f2a7fc3ec833685698733118523fd0580"
+          },
+          {
+            "path": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+            "bytes": 21183,
+            "sha256": "c5ed0820fcea5a5ddef38ecb47db0841d36e7c98310c4548672dd7a401d27e5c"
+          }
+        ],
+        "operation": "Fit original W2027 logo into transparent canvas"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-cmntexture-cmnbgmbar-0.png",
+      "bytes": 142,
+      "sha256": "962e2626c21f2efe4429834b3d2be1f23eb2873ea259e245f183dc44dfaeebb6",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_music.py",
+            "bytes": 7213,
+            "sha256": "058dbc25984805cde3579568728da776a3456925b3419392cd12264bd670b0ac"
+          }
+        ],
+        "operation": "Draw original neutral square music surface"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-cmntexture-cmnbgmbar-1.png",
+      "bytes": 100,
+      "sha256": "6ededea122acd4d6df86ec0f513855e4ecf3b4c2b604c7080cd66b012e12c295",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_ui_music.py",
+            "bytes": 7213,
+            "sha256": "058dbc25984805cde3579568728da776a3456925b3419392cd12264bd670b0ac"
+          }
+        ],
+        "operation": "Draw original neutral square music surface"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-systembg-tex-systembgcrossfade-0-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          },
+          {
+            "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+            "bytes": 1614170,
+            "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+          }
+        ],
+        "operation": "Aspect-preserving Lanczos fit of original generated architectural art"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-systembg-tex-systembgcrossfade-1-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          },
+          {
+            "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+            "bytes": 1614170,
+            "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+          }
+        ],
+        "operation": "Aspect-preserving Lanczos fit of original generated architectural art"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-systembg-tex-systembgcrossfade-2-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          },
+          {
+            "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+            "bytes": 1614170,
+            "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+          }
+        ],
+        "operation": "Aspect-preserving Lanczos fit of original generated architectural art"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-systembg-tex-systembgcrossfade-3-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          },
+          {
+            "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+            "bytes": 1614170,
+            "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+          }
+        ],
+        "operation": "Aspect-preserving Lanczos fit of original generated architectural art"
+      }
+    },
+    {
+      "path": "artwork/common-menu-system-systembg-tex-systembgdefaultmenu-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705",
+      "provenance": {
+        "kind": "original-art",
+        "inputs": [
+          {
+            "path": "tools/build-wonderkid-ui.py",
+            "bytes": 16369,
+            "sha256": "aa50819bb911b4c405ae8f3123357191a9c9f5713a07cee2f1a9d78fb834f814"
+          },
+          {
+            "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+            "bytes": 1614170,
+            "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+          }
+        ],
+        "operation": "Aspect-preserving Lanczos fit of original generated architectural art"
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconconditionlarge-2.png",
+      "bytes": 1469,
+      "sha256": "0dc38f9c3b64afcca9615299e6762f4d5b729d8bc6939da2c72c7ba42976bc55",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down.png",
+            "bytes": 1119,
+            "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconconditionlarge-1.png",
+      "bytes": 1483,
+      "sha256": "d4b7897e4e158a2e45595a1dbb6c800c5f677b3072a988ef08f1f733a9257699",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-right.png",
+            "bytes": 870,
+            "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconconditionlarge-0.png",
+      "bytes": 1541,
+      "sha256": "70d131a0701c4674d307ec2761022a2edc4fe008b5fa100336a8ecb38d270748",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up.png",
+            "bytes": 1134,
+            "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-9.png",
+      "bytes": 901,
+      "sha256": "1a812a95b22d8ec2763a97c23ed13a69d351190aa74ef518f7262a0f30ab5395",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down-right-selected.png",
+            "bytes": 900,
+            "sha256": "4270162e2cfb195bea61e0d55e9cf2f896c7cd8af2f621c0ed2528d5c390561e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-8.png",
+      "bytes": 958,
+      "sha256": "4e25de155c8b76f45dc1bbedc87598281d3c8b7b8d9cf7eb2ad6d33c9165cef9",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-right-selected.png",
+            "bytes": 852,
+            "sha256": "f9387724f5ffb95904ab5b4a825c68b4eb1bf072f8b8d6124600ebf547c9ba50"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-7.png",
+      "bytes": 957,
+      "sha256": "0a7fa97bdbd19527d6fc1917574c072786d068ca7c96dd950a3bcc3f62bc971e",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-right-selected.png",
+            "bytes": 867,
+            "sha256": "d94871765fe28a84a3bc1a2e5303f2d7f61487e28a7bc6d4956782169b6bb80b"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-6.png",
+      "bytes": 975,
+      "sha256": "0b403644eb1c86837a930b205952d78cc5dd37619f2f69512049abee4c2bcd6c",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-selected.png",
+            "bytes": 1090,
+            "sha256": "e4e2d20a0b20bd4a4ea54221953f4e132fc271d397edb7116a68c3bf93b686e5"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-4.png",
+      "bytes": 1062,
+      "sha256": "24875a5ded8f5f9113748a75e231ab62e4466fada7b9bb6a2bb0f9035f6187b3",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down.png",
+            "bytes": 1119,
+            "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-3.png",
+      "bytes": 1040,
+      "sha256": "45df16954c7ba3087a2445dfceba028075884f3cee33d3592f474570902423a8",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down-right.png",
+            "bytes": 944,
+            "sha256": "ecff27bdc8c8582656019ece5c9ec2f51d2d51dafeb2747b0e1cb3a1dcc82125"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-2.png",
+      "bytes": 1113,
+      "sha256": "bb4d8c48c2cb6106408dd53a2f75028b794bc4d0717e84a6c7a5159e90b3656a",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-right.png",
+            "bytes": 870,
+            "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-1.png",
+      "bytes": 1115,
+      "sha256": "7dc72324387bfae38caff8da8ee0824e1048294e815d6cf17471fce3b6b9184c",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-right.png",
+            "bytes": 944,
+            "sha256": "97a0c961307344a350c41d848db04ab9c81d4a69804d81bac9dad4264eb8b570"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/eng-menu-system-cmnicon-cmniconcondition-0.png",
+      "bytes": 1137,
+      "sha256": "3b44afcd7324f923fcd12cecfda7d2b954118884fafe145b19c05bd66b3bfe83",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up.png",
+            "bytes": 1134,
+            "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconconditionlarge-2.png",
+      "bytes": 1469,
+      "sha256": "0dc38f9c3b64afcca9615299e6762f4d5b729d8bc6939da2c72c7ba42976bc55",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down.png",
+            "bytes": 1119,
+            "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconconditionlarge-1.png",
+      "bytes": 1483,
+      "sha256": "d4b7897e4e158a2e45595a1dbb6c800c5f677b3072a988ef08f1f733a9257699",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-right.png",
+            "bytes": 870,
+            "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconconditionlarge-0.png",
+      "bytes": 1541,
+      "sha256": "70d131a0701c4674d307ec2761022a2edc4fe008b5fa100336a8ecb38d270748",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up.png",
+            "bytes": 1134,
+            "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-9.png",
+      "bytes": 901,
+      "sha256": "1a812a95b22d8ec2763a97c23ed13a69d351190aa74ef518f7262a0f30ab5395",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down-right-selected.png",
+            "bytes": 900,
+            "sha256": "4270162e2cfb195bea61e0d55e9cf2f896c7cd8af2f621c0ed2528d5c390561e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-8.png",
+      "bytes": 958,
+      "sha256": "4e25de155c8b76f45dc1bbedc87598281d3c8b7b8d9cf7eb2ad6d33c9165cef9",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-right-selected.png",
+            "bytes": 852,
+            "sha256": "f9387724f5ffb95904ab5b4a825c68b4eb1bf072f8b8d6124600ebf547c9ba50"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-7.png",
+      "bytes": 957,
+      "sha256": "0a7fa97bdbd19527d6fc1917574c072786d068ca7c96dd950a3bcc3f62bc971e",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-right-selected.png",
+            "bytes": 867,
+            "sha256": "d94871765fe28a84a3bc1a2e5303f2d7f61487e28a7bc6d4956782169b6bb80b"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-6.png",
+      "bytes": 975,
+      "sha256": "0b403644eb1c86837a930b205952d78cc5dd37619f2f69512049abee4c2bcd6c",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-selected.png",
+            "bytes": 1090,
+            "sha256": "e4e2d20a0b20bd4a4ea54221953f4e132fc271d397edb7116a68c3bf93b686e5"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-4.png",
+      "bytes": 1062,
+      "sha256": "24875a5ded8f5f9113748a75e231ab62e4466fada7b9bb6a2bb0f9035f6187b3",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down.png",
+            "bytes": 1119,
+            "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-3.png",
+      "bytes": 1040,
+      "sha256": "45df16954c7ba3087a2445dfceba028075884f3cee33d3592f474570902423a8",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down-right.png",
+            "bytes": 944,
+            "sha256": "ecff27bdc8c8582656019ece5c9ec2f51d2d51dafeb2747b0e1cb3a1dcc82125"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-2.png",
+      "bytes": 1113,
+      "sha256": "bb4d8c48c2cb6106408dd53a2f75028b794bc4d0717e84a6c7a5159e90b3656a",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-right.png",
+            "bytes": 870,
+            "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-1.png",
+      "bytes": 1115,
+      "sha256": "7dc72324387bfae38caff8da8ee0824e1048294e815d6cf17471fce3b6b9184c",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up-right.png",
+            "bytes": 944,
+            "sha256": "97a0c961307344a350c41d848db04ab9c81d4a69804d81bac9dad4264eb8b570"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/tur-menu-system-cmnicon-cmniconcondition-0.png",
+      "bytes": 1137,
+      "sha256": "3b44afcd7324f923fcd12cecfda7d2b954118884fafe145b19c05bd66b3bfe83",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Fit the Discord performance arrow to its native form slot",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up.png",
+            "bytes": 1134,
+            "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-type.png",
+      "bytes": 151926,
+      "sha256": "108c8715bbf4926dc328b77ec24943a90b31e516cfb1d553a668b21d4381912d",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Rasterize the Wonderkid display face for native match typography",
+        "inputs": [
+          {
+            "path": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+            "bytes": 113004,
+            "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+          },
+          {
+            "path": "tools/wonderkid_matchday_type.py",
+            "bytes": 10583,
+            "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-labels-19.png",
+      "bytes": 41433,
+      "sha256": "821038defcf092d34c91021fd50f587c5fedebd179d33e38032f8f41c97c953e",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Rasterize match labels at 19px cap height",
+        "inputs": [
+          {
+            "path": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+            "bytes": 114036,
+            "sha256": "8d06b9fba9eea0e4f4eddfc81af1f88781b0754e8648323de573e85040b59dda"
+          },
+          {
+            "path": "tools/wonderkid_matchday_type.py",
+            "bytes": 10583,
+            "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-labels-34.png",
+      "bytes": 76279,
+      "sha256": "666b616aa26bf9ccfcbbe5d6fc73f4b676f61167385e3954e5847c8966ee4e3c",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Rasterize match labels at 34px cap height",
+        "inputs": [
+          {
+            "path": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+            "bytes": 114036,
+            "sha256": "8d06b9fba9eea0e4f4eddfc81af1f88781b0754e8648323de573e85040b59dda"
+          },
+          {
+            "path": "tools/wonderkid_matchday_type.py",
+            "bytes": 10583,
+            "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-labels-65.png",
+      "bytes": 142364,
+      "sha256": "ead3400585abcf5dbb72bf48817e5bc1606eba4f0f65ae85b99f69f9410d36b4",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Rasterize match labels at 65px cap height",
+        "inputs": [
+          {
+            "path": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+            "bytes": 114036,
+            "sha256": "8d06b9fba9eea0e4f4eddfc81af1f88781b0754e8648323de573e85040b59dda"
+          },
+          {
+            "path": "tools/wonderkid_matchday_type.py",
+            "bytes": 10583,
+            "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2d-kickerselect-star-1.png",
+      "bytes": 1980,
+      "sha256": "f028dab00321249f0dfa0c7fdb5389158022d3cf67e5ac79b6b13944352d88a9",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2d-kickerselect-star-1 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2d-kickerselect-star-0.png",
+      "bytes": 2027,
+      "sha256": "2c8c7c9fb31c41d095a308123b219646717cc5d134d13ea34b6db4530f19dad8",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2d-kickerselect-star-0 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2d-quickmemberchange-icon-out.png",
+      "bytes": 1136,
+      "sha256": "878154c7d16d88347f64f16bd03f8379cacdf9234df7705214e9a9233ff441b8",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2d-quickmemberchange-icon-out surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down.png",
+            "bytes": 1119,
+            "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2d-quickmemberchange-icon-in.png",
+      "bytes": 1226,
+      "sha256": "6376a349d278d15d5363f6a65dff89089e2d52dcd43f07d1e47c11c8de620c30",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2d-quickmemberchange-icon-in surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up.png",
+            "bytes": 1134,
+            "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-lineup.png",
+      "bytes": 14800,
+      "sha256": "e1767b855124b409fefcf41e8ac3ca5d4adf19033c6576c25469508eaafe3851",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday lineup surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+            "bytes": 113004,
+            "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-player.png",
+      "bytes": 390,
+      "sha256": "4ca0bfa2e11560423041cea9324d11832c6d17e9ec211ac7a4fb9434044f5475",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday player surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-clubs.png",
+      "bytes": 26833,
+      "sha256": "502442ba4fee061a5e46ac9a8b57888996c42c373ad1a361349cd9c9603f1f6c",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday clubs surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+            "bytes": 113004,
+            "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+          },
+          {
+            "path": "branding/wonderkid-v1/logos/on-dark/wonderkid-512.png",
+            "bytes": 13292,
+            "sha256": "ff7e1cbd13182b866537c0cb2dd5d51a3004a63ea2f2609a890573932acb39a1"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2dreplay-icon-6.png",
+      "bytes": 2088,
+      "sha256": "4ca26c8566ef2d597d34316344f36b8fb61d6485fb1dad69d39cb4ed35bf5796",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2dreplay-icon-6 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2dreplay-icon-5.png",
+      "bytes": 1642,
+      "sha256": "5274b961e19dd47c12c0f491a174dfcfbed7213bc89fba09b89b4dc46aed9d7f",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2dreplay-icon-5 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2dreplay-icon-4.png",
+      "bytes": 1643,
+      "sha256": "01f85bd9c9ccfe3b1e9ce2560f6010b8201643fddaa40a054365b0152d4d83d9",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2dreplay-icon-4 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2dreplay-icon-3.png",
+      "bytes": 1822,
+      "sha256": "456792f1bfe338af929eed366515455f99a869cb5b837ffb3844e657c245cedc",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2dreplay-icon-3 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2dreplay-icon-2.png",
+      "bytes": 1831,
+      "sha256": "059cbe73a04144b82facfd301affeb0acaefe4cce1af8209c0a584518c7e86d5",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2dreplay-icon-2 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2dreplay-icon-1.png",
+      "bytes": 1394,
+      "sha256": "c0e77543e7f4da196b77ae99c7547b4be63a44b5048719699d3a50aab0aee61c",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2dreplay-icon-1 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-game2dreplay-icon-0.png",
+      "bytes": 1474,
+      "sha256": "a755c95677070ff1d1ef7fdb9d986ee2a19bb984c181798222e0cd56029b2bfd",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday game2dreplay-icon-0 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-menu-highlight.png",
+      "bytes": 2147,
+      "sha256": "a63175bac7384bd05ceaf979335ee8190793a7b4742901a7dccc0bb81a9840b8",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday menu-highlight surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-menu-matchcancel.png",
+      "bytes": 3214,
+      "sha256": "059ea6969e27df1fc5a293bb892ab4e4181e3d1e2b72b45d0a0a7a872fe270b6",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday menu-matchcancel surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-menu-playerrecord.png",
+      "bytes": 2888,
+      "sha256": "5530f9175caa85c89910e7c58a0c4f995ecc16c47a1ae7f8884b561d5d375b60",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday menu-playerrecord surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-menu-replay.png",
+      "bytes": 2841,
+      "sha256": "ccf0991dd6e74c9c7b5236912844405bd1a359e433ad35d992307cba9c880551",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday menu-replay surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-menu-totopmenu.png",
+      "bytes": 2894,
+      "sha256": "7a3d3fca3f272a8b46db7f18c0f09aa31bc40e285e62bd096e92784310809503",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday menu-totopmenu surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-pausemenu-iconchange-1.png",
+      "bytes": 1405,
+      "sha256": "893f53b075fc03d74f4aa6c00c3209b1c3f07307ae3bb6a23d095fd7e351fa98",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday pausemenu-iconchange-1 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-down.png",
+            "bytes": 1119,
+            "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-pausemenu-iconchange-0.png",
+      "bytes": 1355,
+      "sha256": "85b793ad3010d8a3f10a0813c5d985a36861185c4c2c648f10707065a13f82cb",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday pausemenu-iconchange-0 surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-discord/form-up.png",
+            "bytes": 1134,
+            "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+          }
+        ]
+      }
+    },
+    {
+      "path": "artwork/matchday-studio-panel.png",
+      "bytes": 72059,
+      "sha256": "cf0d19c6ae1d909dd2c81c54ca740d422ab8133a40d895731fe1e647279d7d68",
+      "provenance": {
+        "kind": "original-art",
+        "operation": "Draw the matchday studio-panel surface",
+        "inputs": [
+          {
+            "path": "tools/wonderkid_matchday_art.py",
+            "bytes": 18262,
+            "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+          },
+          {
+            "path": "branding/wonderkid-game-ui-v1/match-summary-dots.png",
+            "bytes": 68689,
+            "sha256": "854492c902a05464800414e632c77b1d2f8a0a89af752e67d61adfacc2ee10ea"
+          }
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "member": "common/menu/font/LPsm_fnt.bin",
+      "bytes": 3481942,
+      "sha256": "5b004a6f55fb37e6674549698ed0422262b9ef4f906699241b642a12c355b299"
+    },
+    {
+      "member": "common/menu/font/XLPsm_fnt.bin",
+      "bytes": 6652105,
+      "sha256": "70059cc8b6a511b7562937ad67bcae00a140e84023412171429697597e4696db"
+    },
+    {
+      "member": "common/menu/font/ext_fnt.bin",
+      "bytes": 47130,
+      "sha256": "859f281d45655690e25b6cd52e4f4c64b46c5ec4a88d089db01af364795e5f35"
+    },
+    {
+      "member": "common/menu/font/matchBold_fnt.bin",
+      "bytes": 3474120,
+      "sha256": "8d7e379cf361fa36fd4150163e0dbd51da03d91b23451bb3d2b1d33f31a15e1a"
+    },
+    {
+      "member": "common/menu/font/match_fnt.bin",
+      "bytes": 1884853,
+      "sha256": "46ae033f85efec3e1c1d0d606d77de8acec9e65e93416558f66ba8a5a03c27c4"
+    },
+    {
+      "member": "common/menu/font/numCard_fnt.bin",
+      "bytes": 1306,
+      "sha256": "5f786dcee6f425f4d1f3ec8a328a65ef69b1bc930fb80e8e99552c307beeec20"
+    },
+    {
+      "member": "common/menu/font/numExt_fnt.bin",
+      "bytes": 7989,
+      "sha256": "3c89a237b0d3106d0c86d3dd621625c9c599bcf052c5c3149aca897290aa3dc5"
+    },
+    {
+      "member": "common/menu/font/numMatch_fnt.bin",
+      "bytes": 3894,
+      "sha256": "13b573d33738460871c5a641fdffd069ff3bd0d8cd7653ddcac22a1c5139f8c9"
+    },
+    {
+      "member": "common/menu/font/numMid_fnt.bin",
+      "bytes": 2850,
+      "sha256": "8e1b3c5fc50010f5ec11b5771672c3c3189ca562fe92bb41dd9772aee01c35c5"
+    },
+    {
+      "member": "common/menu/font/numSml_fnt.bin",
+      "bytes": 1028,
+      "sha256": "2d3f2029088cb0557bf97c360453940bb0479600e6384198fcf39c8814f75d77"
+    },
+    {
+      "member": "common/menu/font/numXl_fnt.bin",
+      "bytes": 3653,
+      "sha256": "96153f66f843bfeebe64ebf997671272cd48eed55c54c4836a60c05afa5e2316"
+    },
+    {
+      "member": "common/menu/font/pes_fnt.bin",
+      "bytes": 1869247,
+      "sha256": "e9ee7cf24a56c2c0ae0809798b2702f84e810bb5657c97dc42c76effdfb5f680"
+    },
+    {
+      "member": "common/menu/font/plname_fnt.bin",
+      "bytes": 3730417,
+      "sha256": "bdd5ba36041f85ec5fabfde29cf22759abac25902d4dbae86d4dd079503414b1"
+    },
+    {
+      "member": "common/menu/general/game2d.bin",
+      "bytes": 262049,
+      "sha256": "c4399b078324531e5cb5cec46f098ef996a7aef9ac2e9d6b99dd39fb41f444b7"
+    },
+    {
+      "member": "common/menu/general/game2dReplay.bin",
+      "bytes": 28641,
+      "sha256": "6e33711fad0bedf1cc64aa5383341631489fd8f36da3f5eee856e604f6a9173b"
+    },
+    {
+      "member": "common/menu/general/gamePlan.bin",
+      "bytes": 608744,
+      "sha256": "2dbadee44c22504ad102aa5949c7f8d9819c445c0d3b608bcb8e377aba62edbd"
+    },
+    {
+      "member": "common/menu/general/matchMenu.bin",
+      "bytes": 25038,
+      "sha256": "a900af876a554deb20631ca53e8c4a3aa83693e40869ec68afdce40b248fd8b2"
+    },
+    {
+      "member": "common/menu/general/matchMenuIcon_tex/matchMenuIcon_gamePlan.bin",
+      "bytes": 6992,
+      "sha256": "a859e2c355866d7419e504a9bb855c005e170635b011e927c7e45f5610c66d99"
+    },
+    {
+      "member": "common/menu/general/matchMenuIcon_tex/matchMenuIcon_generalSetting.bin",
+      "bytes": 10204,
+      "sha256": "3df396711b9672cdbfe9c400e580258a061670530a0ae1f2dd6860aee87b7575"
+    },
+    {
+      "member": "common/menu/general/matchMenuIcon_tex/matchMenuIcon_highlight.bin",
+      "bytes": 8088,
+      "sha256": "fe5a5d538f13cbd3afb96093f8a0e9e24dabacfe889def7b4cff81e2a0445092"
+    },
+    {
+      "member": "common/menu/general/matchMenuIcon_tex/matchMenuIcon_matchCancel.bin",
+      "bytes": 8149,
+      "sha256": "ad758382a79e27e265a6262b0fd0f7ddc6fffc6c54c09cfefa747906cf6a9e74"
+    },
+    {
+      "member": "common/menu/general/matchMenuIcon_tex/matchMenuIcon_playerRecord.bin",
+      "bytes": 8851,
+      "sha256": "941a039dae233e0ebab05e4283a33fe4e431655b1ab70fd2a27e2a1ad90a5b57"
+    },
+    {
+      "member": "common/menu/general/matchMenuIcon_tex/matchMenuIcon_proceed.bin",
+      "bytes": 11101,
+      "sha256": "204398a838a5b7b03d62adf03db8d87240e6342e05462471a065d7df19049db8"
+    },
+    {
+      "member": "common/menu/general/matchMenuIcon_tex/matchMenuIcon_replay.bin",
+      "bytes": 8552,
+      "sha256": "e2ba991c0a41def52ef141d4028bf19db7277fa84d9bd27f4f4f6c193f328470"
+    },
+    {
+      "member": "common/menu/general/matchMenuIcon_tex/matchMenuIcon_toTopmenu.bin",
+      "bytes": 8399,
+      "sha256": "5f8c88c7ed0944eeb12cc4296ec7f6cbc8225de469685e9c8f1df843ef2a31cd"
+    },
+    {
+      "member": "common/menu/general/pauseMenu.bin",
+      "bytes": 352315,
+      "sha256": "2001d405381c612892dc11cc66ae81ff574593e406129f2715b283b7c3bad291"
+    },
+    {
+      "member": "common/menu/general/resultPlayerStats.bin",
+      "bytes": 177261,
+      "sha256": "5a54568dacc09f790babbfff172306b651229f629c8e05eba16a61bc41b5616d"
+    },
+    {
+      "member": "common/menu/general/titlePressStart_tex/titlePressStart_pes.bin",
+      "bytes": 4086683,
+      "sha256": "f8d47d46ca7f83b8b523f152cbf3f98b74840f16e9f7a3b0c6ed7f842ef5f46f"
+    },
+    {
+      "member": "common/menu/licence/game2dPes.bin",
+      "bytes": 1019332,
+      "sha256": "f0232c75de4e3a739d465cdeb00bd62840a0cd1e7bc3458c065e178098350ca4"
+    },
+    {
+      "member": "common/menu/licence/game2dPesEnter.bin",
+      "bytes": 1050931,
+      "sha256": "b3dc6c81b2532a0b4d58c3e16501287f82a18ace0e9a547a451a15b77317ea24"
+    },
+    {
+      "member": "common/menu/licence/licenceTexturePes.bin",
+      "bytes": 359958,
+      "sha256": "9599de4817b0989bf8bde6795ca74ae1e21b702ae8f3e0c4ebf69ae739e1cf1f"
+    },
+    {
+      "member": "common/menu/licence/resultTeamRecordPes.bin",
+      "bytes": 112771,
+      "sha256": "effb2a27724003f457f8b8191ce6b665c4ed96b99429ca4000cbd81d7a087111"
+    },
+    {
+      "member": "common/menu/system/cmnPartsComposite.bin",
+      "bytes": 53223,
+      "sha256": "40908aedeb542cc0bda30195326544a6c8fd57112339e7d60ac52f7d3ed0ba6c"
+    },
+    {
+      "member": "common/menu/system/cmnPlate.bin",
+      "bytes": 26614,
+      "sha256": "af6530b98e630111a78b3472cfc113d7024699b1e9253cc08e5c273ef713a0f5"
+    },
+    {
+      "member": "common/menu/system/cmnTexture.bin",
+      "bytes": 107499,
+      "sha256": "e28249814ce5f0a95f94e63a4790c7dfa6f6b2fdd92eaccae3d4c08b6af52cd1"
+    },
+    {
+      "member": "common/menu/system/cmnTexturePes.bin",
+      "bytes": 6650,
+      "sha256": "b69ad3eb3f28a73dc1cf564a4132f4c0301a0eeeb7c0ff9d4c4fe85b6cc1be01"
+    },
+    {
+      "member": "common/menu/system/settingList.bin",
+      "bytes": 13861,
+      "sha256": "9afbbf534c0f308d5926b3fccf4a50037787f7976e6ba71c92ce112ae8ae1578"
+    },
+    {
+      "member": "common/menu/system/systemBgAnime_0_tex.bin",
+      "bytes": 346716,
+      "sha256": "fe796dd7c8be3654b311e82167dfd2dc74d70370d2a7ca86d76c8eb8e9891894"
+    },
+    {
+      "member": "common/menu/system/systemBg_tex/systemBgCrossfade_0.bin",
+      "bytes": 3520629,
+      "sha256": "ee1d8719d8bc5b1352496400da4a0f6b49d7535acede2edfcd0c48ac379901a5"
+    },
+    {
+      "member": "common/menu/system/systemBg_tex/systemBgCrossfade_1.bin",
+      "bytes": 3520632,
+      "sha256": "c1098332050fba19ba92640ad12c1c817ffa877c68f457384bb8adb290721600"
+    },
+    {
+      "member": "common/menu/system/systemBg_tex/systemBgCrossfade_2.bin",
+      "bytes": 3520630,
+      "sha256": "a3bb6f0f232b35cc76a023c38b84d5d90d753a6dd80f66e602af47215ef3f2c9"
+    },
+    {
+      "member": "common/menu/system/systemBg_tex/systemBgCrossfade_3.bin",
+      "bytes": 3520632,
+      "sha256": "93a049d122d6ec5d62256c0f36278e3aee2f6c236aa6ea301bc1b1f0d0cd06cb"
+    },
+    {
+      "member": "common/menu/system/systemBg_tex/systemBgDefaultMenu.bin",
+      "bytes": 5226080,
+      "sha256": "040fb5c4a3ec4219ad234aff2e4bb31b0835f35a7d6ba91fcc142dcd4dacf807"
+    },
+    {
+      "member": "eng/menu/system/cmnIcon.bin",
+      "bytes": 91042,
+      "sha256": "789aec20575092e649539cc1cd2159e710de38be073b24ebded745fdd4899724"
+    },
+    {
+      "member": "eng/string/all.str",
+      "bytes": 471152,
+      "sha256": "3d62b43b350507412f004a4c4cb063704c3a6f4a3043851538690251f73c95a0"
+    },
+    {
+      "member": "tur/menu/system/cmnIcon.bin",
+      "bytes": 91881,
+      "sha256": "ce3bd120c251fa86d99b07323008939b6d4caafee9c574d7306998d77372eb97"
+    },
+    {
+      "member": "tur/string/all.str",
+      "bytes": 499786,
+      "sha256": "57eec3ff5563edf9b1fa6693a8c2b93843386b7335e485de8807a799658d4b96"
+    }
+  ]
+}

@@ -1,0 +1,1898 @@
+{
+  "scope": "complete public Connector source snapshot",
+  "sourceSnapshotSha256": "5060a8dfef19d2f7a58e0a681d2803f362313dc3256c2a581223aea1c1d3930c",
+  "inputLockFileSha256": "8b0dc81c7802a2cfa4849169967c0c33ac534956641d1b0a00bbe733b417c8dd",
+  "files": [
+    {
+      "path": "branding/wonderkid-discord/form-down-right-selected.png",
+      "bytes": 900,
+      "sha256": "4270162e2cfb195bea61e0d55e9cf2f896c7cd8af2f621c0ed2528d5c390561e"
+    },
+    {
+      "path": "branding/wonderkid-discord/form-down-right.png",
+      "bytes": 944,
+      "sha256": "ecff27bdc8c8582656019ece5c9ec2f51d2d51dafeb2747b0e1cb3a1dcc82125"
+    },
+    {
+      "path": "branding/wonderkid-discord/form-down.png",
+      "bytes": 1119,
+      "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+    },
+    {
+      "path": "branding/wonderkid-discord/form-right-selected.png",
+      "bytes": 852,
+      "sha256": "f9387724f5ffb95904ab5b4a825c68b4eb1bf072f8b8d6124600ebf547c9ba50"
+    },
+    {
+      "path": "branding/wonderkid-discord/form-right.png",
+      "bytes": 870,
+      "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+    },
+    {
+      "path": "branding/wonderkid-discord/form-up-right-selected.png",
+      "bytes": 867,
+      "sha256": "d94871765fe28a84a3bc1a2e5303f2d7f61487e28a7bc6d4956782169b6bb80b"
+    },
+    {
+      "path": "branding/wonderkid-discord/form-up-right.png",
+      "bytes": 944,
+      "sha256": "97a0c961307344a350c41d848db04ab9c81d4a69804d81bac9dad4264eb8b570"
+    },
+    {
+      "path": "branding/wonderkid-discord/form-up-selected.png",
+      "bytes": 1090,
+      "sha256": "e4e2d20a0b20bd4a4ea54221953f4e132fc271d397edb7116a68c3bf93b686e5"
+    },
+    {
+      "path": "branding/wonderkid-discord/form-up.png",
+      "bytes": 1134,
+      "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/selected/excellent-512.png",
+      "bytes": 4544,
+      "sha256": "6d04e6368b8ad064e310a6001459bfcdcb76cc2c56d1ccc1bce6c58ee92f95dd"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/selected/good-512.png",
+      "bytes": 4221,
+      "sha256": "a71ef2c3d2adbd75777792fcebaad2e50e231ec8e09ad37285d08f707bcd81a4"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/selected/normal-512.png",
+      "bytes": 4067,
+      "sha256": "1e6393a9ec741a31ed60d979f6774e6057e2402d75fb6024da2d4e2246b392f6"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/selected/poor-512.png",
+      "bytes": 4245,
+      "sha256": "8d958c8aa3941b8d72ff4f2a4b4b9f07497fce73b2ee91729ed33d2cad1d6473"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/bad-512.png",
+      "bytes": 4529,
+      "sha256": "5dc568ba01db301e0b8d4ae16a3f29550c9f2aab666651af84f7d5ed3611c4e3"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/excellent-512.png",
+      "bytes": 4546,
+      "sha256": "38b52f17ee398fe3c50b483a5d1a7a95a968c5eea1dd079c2ffa4b824701f96d"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/good-512.png",
+      "bytes": 4235,
+      "sha256": "6d7c0b149d0110261cd4621c2cd6010927ef06154e94b5d6a83c2de8541e977a"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/normal-512.png",
+      "bytes": 4085,
+      "sha256": "e5d41e9fa03676c6bbfcfb650298ec65cc3a0b5a88c943429478626326e257e6"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/poor-512.png",
+      "bytes": 4269,
+      "sha256": "bd75b42df1c70ec13d09785540d61170471a8a9a36d616838f501c6cad956ea5"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/match-summary-dots.png",
+      "bytes": 68689,
+      "sha256": "854492c902a05464800414e632c77b1d2f8a0a89af752e67d61adfacc2ee10ea"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/w2027/w2027-broadcast-1024.png",
+      "bytes": 29880,
+      "sha256": "590ab46092063b35dd15cdb941cd9061ff62a3778d683cbe9231340512e1fc6a"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+      "bytes": 21183,
+      "sha256": "c5ed0820fcea5a5ddef38ecb47db0841d36e7c98310c4548672dd7a401d27e5c"
+    },
+    {
+      "path": "branding/wonderkid-v1/logos/on-dark/wonderkid-512.png",
+      "bytes": 13292,
+      "sha256": "ff7e1cbd13182b866537c0cb2dd5d51a3004a63ea2f2609a890573932acb39a1"
+    },
+    {
+      "path": "branding/wonderkid-v1/windows/wonderkid.ico",
+      "bytes": 36253,
+      "sha256": "7bcc24249471f43d4baf31ee66b2de885b1db0cf22f6ddbc9ae8ddae11875090"
+    },
+    {
+      "path": "connector.mjs",
+      "bytes": 987,
+      "sha256": "e9c877ed93ba7f6d0f67c1cc49599a283ce14acfb5a3a91723920d2f8c79ec1a"
+    },
+    {
+      "path": "installer/THIRD-PARTY-NOTICES.txt",
+      "bytes": 4065,
+      "sha256": "78f342fd5af76f6cf524810ebaf1c8702cc55e697278dd1443fedecd5efd652b"
+    },
+    {
+      "path": "installer/Wonderkid.iss",
+      "bytes": 9900,
+      "sha256": "2a84606c7d35b9f7c9559f6b5290a0d3511ba9a9db9990c5aecc453ae4209c20"
+    },
+    {
+      "path": "installer/WonderkidConnector.cs",
+      "bytes": 19226,
+      "sha256": "229d37cf98ce470a2d30aee3ec4e26d2eae3ac29b59034accfa22062a156219d"
+    },
+    {
+      "path": "installer/WonderkidCredential.cs",
+      "bytes": 1201,
+      "sha256": "28cf8b423e570d686cdb60b889e8a2be691bac95aa95148a2e20f2811febcc9a"
+    },
+    {
+      "path": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+      "bytes": 113004,
+      "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+    },
+    {
+      "path": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+      "bytes": 114036,
+      "sha256": "8d06b9fba9eea0e4f4eddfc81af1f88781b0754e8648323de573e85040b59dda"
+    },
+    {
+      "path": "installer/brand/OFL.txt",
+      "bytes": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "installer/brand/wizard-life.bmp",
+      "bytes": 1390446,
+      "sha256": "3a3f4f9e16cc52b4bca8102ac1e5ea37dcc7b5337844e5ae67239df556499f9e"
+    },
+    {
+      "path": "installer/brand/wizard-wordmark.bmp",
+      "bytes": 95094,
+      "sha256": "a6f47293e02f4dcfafb67e4fc23a6b1c914e4fcc8821745c5db0fd2ccb9d411e"
+    },
+    {
+      "path": "installer/brand/wordmark-on-dark.png",
+      "bytes": 58412,
+      "sha256": "a7d7843e5d0526fa44be056e1eb486b14d793f952357497a8d586608338def15"
+    },
+    {
+      "path": "installer/build-brand-artwork.py",
+      "bytes": 2066,
+      "sha256": "3e5db96021a7546188550f0c68ef7645e1721700c3088570bb292613e853757b"
+    },
+    {
+      "path": "installer/dependency-provenance.json",
+      "bytes": 78888,
+      "sha256": "a9cae7d206bdaab37c4a24d9816a61d2b93b4935e9c121918b2d9843e882e4cd"
+    },
+    {
+      "path": "installer/distribution-inputs.lock.json",
+      "bytes": 1093452,
+      "sha256": "8b0dc81c7802a2cfa4849169967c0c33ac534956641d1b0a00bbe733b417c8dd"
+    },
+    {
+      "path": "installer/distribution-policy.json",
+      "bytes": 5933,
+      "sha256": "8488959297ab7b1b98cef6eb36d9fdfe72a2d9ff689f0cc784018944c487bc08"
+    },
+    {
+      "path": "installer/distribution-source-review.json",
+      "bytes": 135946,
+      "sha256": "68e36a85f070cd9c7df4451f8264e2094d3ec612210a648529a41cc432a08889"
+    },
+    {
+      "path": "installer/licenses/bemaniutils-Unlicense.txt",
+      "bytes": 1211,
+      "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e"
+    },
+    {
+      "path": "installer/licenses/dependency-source-notes.txt",
+      "bytes": 1051,
+      "sha256": "de19358f8a0d640b162aa94589f0553ff5b3f5f17061e7208c867e650104d14d"
+    },
+    {
+      "path": "installer/online-runtime-info.txt",
+      "bytes": 949,
+      "sha256": "2cb3937ba606bb5770914797c9c68d3e5c622af56e6fa59c9cf1e58935aa0ee2"
+    },
+    {
+      "path": "integrations/sider/wonderkid-career.lua",
+      "bytes": 95336,
+      "sha256": "c164480b345a5f5e7281d12b638c159af1247139d943019d8ac0de52959e2af6"
+    },
+    {
+      "path": "integrations/sider/wonderkid-celebration.lua",
+      "bytes": 13651,
+      "sha256": "3603fb0a24f6ad7eaaf728a38b6b2d69365625f4125aeb3896d8fe712c8e9cfe"
+    },
+    {
+      "path": "integrations/sider/wonderkid-diagnostics.lua",
+      "bytes": 5046,
+      "sha256": "6726bbc2226971ff3e85b6ed200ff6a101bb25d542a5d9539677baab37a55b91"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-dispatch.lua",
+      "bytes": 15744,
+      "sha256": "1db7755b5397e9097e445353ee8b6446f0ff9532b304f40c4df43383d68c5430"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-match.lua",
+      "bytes": 7740,
+      "sha256": "f7769152eb4f6e5a914b94cce1cd68172602c9ce3a1ad95e157d378be4ff5871"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-side.lua",
+      "bytes": 27323,
+      "sha256": "be9633afd9c0c9714671dd73d02ee16846feb280ea8550dce8e762adfc79c8d9"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-teams.lua",
+      "bytes": 21380,
+      "sha256": "f98f22e277dfbb314ba996e1b015bb298c41a4969b1be0a8725e7e42841ea4bd"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-top.lua",
+      "bytes": 20132,
+      "sha256": "41fa19dd0cdf12ec0155dd8f12afbcdf65b87ccc5de4564c3d8acc431d2ed27d"
+    },
+    {
+      "path": "integrations/sider/wonderkid-edit-isolation.lua",
+      "bytes": 5188,
+      "sha256": "295252922ce8a13917a5557ef0b684fc69b99e9ba877af8b94947c5e50749d86"
+    },
+    {
+      "path": "integrations/sider/wonderkid-emotion-probe.lua",
+      "bytes": 20234,
+      "sha256": "cf357f7a601c3ef940a9eb63bc1c0befb888110d4aef554c413d952c8c7dce52"
+    },
+    {
+      "path": "integrations/sider/wonderkid-fixed-player.lua",
+      "bytes": 47186,
+      "sha256": "f6d230d6a4ad86104afa8c07bb87bc180c70f2a59190dde730964a3552ce6f71"
+    },
+    {
+      "path": "integrations/sider/wonderkid-game-plan.lua",
+      "bytes": 8875,
+      "sha256": "e6033b55b905c1b418b621b6c9bba9e581b24557b944fc9e76af8647c20fad19"
+    },
+    {
+      "path": "integrations/sider/wonderkid-game-profile.lua",
+      "bytes": 9937,
+      "sha256": "0183e4cd826b3c2253d6a25bbde8a71e13c9a8fee5965013a05ca7fdb4ad67bd"
+    },
+    {
+      "path": "integrations/sider/wonderkid-kickoff-exit.lua",
+      "bytes": 37364,
+      "sha256": "7ba76e711447423d5b576641e71761735a63fab54eb2ad2a9dc95d95ee12b288"
+    },
+    {
+      "path": "integrations/sider/wonderkid-match-roles.lua",
+      "bytes": 39308,
+      "sha256": "29a757435432421a56e69746d0c59a7d2e6373cdeea9b8926bfcd1ded637b17f"
+    },
+    {
+      "path": "integrations/sider/wonderkid-mental.lua",
+      "bytes": 36064,
+      "sha256": "b05c382c496899de05c84f85bb653de5428ccab42243018d75f773cc6e73a973"
+    },
+    {
+      "path": "integrations/sider/wonderkid-menu-input.lua",
+      "bytes": 33227,
+      "sha256": "1df185c79a0d240da60629dc90b74af188c66eb66943628ebb962e296e09b517"
+    },
+    {
+      "path": "integrations/sider/wonderkid-menu-native.lua",
+      "bytes": 47916,
+      "sha256": "5c046b7c2983631a35c6ed20a5a269521f50e176704456fb6ae95e97182703b9"
+    },
+    {
+      "path": "integrations/sider/wonderkid-menu-navigation.lua",
+      "bytes": 46074,
+      "sha256": "bcaa051b34ad4ee7321d3103d90fcb587ec75431769ba37530e2831f4811104f"
+    },
+    {
+      "path": "integrations/sider/wonderkid-native-stats.lua",
+      "bytes": 29101,
+      "sha256": "2053656cea66d0ad4ce33db2bef3cc900493320bcd5db848e75e01bbd793c0ec"
+    },
+    {
+      "path": "integrations/sider/wonderkid-performance.lua",
+      "bytes": 20549,
+      "sha256": "1776910ed902f033eaf4f06b4fce520c824dff97ae3bb3aa1ce883f8d5fd3d39"
+    },
+    {
+      "path": "integrations/sider/wonderkid-position-tracking.lua",
+      "bytes": 15408,
+      "sha256": "2b9cc4b9c3297a3466dce63053800690ed21e2d2f3d2d38ba85c1668015c316a"
+    },
+    {
+      "path": "integrations/sider/wonderkid-startup-flow.lua",
+      "bytes": 3396,
+      "sha256": "ac4bf3b25f9756db69040a82f0518623f1367e58af50a9f5038d57248ae63a2c"
+    },
+    {
+      "path": "integrations/sider/wonderkid-startup-logo-native.lua",
+      "bytes": 11265,
+      "sha256": "82caa418bc791aeb9c20d3d290d4f1c58a8baf8711b2d82c8476ff81cf7d04bd"
+    },
+    {
+      "path": "integrations/sider/wonderkid-startup-native.lua",
+      "bytes": 18477,
+      "sha256": "19cae422d55c9bfc623736740d679032c1cb9b487e5223ce46c6ccc88744890f"
+    },
+    {
+      "path": "integrations/sider/wonderkid-team-commentary.lua",
+      "bytes": 9810,
+      "sha256": "8b873fc97675125cbf5f3eb4d359b0d152231aa168a4204191c182ff9e3060bd"
+    },
+    {
+      "path": "integrations/sider/wonderkid-ui-heatmap.lua",
+      "bytes": 25742,
+      "sha256": "f4ed708720876b28492deb24557459dde23ce1b0f1de69f03f65656bdf687a27"
+    },
+    {
+      "path": "integrations/sider/wonderkid-ui.lua",
+      "bytes": 5668,
+      "sha256": "c494edaa6b681065614d4d141bd5e525b8a69ee03da9a7383f11a034c67bca8a"
+    },
+    {
+      "path": "integrations/sider/wonderkid-web-heatmap-field.lua",
+      "bytes": 12764,
+      "sha256": "790924abde84c1dd84becb34c9088e136ce9d6dc0e4b95f85b126e28719ed0ff"
+    },
+    {
+      "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+      "bytes": 1614170,
+      "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+    },
+    {
+      "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.prompt.txt",
+      "bytes": 6000,
+      "sha256": "6cc16fa2bc7e8e117808cc3c9b13cf59d7b96db0c722758e61a164f129ca12fb"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplan-mainchoiceplate-0.png",
+      "bytes": 704,
+      "sha256": "28fed011b5ed74be7c1924c4b5241a1e2ec97681b689d065466dd49a7d9fd7cf"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplan-mainchoiceplate-1.png",
+      "bytes": 764,
+      "sha256": "8098b9510ceb23e78a37dd6cfdb93d39694b4849b605bd9ca9136f518e918e0b"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplangamefield-ts.png",
+      "bytes": 10245,
+      "sha256": "db1ca1f16af133c3fcbcd92d32d38a0f9f845e6c1f5e93f81c0bcb8b746f0ce9"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplangamefield.png",
+      "bytes": 10245,
+      "sha256": "db1ca1f16af133c3fcbcd92d32d38a0f9f845e6c1f5e93f81c0bcb8b746f0ce9"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-0.png",
+      "bytes": 846,
+      "sha256": "df7fa663fbabe3145c399558fe1529f576a9e008ccd038aadaddf958f6fd6618"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-1.png",
+      "bytes": 852,
+      "sha256": "e4ed6a220c8f9bfe837685a1ebdf81a725f5e7913611223b1397940b39acf496"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-2.png",
+      "bytes": 846,
+      "sha256": "469a52c6e0b95022ff5a05c539b3892344940064bafa5967ae8af566b4133be1"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-3.png",
+      "bytes": 800,
+      "sha256": "8de6518d44f091ab8edc2b83843d5f99b8ace5ab5d2636b3e0c12f1a2f8a3e38"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-4.png",
+      "bytes": 818,
+      "sha256": "e5a5ba5bc9f6bfceeae8fb5204012505e3e24f582236c560fa6a423823280a14"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-6.png",
+      "bytes": 770,
+      "sha256": "a74f7777bf4c9bffe00edb7ba432eab0903e90314e4272e4642a704440fc2f9a"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-7.png",
+      "bytes": 779,
+      "sha256": "a991944e5984f9c834970c1e115a7dbb6b338d99675a252365165faa4324643c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-8.png",
+      "bytes": 791,
+      "sha256": "b428a906fd326212309ecc4d149036b69d2cf78e939ef7ea9462c15bc7922d48"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-9.png",
+      "bytes": 722,
+      "sha256": "1305a6b7c4bc31f5b8f9054f58614cc831331e10fdff7c14308779a7edf71045"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-matchmenu-matchmenu-plate-plate-4-0.png",
+      "bytes": 692,
+      "sha256": "f0dc2e8795f827e62da9328f62b9c72aa54455b4e60faed8df0e3983463cb527"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-matchmenu-matchmenu-plate-plate-4-1.png",
+      "bytes": 573,
+      "sha256": "5ed3f0a0978adfb47dadac6a4e10357da68e5e522499ce6b28f0dd7842d9cc2f"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-info.png",
+      "bytes": 10088,
+      "sha256": "f1302ac30c1aa384416f0562a5a17bddc4e7287e45c9be16524f9dcd6fe9ea08"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-3-0.png",
+      "bytes": 543,
+      "sha256": "669f808adfe86b493839da4d3244f08390d307396c7b3f606a4370a182b5fadd"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-3-1.png",
+      "bytes": 524,
+      "sha256": "700969812b5afdb27ca9616fb77d40ee52b28fa821cb98acb336a483ab593dea"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-4-0.png",
+      "bytes": 527,
+      "sha256": "9bb5ccf979179cdc48d900613888f6a54fa0265a370df23a0e5da774e881767c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-4-1.png",
+      "bytes": 524,
+      "sha256": "cdbd59d486e47193716949f8ed05f891887f6fe1fae9f8508732a691ebae2bdb"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-resultplayerstats-resultplayerstats-pitch.png",
+      "bytes": 11674,
+      "sha256": "2cd0095d4bdc60348b37e41dbf08372bc0349a4e933d78cbcacc1d0ace8fae50"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-titlepressstart-tex-titlepressstart-pes-logo.png",
+      "bytes": 6740,
+      "sha256": "2fcf5eac75e6c8836231dfa74a323e7f0ba735b8ad75ca1aa3220031530a77c9"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-0-0.png",
+      "bytes": 94,
+      "sha256": "5e9f7fe560c8c06241bff5bb1864bb4fa0645b029b638a10096406f29092d7cc"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-0-1.png",
+      "bytes": 95,
+      "sha256": "99cd50b2bd481f836b67ee078580440e110c16d51bd788bbc32d6c9aae499208"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-1-0.png",
+      "bytes": 94,
+      "sha256": "0b83e55734f043eb8f3c6ed1d552edd41f20906ecc121aa3f03a4fc41d717558"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-1-1.png",
+      "bytes": 95,
+      "sha256": "a8358cf7421ab86ab523c4d9f42131853258e9981682238dff26d24ece258b5e"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-2-0.png",
+      "bytes": 94,
+      "sha256": "211d2d9788ac7a782c13a051d6f36e0ede25944e1029ff12766d0d25fa089287"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-2-1.png",
+      "bytes": 95,
+      "sha256": "826089c2116c7ce4d9c47738f48c4d2995b59bf3e5e418206c3776da0921e7bb"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-3-0.png",
+      "bytes": 94,
+      "sha256": "644edbbeffcebd03172be35686248ce14590dfb2669687ec6a3bad1fb75611e0"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-3-1.png",
+      "bytes": 95,
+      "sha256": "14b57d9941002dbda49c2f0cc3343b9fd6e9a568f3d5435335510a37b9b970e4"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-wordmark-0.png",
+      "bytes": 4219,
+      "sha256": "a3db249fc9b7d299349310ccf21abee3e0323dcbb9ed2599957942c8533f9d2c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-wordmark-1.png",
+      "bytes": 4219,
+      "sha256": "a3db249fc9b7d299349310ccf21abee3e0323dcbb9ed2599957942c8533f9d2c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmnplate-cmnplatebasepopupw-0.png",
+      "bytes": 121,
+      "sha256": "43b26fff2ac59861fa88db7b96b5b596d9fa787387ee491d9e29aeb541eed783"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmnplate-cmnplatechoiceareap-0.png",
+      "bytes": 101,
+      "sha256": "fc685174629fd0b97646c33795811d832ababc42d7918a44e384d3ed1e91c83c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmntexture-cmnbgmbar-0.png",
+      "bytes": 142,
+      "sha256": "962e2626c21f2efe4429834b3d2be1f23eb2873ea259e245f183dc44dfaeebb6"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmntexture-cmnbgmbar-1.png",
+      "bytes": 100,
+      "sha256": "6ededea122acd4d6df86ec0f513855e4ecf3b4c2b604c7080cd66b012e12c295"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmntexture-cmnheader-logo-0.png",
+      "bytes": 5208,
+      "sha256": "95b9927ae37baafd5252695cf92440a7267e2f6d1c0f7787f4c1f5e3dd3e58c4"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmntexture-cmnheader-logo-2.png",
+      "bytes": 5208,
+      "sha256": "95b9927ae37baafd5252695cf92440a7267e2f6d1c0f7787f4c1f5e3dd3e58c4"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgcrossfade-0-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgcrossfade-1-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgcrossfade-2-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgcrossfade-3-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgdefaultmenu-pavilion.png",
+      "bytes": 1843023,
+      "sha256": "be657aaf06dbd9055977a3b7a012e16ba32f1cbafaf1e4da5dce6669187cd705"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-0.png",
+      "bytes": 1137,
+      "sha256": "3b44afcd7324f923fcd12cecfda7d2b954118884fafe145b19c05bd66b3bfe83"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-1.png",
+      "bytes": 1115,
+      "sha256": "7dc72324387bfae38caff8da8ee0824e1048294e815d6cf17471fce3b6b9184c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-2.png",
+      "bytes": 1113,
+      "sha256": "bb4d8c48c2cb6106408dd53a2f75028b794bc4d0717e84a6c7a5159e90b3656a"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-3.png",
+      "bytes": 1040,
+      "sha256": "45df16954c7ba3087a2445dfceba028075884f3cee33d3592f474570902423a8"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-4.png",
+      "bytes": 1062,
+      "sha256": "24875a5ded8f5f9113748a75e231ab62e4466fada7b9bb6a2bb0f9035f6187b3"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-6.png",
+      "bytes": 975,
+      "sha256": "0b403644eb1c86837a930b205952d78cc5dd37619f2f69512049abee4c2bcd6c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-7.png",
+      "bytes": 957,
+      "sha256": "0a7fa97bdbd19527d6fc1917574c072786d068ca7c96dd950a3bcc3f62bc971e"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-8.png",
+      "bytes": 958,
+      "sha256": "4e25de155c8b76f45dc1bbedc87598281d3c8b7b8d9cf7eb2ad6d33c9165cef9"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-9.png",
+      "bytes": 901,
+      "sha256": "1a812a95b22d8ec2763a97c23ed13a69d351190aa74ef518f7262a0f30ab5395"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-0.png",
+      "bytes": 1541,
+      "sha256": "70d131a0701c4674d307ec2761022a2edc4fe008b5fa100336a8ecb38d270748"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-1.png",
+      "bytes": 1483,
+      "sha256": "d4b7897e4e158a2e45595a1dbb6c800c5f677b3072a988ef08f1f733a9257699"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-2.png",
+      "bytes": 1469,
+      "sha256": "0dc38f9c3b64afcca9615299e6762f4d5b729d8bc6939da2c72c7ba42976bc55"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-clubs.png",
+      "bytes": 26833,
+      "sha256": "502442ba4fee061a5e46ac9a8b57888996c42c373ad1a361349cd9c9603f1f6c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2d-kickerselect-star-0.png",
+      "bytes": 2027,
+      "sha256": "2c8c7c9fb31c41d095a308123b219646717cc5d134d13ea34b6db4530f19dad8"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2d-kickerselect-star-1.png",
+      "bytes": 1980,
+      "sha256": "f028dab00321249f0dfa0c7fdb5389158022d3cf67e5ac79b6b13944352d88a9"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2d-quickmemberchange-icon-in.png",
+      "bytes": 1226,
+      "sha256": "6376a349d278d15d5363f6a65dff89089e2d52dcd43f07d1e47c11c8de620c30"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2d-quickmemberchange-icon-out.png",
+      "bytes": 1136,
+      "sha256": "878154c7d16d88347f64f16bd03f8379cacdf9234df7705214e9a9233ff441b8"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-0.png",
+      "bytes": 1474,
+      "sha256": "a755c95677070ff1d1ef7fdb9d986ee2a19bb984c181798222e0cd56029b2bfd"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-1.png",
+      "bytes": 1394,
+      "sha256": "c0e77543e7f4da196b77ae99c7547b4be63a44b5048719699d3a50aab0aee61c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-2.png",
+      "bytes": 1831,
+      "sha256": "059cbe73a04144b82facfd301affeb0acaefe4cce1af8209c0a584518c7e86d5"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-3.png",
+      "bytes": 1822,
+      "sha256": "456792f1bfe338af929eed366515455f99a869cb5b837ffb3844e657c245cedc"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-4.png",
+      "bytes": 1643,
+      "sha256": "01f85bd9c9ccfe3b1e9ce2560f6010b8201643fddaa40a054365b0152d4d83d9"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-5.png",
+      "bytes": 1642,
+      "sha256": "5274b961e19dd47c12c0f491a174dfcfbed7213bc89fba09b89b4dc46aed9d7f"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-6.png",
+      "bytes": 2088,
+      "sha256": "4ca26c8566ef2d597d34316344f36b8fb61d6485fb1dad69d39cb4ed35bf5796"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-labels-19.png",
+      "bytes": 41433,
+      "sha256": "821038defcf092d34c91021fd50f587c5fedebd179d33e38032f8f41c97c953e"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-labels-34.png",
+      "bytes": 76279,
+      "sha256": "666b616aa26bf9ccfcbbe5d6fc73f4b676f61167385e3954e5847c8966ee4e3c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-labels-65.png",
+      "bytes": 142364,
+      "sha256": "ead3400585abcf5dbb72bf48817e5bc1606eba4f0f65ae85b99f69f9410d36b4"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-lineup.png",
+      "bytes": 14800,
+      "sha256": "e1767b855124b409fefcf41e8ac3ca5d4adf19033c6576c25469508eaafe3851"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-highlight.png",
+      "bytes": 2147,
+      "sha256": "a63175bac7384bd05ceaf979335ee8190793a7b4742901a7dccc0bb81a9840b8"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-matchcancel.png",
+      "bytes": 3214,
+      "sha256": "059ea6969e27df1fc5a293bb892ab4e4181e3d1e2b72b45d0a0a7a872fe270b6"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-playerrecord.png",
+      "bytes": 2888,
+      "sha256": "5530f9175caa85c89910e7c58a0c4f995ecc16c47a1ae7f8884b561d5d375b60"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-replay.png",
+      "bytes": 2841,
+      "sha256": "ccf0991dd6e74c9c7b5236912844405bd1a359e433ad35d992307cba9c880551"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-totopmenu.png",
+      "bytes": 2894,
+      "sha256": "7a3d3fca3f272a8b46db7f18c0f09aa31bc40e285e62bd096e92784310809503"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-pausemenu-iconchange-0.png",
+      "bytes": 1355,
+      "sha256": "85b793ad3010d8a3f10a0813c5d985a36861185c4c2c648f10707065a13f82cb"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-pausemenu-iconchange-1.png",
+      "bytes": 1405,
+      "sha256": "893f53b075fc03d74f4aa6c00c3209b1c3f07307ae3bb6a23d095fd7e351fa98"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-player.png",
+      "bytes": 390,
+      "sha256": "4ca0bfa2e11560423041cea9324d11832c6d17e9ec211ac7a4fb9434044f5475"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-studio-panel.png",
+      "bytes": 72059,
+      "sha256": "cf0d19c6ae1d909dd2c81c54ca740d422ab8133a40d895731fe1e647279d7d68"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/matchday-type.png",
+      "bytes": 151926,
+      "sha256": "108c8715bbf4926dc328b77ec24943a90b31e516cfb1d553a668b21d4381912d"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-0.png",
+      "bytes": 1137,
+      "sha256": "3b44afcd7324f923fcd12cecfda7d2b954118884fafe145b19c05bd66b3bfe83"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-1.png",
+      "bytes": 1115,
+      "sha256": "7dc72324387bfae38caff8da8ee0824e1048294e815d6cf17471fce3b6b9184c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-2.png",
+      "bytes": 1113,
+      "sha256": "bb4d8c48c2cb6106408dd53a2f75028b794bc4d0717e84a6c7a5159e90b3656a"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-3.png",
+      "bytes": 1040,
+      "sha256": "45df16954c7ba3087a2445dfceba028075884f3cee33d3592f474570902423a8"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-4.png",
+      "bytes": 1062,
+      "sha256": "24875a5ded8f5f9113748a75e231ab62e4466fada7b9bb6a2bb0f9035f6187b3"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-6.png",
+      "bytes": 975,
+      "sha256": "0b403644eb1c86837a930b205952d78cc5dd37619f2f69512049abee4c2bcd6c"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-7.png",
+      "bytes": 957,
+      "sha256": "0a7fa97bdbd19527d6fc1917574c072786d068ca7c96dd950a3bcc3f62bc971e"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-8.png",
+      "bytes": 958,
+      "sha256": "4e25de155c8b76f45dc1bbedc87598281d3c8b7b8d9cf7eb2ad6d33c9165cef9"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-9.png",
+      "bytes": 901,
+      "sha256": "1a812a95b22d8ec2763a97c23ed13a69d351190aa74ef518f7262a0f30ab5395"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-0.png",
+      "bytes": 1541,
+      "sha256": "70d131a0701c4674d307ec2761022a2edc4fe008b5fa100336a8ecb38d270748"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-1.png",
+      "bytes": 1483,
+      "sha256": "d4b7897e4e158a2e45595a1dbb6c800c5f677b3072a988ef08f1f733a9257699"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-2.png",
+      "bytes": 1469,
+      "sha256": "0dc38f9c3b64afcca9615299e6762f4d5b729d8bc6939da2c72c7ba42976bc55"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/manifest.json",
+      "bytes": 75048,
+      "sha256": "3ee3ba27dcafcc04cded1e6908e236307c919b3369347dca65c3b71822189b40"
+    },
+    {
+      "path": "integrations/wonderkid-ui/local-recipe/recipe.json",
+      "bytes": 131644,
+      "sha256": "e2c30603ce58ad2d9ef3f002647266c457ad1e3f2f5a7d9de6feec54f3ec4376"
+    },
+    {
+      "path": "public/assets/fonts/OFL.txt",
+      "bytes": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "public/assets/fonts/barlow-condensed-extrabold-italic-latin.woff2",
+      "bytes": 23780,
+      "sha256": "59b48100622b2dea5b10bbf9e98d02eecf20ea8ae000821877f2d470ec16ee55"
+    },
+    {
+      "path": "runtime/python/runtime.json",
+      "bytes": 16330,
+      "sha256": "164b5d45ce4ae36b7caff8db70adcfc16924002e6f10c9b8342ef02dd5e14ab0"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-0c307ed03aab-128.png",
+      "bytes": 6578,
+      "sha256": "6d854bda11eec2f178559091295b66415394bec73b7401806c95b2a72da7b690"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-0c307ed03aab-256.png",
+      "bytes": 14246,
+      "sha256": "807da00c70da6318af6fae7dd9b97d91e1552f69b975c9bff42966d3c97b3da3"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-0c307ed03aab-512.png",
+      "bytes": 31974,
+      "sha256": "7b8ff791a340f382291e0850f630ed2f7456790231cc0b2b46cbac5f54d9f210"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-3bcecd69ae74-128.png",
+      "bytes": 5519,
+      "sha256": "350b5db5fe1b67b9e8d12071180776435d9db869a7f13bfcd51cfba89c5e632d"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-3bcecd69ae74-256.png",
+      "bytes": 12104,
+      "sha256": "a5e375cc6bec14f370f60f2cf83595db6d6f8108d2282972d6dbb9c5c23ba1d7"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-3bcecd69ae74-512.png",
+      "bytes": 27884,
+      "sha256": "144374db7a1eb96883656c7a2e51aa53d1db373725bb1d8dad3ee381c6263382"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-87116a14be82-128.png",
+      "bytes": 6493,
+      "sha256": "14418bcaba99471e50a3b225dc882442184ce63faff67cb48a00e41b23fccfbf"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-87116a14be82-256.png",
+      "bytes": 14046,
+      "sha256": "28797e4819623febe2542947e2ab57a200ecb69e88dc492643e5813a0d6bcf9b"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-87116a14be82-512.png",
+      "bytes": 31315,
+      "sha256": "8e614eaff72dddb47d27cebb590f656b30341df6c6653d4e35eb6b8b5aeff73e"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-9d65bcf503ed-128.png",
+      "bytes": 6872,
+      "sha256": "668dd9632276a992588287ec47bcbebb9e6df7a36d351f9afd554de2d822a164"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-9d65bcf503ed-256.png",
+      "bytes": 14828,
+      "sha256": "6965a4183672c76e51c570ebda6992fb9cbbde6042e00ca8c461b55ac25338c6"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-9d65bcf503ed-512.png",
+      "bytes": 33296,
+      "sha256": "eefe3d6bf0e37db0be799babd91178a36835f9a845e891d94dec91af3fe0b354"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-e5217071b998-128.png",
+      "bytes": 4730,
+      "sha256": "3c11ea8d0b620d65047d09192586107d9e49ec798e9443f0d7d1f34d13f17392"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-e5217071b998-256.png",
+      "bytes": 10571,
+      "sha256": "94470b6864039b0f4e9afd9f3b13cf5c892c21de342ec6f75ae4099a30ca2436"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-e5217071b998-512.png",
+      "bytes": 24788,
+      "sha256": "ba9d03a8a9dc44b9d38e4de905c592ac7d00ffc1a8b677bd52c9a32bdf516b6d"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-28e3d28d6e7b-128.png",
+      "bytes": 5792,
+      "sha256": "fefcaddeb153be3b4ecc77e563e51a710b842ca04bf3833870b310141acd5429"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-28e3d28d6e7b-256.png",
+      "bytes": 10773,
+      "sha256": "88e9da61c2a468c6cfd7b40a516015d0c5b669aca2bc3970596f1378f406f247"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-28e3d28d6e7b-512.png",
+      "bytes": 22938,
+      "sha256": "aae9527bc3c9361048d65d971f7df87d2eab5955935b62e89acce79241d22a85"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-2ae538210e41-128.png",
+      "bytes": 5969,
+      "sha256": "29fd62bb3c161cf58dab5fa563a15c16be4c8d6014c93cbb807d4071b7ccbeed"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-2ae538210e41-256.png",
+      "bytes": 10985,
+      "sha256": "e552ebef449cd2f09508fdf1e58670560ad2d5cb3f6a162f79178766be4b3ce9"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-2ae538210e41-512.png",
+      "bytes": 23338,
+      "sha256": "0918d3caca3f565df06e7c4c1dcc79cbd894ac3424fc219537cf534eed9c0275"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-79ddb64aed5c-128.png",
+      "bytes": 4723,
+      "sha256": "892e3e3e4d27ccb788b9fb569ede989d01dcd5f1549559982d18c3471b6338ad"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-79ddb64aed5c-256.png",
+      "bytes": 10490,
+      "sha256": "8fbeba83af5aff81c7d74e29b4aea85776b50a222a26279d10e55b3a3de1c84e"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-79ddb64aed5c-512.png",
+      "bytes": 24657,
+      "sha256": "761283e02cfb1f588eba42e9b2dacfba63414a4e6e698cf7405673bd6f484bc8"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-ad09c4d0e939-128.png",
+      "bytes": 5780,
+      "sha256": "b4d178d1fdcf117f79f0fa41bc1fc71645768a5c1defd082f845b8297f0cc572"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-ad09c4d0e939-256.png",
+      "bytes": 10831,
+      "sha256": "c779aa22410ecc95ae71a566628314ec9ace68e0ec7ce764687e010c0b892569"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-ad09c4d0e939-512.png",
+      "bytes": 23088,
+      "sha256": "fca82c8de03bf022824ee26233d17a6161ddee081e979e5d1c449ea83bd9355a"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-fc5795006b24-128.png",
+      "bytes": 4187,
+      "sha256": "ccd2dc456abced07bf8b3c82738bd5a53c87f1cb14b72e060f995a8e725d0861"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-fc5795006b24-256.png",
+      "bytes": 7423,
+      "sha256": "e9d1d6d5f2394bfb53712a1d033f1a0c9767907fea9d35417bc8a5e63403c819"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-fc5795006b24-512.png",
+      "bytes": 20704,
+      "sha256": "3be5cdd3cc30f6d06f8be5ae83fe6ffaf55dc3c6e51c02fa1b5244caeb5621e7"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-5ec388b2ee52-128.png",
+      "bytes": 4666,
+      "sha256": "ddbb791328bba2213f6665855b63f6b02b3bed8535786b2dc486466c559689be"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-5ec388b2ee52-256.png",
+      "bytes": 10437,
+      "sha256": "eb87e2c8cdf87e4c7deea67cb8c1f2701444193a799889b4b53fee9d84ca7bc4"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-5ec388b2ee52-512.png",
+      "bytes": 24834,
+      "sha256": "f1d903098b4aebfa6081b5a67ad4af23d0492811f6a306a28361f30454ac24b0"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-ad732c0370a3-128.png",
+      "bytes": 5195,
+      "sha256": "ec62a7d57e925a9063374d461c2abfe937fa033580f59a2821ca7182448d91ec"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-ad732c0370a3-256.png",
+      "bytes": 10376,
+      "sha256": "ba4d8dfce5affb380a8a31d56fb1b6cf48ce036545e516ee9c14a42da4925403"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-ad732c0370a3-512.png",
+      "bytes": 22925,
+      "sha256": "12cf79fc8c85607f5388b9974707459edf505515bae70921926046b7cce1306e"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-c0378a5aecc6-128.png",
+      "bytes": 2942,
+      "sha256": "a54c85b2ba5522165a492fb48b80766387cd54dff303d9c6416b80d0bf462568"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-c0378a5aecc6-256.png",
+      "bytes": 5399,
+      "sha256": "f30941398196b110734bfa73b65746e39b61c239f95e26c0b85884a3d093dda9"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-c0378a5aecc6-512.png",
+      "bytes": 12326,
+      "sha256": "7caf0b4c2077dd9fbc865a417eb28071ef4aa394e78636331bf73a1955fddb86"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d310d554ea8b-128.png",
+      "bytes": 5836,
+      "sha256": "3ce074159939b7ace66e550ffdda7aa75bbb8d0491ea442a6145465411f8407f"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d310d554ea8b-256.png",
+      "bytes": 11282,
+      "sha256": "ad1b008f556712277312b268a544445cd3006f5cf4c3c70b4d1b4ae418f04804"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d310d554ea8b-512.png",
+      "bytes": 24368,
+      "sha256": "74c33f1a1acefa0479156e656ccc638855aeb3f5978896680aeffb179fd44cb2"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d6a04ddf9270-128.png",
+      "bytes": 5434,
+      "sha256": "e84fa8f0470c73eb0f333f6b32047cd1f6b8b338db004cab356ba572fb770df2"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d6a04ddf9270-256.png",
+      "bytes": 10784,
+      "sha256": "566fc70400ecf43d70b395c3cd99bf58ec160a97c7eaf93eef05ad45e60e2384"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d6a04ddf9270-512.png",
+      "bytes": 23897,
+      "sha256": "e78647b2f8cc9f807fde8acab0497b3346fa918d376072c7a41708aa8e95ab70"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-01b62ee74fb9-128.png",
+      "bytes": 4421,
+      "sha256": "bbcfd35dbdafbd9bec3780d8470f8e33c575047928ec4254b70b3ad4a4dc70b5"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-01b62ee74fb9-256.png",
+      "bytes": 9785,
+      "sha256": "9047fd47f41db363c451e8ca86d9e88eee6753f9000e00c5982f2c5dc62757bf"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-01b62ee74fb9-512.png",
+      "bytes": 23174,
+      "sha256": "147aafdc6b92c53d5154c13e57df89f99b60a4a7bc7273f18857bd5b5d0aaddd"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-128.png",
+      "bytes": 10490,
+      "sha256": "7b0e73f24437969d2015b7cec8d54df6c38a47a94936a7e6c30491ccb3f79ac6"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-256.png",
+      "bytes": 22847,
+      "sha256": "39e09ead51f0b1c9325617823e60d6bb3bd24c1adc10aafe4abdbb4f86979e5b"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-512.png",
+      "bytes": 52220,
+      "sha256": "dddbf4a62def505574316fb5656aaadb04628eefc1129f55125c8d92c32a1a1a"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-6a575c38174b-128.png",
+      "bytes": 9166,
+      "sha256": "d1523d36fe716ff0d4c236bf31100d334786230cf19309351c81d175018f7874"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-6a575c38174b-256.png",
+      "bytes": 20119,
+      "sha256": "a5d76ebb9faf14b3c6856624aae855098ea5dac3a0c8a5bf5b2374c4f9270934"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-6a575c38174b-512.png",
+      "bytes": 46228,
+      "sha256": "78959d1d93580eaa0e5b7bc9550fefd23ed2f23f4d8e6cdf880562a8a7ffa025"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-bfa7ac4d834a-128.png",
+      "bytes": 8991,
+      "sha256": "ace28610ffa4ecc6f55a9a15f8c4eccba0c191bd10b28de897608cfa043dfe55"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-bfa7ac4d834a-256.png",
+      "bytes": 19846,
+      "sha256": "232bbb5a3ba20c15229155e8522279bc6fc5b5aeadf86d1e5e815bf3fd025d3f"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-bfa7ac4d834a-512.png",
+      "bytes": 45839,
+      "sha256": "122b6b8723f5d99a76d976cce584d8db217602030d348a84b40eb07362b4e92b"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-f822b58aaeb7-128.png",
+      "bytes": 6989,
+      "sha256": "b82198988bba1b06b2f89565a68135bd9a20f558da1c5f0d3ad238143cf7eee0"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-f822b58aaeb7-256.png",
+      "bytes": 16103,
+      "sha256": "1192e4ce63ff5d9cd5f209f72206ec026c2a8cd048cb7aad2aa3ac42ae4890bd"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-f822b58aaeb7-512.png",
+      "bytes": 38534,
+      "sha256": "b64c59bd8efb2569471b2ea7c07388aaf1edfb135478c003868cf491420e1680"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-5b1c461e893a-128.png",
+      "bytes": 6098,
+      "sha256": "a6a057990ddd36ffd45b3006b73a86ea453080b4d11573410df2ab7ed2e994a8"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-5b1c461e893a-256.png",
+      "bytes": 11257,
+      "sha256": "17bbcd7d537ebc9c590cacc5ed0186d730887de7873b6b19fe8c3da195da4774"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-5b1c461e893a-512.png",
+      "bytes": 28080,
+      "sha256": "5c8aea3f0153bbe3a0d4fc8933ff78e3c7c11c14ce11bda837de8fd59f9934dc"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-6e6da3b95c56-128.png",
+      "bytes": 4471,
+      "sha256": "39e30dada1b936a7307394bd5b8b1bb563377642fa5150fa8be7fe71aa0e2ef1"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-6e6da3b95c56-256.png",
+      "bytes": 9971,
+      "sha256": "460183d3816f5e016c7b45cf78ae8262c1a612dc38aae2ff79c94ab92248ffe0"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-6e6da3b95c56-512.png",
+      "bytes": 23581,
+      "sha256": "741fc39b82add308fcc063fffa67039543da74002abccea0f9c94da048f1ce38"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-8a250e957863-128.png",
+      "bytes": 6940,
+      "sha256": "361bde088d09018867c6e1c61abb79e08b9437df2a4c2fde1dc3bd94bcef4d7f"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-8a250e957863-256.png",
+      "bytes": 13914,
+      "sha256": "99ebf85687a344e911bbef4d5acb1d281edc0c99360f566aed897a826272daca"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-8a250e957863-512.png",
+      "bytes": 32014,
+      "sha256": "6e2f7a52273065bd261d6f2f5b5fca2cf28c4e9fc0b46e86f2802799b7e5f847"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-cc31d129d1f4-128.png",
+      "bytes": 6852,
+      "sha256": "06c1ef3c869689cd0da242b47b3eda201edfaffbc9c76292effa4f73252f1023"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-cc31d129d1f4-256.png",
+      "bytes": 13925,
+      "sha256": "b514dc663762534f31c40dc00a87b63fe5d7cb9a00cec56da19a0304cfb3b93a"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-cc31d129d1f4-512.png",
+      "bytes": 32960,
+      "sha256": "1abdd221d96805cc15241678743d19d816496088c3857c567440717666f83b5a"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-e02b61e039ec-128.png",
+      "bytes": 6768,
+      "sha256": "194abf3d27505f6d57ebbd1f0ccf7459759158212a13b6474b0ea66babfb329e"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-e02b61e039ec-256.png",
+      "bytes": 13632,
+      "sha256": "13229b3f65d24f91d9347fc30177d578c9e426d8287dcbe1854a297d96c5e7d9"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-e02b61e039ec-512.png",
+      "bytes": 32359,
+      "sha256": "1d1452430cdd4df6abe742dd205434ddfdf91dd7e2418da032c089e51667d941"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-053e09d7ec00-128.png",
+      "bytes": 7452,
+      "sha256": "ff26bbf6bb15353438358edbb8677b753ed011c9f465c82bad6a2a996a17c47c"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-053e09d7ec00-256.png",
+      "bytes": 16220,
+      "sha256": "f93e2d5232b483d107d5ac3ab2ae417ffaaa46bc04487b59606842b379928dc1"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-053e09d7ec00-512.png",
+      "bytes": 36311,
+      "sha256": "f02c6100df744430d2bd9f1ec8e9901e46d0bcd64ebf899857f5aaaff77a7d32"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-60416991147b-128.png",
+      "bytes": 4810,
+      "sha256": "4898f78d6d5f4b2d5e047c8a8d43a0582087e197e2d2c5c539aa04f5a861168b"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-60416991147b-256.png",
+      "bytes": 10630,
+      "sha256": "133c60f979d4cb8821e56430c2972ce6b7b35e8137ccf63a85347a79272f8ef8"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-60416991147b-512.png",
+      "bytes": 25139,
+      "sha256": "24cde6cbb70c1783b3d4e3ab5d3b4ead333a13f0b5327276373b5984abd78ea4"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-9e60648a4326-128.png",
+      "bytes": 6410,
+      "sha256": "39b8bcab2ce4514281587cc882a95dcda4caf93812459f10fab16495629d1a33"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-9e60648a4326-256.png",
+      "bytes": 15387,
+      "sha256": "84ff1b44c00813ec502e62ac3de6aa96b821a86382a2b0ae2430a3089d1cd2cd"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-9e60648a4326-512.png",
+      "bytes": 36476,
+      "sha256": "55c762471628cabccf5cfb767a4d9232bef1e0de9b291cfa43e322322ff2999e"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-eebbc39ef691-128.png",
+      "bytes": 7499,
+      "sha256": "88a8e32160d2bd36ab57c2016a92b5f8ed9fa3fa1173601a7937c4cbce66e121"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-eebbc39ef691-256.png",
+      "bytes": 16333,
+      "sha256": "b2274e78e5b9e26b69d4a889792f4ecb5b3f9e4b7637eb1a603bb3f0ee46638c"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-eebbc39ef691-512.png",
+      "bytes": 36378,
+      "sha256": "a492c8749e50364cd3c611837233059f9261c60de8f9acc67737ab7d43c334c6"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-fa3cd8787359-128.png",
+      "bytes": 7845,
+      "sha256": "52cf44a9b54eb20839348c9393af827fbfdcf7a6642ffba2d5b5d87e2b51d26f"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-fa3cd8787359-256.png",
+      "bytes": 17079,
+      "sha256": "fb0228953fca8e6bd6165abc4e58e78e5378dc3a31fd6f64452500c0c2692e62"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-fa3cd8787359-512.png",
+      "bytes": 38038,
+      "sha256": "071e47ccc3a62b87bb821c8c0f24f6282684b8efc7a525e7f8f4f1120d2b4c9e"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-4f40095c2b41-128.png",
+      "bytes": 7102,
+      "sha256": "25203c450f04972ff527cbcef742ec6a4eaccf5bbc0ddc5e5c5294e4fa6bce7f"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-4f40095c2b41-256.png",
+      "bytes": 12745,
+      "sha256": "fd138a5ac20731def790af0a7f2e916f9e27f24670b756f8b703b206c409ec03"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-4f40095c2b41-512.png",
+      "bytes": 26055,
+      "sha256": "219c2ffd108c7e76d81f476e3c777c9ef4967fe2ed1019802cc8a8b31c01146a"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-769e6151b962-128.png",
+      "bytes": 5431,
+      "sha256": "ea59f0f6a8e243410bfdb36c3208fc6644b96382e4cd2a11ee361570b5fefd07"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-769e6151b962-256.png",
+      "bytes": 9100,
+      "sha256": "28176cbff1a4446a77c5c8fdd1dabb13ad82ed28ba5d33bf734f0cbe43ad0faa"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-769e6151b962-512.png",
+      "bytes": 23607,
+      "sha256": "97137cb471b2e6285db08a5216fbc28ab38d63ee00b268706af2f439483d26ae"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-90d798a1b259-128.png",
+      "bytes": 6597,
+      "sha256": "bc7ef7b70ab59451650a05c26e20d36958b6753904f9cd537476396c79d38295"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-90d798a1b259-256.png",
+      "bytes": 12039,
+      "sha256": "bb155ad5bb033d48c93e3477180aa918f812542bbe24625764573ba57e7b6549"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-90d798a1b259-512.png",
+      "bytes": 25258,
+      "sha256": "2d3038a9697550738f57f067ee33bc7301c1a9d74352fca3ed3cebd6592d2f38"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-d84787731e62-128.png",
+      "bytes": 6898,
+      "sha256": "0dada158013c4566d777dbf4890341b9f21230b3be448b2a0d92295e359c42b6"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-d84787731e62-256.png",
+      "bytes": 12556,
+      "sha256": "450c37711b5ae0a143f0622071e7100765b0e8458a0bc261bedd67de73dd7f9f"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-d84787731e62-512.png",
+      "bytes": 26162,
+      "sha256": "7734a5b15251096ed338265fc2497473c41687b7433a447790dce77b16d3cb6f"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-ddd90fbd6146-128.png",
+      "bytes": 4370,
+      "sha256": "d925931092c712df0c49c3f48020ebb3d07ea33cef8114f68610305b9b284d27"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-ddd90fbd6146-256.png",
+      "bytes": 9758,
+      "sha256": "40ae3d169f8c9b22c6aa15e3c201fe484d1ef62f8ea791e0e4f76821d0398235"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-ddd90fbd6146-512.png",
+      "bytes": 22942,
+      "sha256": "caef4b3fd855891fcd9f6b86f0439838fb0c6ad1f0ca1e70678cc81b66d4bdf2"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-2a8c0c46b139-128.png",
+      "bytes": 4688,
+      "sha256": "e3a734e58e7296e4b8e67eee2a77d9493ae3fd2327724843fcd9a498310b63c5"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-2a8c0c46b139-256.png",
+      "bytes": 10450,
+      "sha256": "6b6a02b934f47bf83c365198ef10bb13ba12408947e46a5fa85c02cb17a4c059"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-2a8c0c46b139-512.png",
+      "bytes": 24479,
+      "sha256": "2bef4508a31f8da3748de424b0de002dad0c63c21380a01410da3471a5a75f2a"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-83aef1191eef-128.png",
+      "bytes": 6444,
+      "sha256": "bc31b55a8d7cc736f9402db607d67a7af5b15bbeeb989c0989c273223effb1eb"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-83aef1191eef-256.png",
+      "bytes": 13083,
+      "sha256": "8a03d5d84fedcb0c22af3646021e56a0feba4fb0414bfc73090bb372999f6673"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-83aef1191eef-512.png",
+      "bytes": 28266,
+      "sha256": "a980dffe7307eee0de0e2eee27ddd17d46770d391deb2614fda9e98b688247cd"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-85141d231139-128.png",
+      "bytes": 4581,
+      "sha256": "85267ae5df6af584c5ccf83fc8c29c88f56e62d763c893995a00f684432bebc4"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-85141d231139-256.png",
+      "bytes": 10036,
+      "sha256": "f0565f311022bf965c07c7a4584e45342ec4e10e944d1a43d1eb812febe09a87"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-85141d231139-512.png",
+      "bytes": 24228,
+      "sha256": "48a47e818e785703dfc71193bed8f91db654b0bb438393824fff88e44519ec93"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-cb01301e50b3-128.png",
+      "bytes": 6290,
+      "sha256": "1d2a9bde83765433abd837c8649fed655e84af8d4fb5ba310ef1204caf523a7b"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-cb01301e50b3-256.png",
+      "bytes": 12960,
+      "sha256": "f7059a99628bec47577f56c057bbcb5a11efa478c7bf50a5744adb2ced34eb8f"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-cb01301e50b3-512.png",
+      "bytes": 28246,
+      "sha256": "c0f35902d4e470be25264a76a26995fd9f7d74b52b9f6115dec5f340841fc389"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-ccb3ab05518a-128.png",
+      "bytes": 6387,
+      "sha256": "36f151e7c0f259266d39bf2de5b8943f010d9f573c8b365c79fc7a230a23a2fb"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-ccb3ab05518a-256.png",
+      "bytes": 12890,
+      "sha256": "2a3b1babdc65c5ec8a439303626f49d96804a1d413a48e1f7ccb19a996ac8103"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-ccb3ab05518a-512.png",
+      "bytes": 27713,
+      "sha256": "be66b848764b8474c61e64a2497e0e0e2d792eb7bd2e8c30813f682e1da2cedb"
+    },
+    {
+      "path": "src/bridge/assets/match-visuals.json",
+      "bytes": 14791,
+      "sha256": "010ef1d57b830bd58cb7cc6cba18ed15e8772e5d004ea3ffa92db89494dee9dc"
+    },
+    {
+      "path": "src/bridge/delivered-match-plan.mjs",
+      "bytes": 6495,
+      "sha256": "9a0adc3041e49e4c23dd44cd1148397f48c4f3668ff69d435d34962bc81f1761"
+    },
+    {
+      "path": "src/bridge/direct-match.mjs",
+      "bytes": 1362,
+      "sha256": "10eaafd8ae7a16292fa4cebfbf40ecba862c2568036b8ae499eb49f1b6660f3e"
+    },
+    {
+      "path": "src/bridge/executable-identity.mjs",
+      "bytes": 1528,
+      "sha256": "b9f5b3797a4406d137ab3ec8870cf68d450908a269134ec5f67688f09c41b51a"
+    },
+    {
+      "path": "src/bridge/fl27-local-native-source.json",
+      "bytes": 99977,
+      "sha256": "967279808ba381b2e6e489f33e75b0ca4ddd80060d49a191d8582dca3f3f1adc"
+    },
+    {
+      "path": "src/bridge/fl27-local-native-source.mjs",
+      "bytes": 8869,
+      "sha256": "3ad66fe1861d2f8cbbb4912d4ad0beff0d4e567cd825c3417b5e7d420d4f4ad7"
+    },
+    {
+      "path": "src/bridge/fl27-window-exit.py",
+      "bytes": 10089,
+      "sha256": "0009bfdded36b0af3d9ba2a1765fb6e556bca854d8844c1f71b03551ce4e1b05"
+    },
+    {
+      "path": "src/bridge/football-life-appearance.mjs",
+      "bytes": 13920,
+      "sha256": "1625887bb97dd9ce2f70d0a1bad3260a3bd5736abc41e071e56170487c9d5508"
+    },
+    {
+      "path": "src/bridge/football-life-commentary-loader.mjs",
+      "bytes": 2873,
+      "sha256": "826b21e2a9dcda11e396c0b34a507318d4ced5bda5296b6094d535c7abb65bb2"
+    },
+    {
+      "path": "src/bridge/football-life-commentary.mjs",
+      "bytes": 6477,
+      "sha256": "d8d22a8818952cf1698e9f38544ffd0730d5ed6009c48efb01a1e3b3dd3af056"
+    },
+    {
+      "path": "src/bridge/football-life-crests.mjs",
+      "bytes": 1356,
+      "sha256": "a76654d1421e7bd6d4bf2b303d721f689ca7961ba7bb95552f2784d1c0192bab"
+    },
+    {
+      "path": "src/bridge/football-life-database.mjs",
+      "bytes": 23988,
+      "sha256": "dd6c69bdc3d2fbb3dfd1e14e0d102ee60cdcccb1216dd86eac4ecce7c828cd2a"
+    },
+    {
+      "path": "src/bridge/football-life-kits.mjs",
+      "bytes": 15777,
+      "sha256": "980a5a3e16e5de5d8c8822075abe9a3e2f3654baf6bb8da33d870becc912a246"
+    },
+    {
+      "path": "src/bridge/game-profiles.mjs",
+      "bytes": 3155,
+      "sha256": "26fb46f3cd53aec277111c36e1981b2801742d14fe67f4e5bd1a078c5b05f375"
+    },
+    {
+      "path": "src/bridge/native-football-life.mjs",
+      "bytes": 77466,
+      "sha256": "f29712c23f0c4df68356b570a1b0e6f944c817f6dec77d17bbe644dc14761172"
+    },
+    {
+      "path": "src/bridge/native-player-fields.mjs",
+      "bytes": 3967,
+      "sha256": "5ae26fbf4934da549cf910cdacc09376ad37e8c26bd958c36020f2e482d45aa7"
+    },
+    {
+      "path": "src/bridge/native-protocol.mjs",
+      "bytes": 24161,
+      "sha256": "507a05e32fc20a511602c98c3619e31f71577f8f1070827c9d5e9a766b85ad76"
+    },
+    {
+      "path": "src/bridge/stadiums.mjs",
+      "bytes": 6704,
+      "sha256": "c2eee615565aad0d19fb3a287f0c62a1862ba27d2a76a3e7aa06b7912e511e29"
+    },
+    {
+      "path": "src/bridge/startup-flow.mjs",
+      "bytes": 8209,
+      "sha256": "290e7693d9efbc49e9acd6f81901edca76e7166f733d8d48b82611c29ea965a4"
+    },
+    {
+      "path": "src/bridge/wonderkid-ui-local.mjs",
+      "bytes": 12228,
+      "sha256": "7ea23f3ddea66348926ae3d9264bedee825af116179e140cc033359d9ae545e7"
+    },
+    {
+      "path": "src/bridge/wonderkid-ui.mjs",
+      "bytes": 8673,
+      "sha256": "075a56881e7af88a275fb7542fc609b53b50db470172c11efb97c87a212475e0"
+    },
+    {
+      "path": "src/connector/auth.mjs",
+      "bytes": 5569,
+      "sha256": "e9a439b06b33ba4baa1e8e214b404639fc53e1e9e4f6e5171fef1f09f5656a50"
+    },
+    {
+      "path": "src/connector/credentials.mjs",
+      "bytes": 2847,
+      "sha256": "2f53454daec572e093621fd1a30399a843bec7f272eada6fe10281bdc519b2e6"
+    },
+    {
+      "path": "src/connector/features.mjs",
+      "bytes": 548,
+      "sha256": "730dd5d37ac46e5ee9014a97bf2e45ac759ab563aee8b09be9fe68743c4f3929"
+    },
+    {
+      "path": "src/connector/host.mjs",
+      "bytes": 20951,
+      "sha256": "51022ea5edf7466de016a540e2ae718cba80e1a4c6e81e732de56dfad3766a32"
+    },
+    {
+      "path": "src/connector/install-tracker.mjs",
+      "bytes": 3872,
+      "sha256": "7a509cda3b9f4ea5e66392495d3c46f689116ea34908024aace3c94531133956"
+    },
+    {
+      "path": "src/connector/local-ui.mjs",
+      "bytes": 35412,
+      "sha256": "3aeaa6ce255351b6bf129eb81286ec76f83959d1202da8d1239aff4fd0f61c49"
+    },
+    {
+      "path": "src/connector/native-adapter.mjs",
+      "bytes": 17162,
+      "sha256": "2880c9f7b5eb18dba058489bc14d2b2bf290d85141cf2a32643fd1ced0a0f17e"
+    },
+    {
+      "path": "src/connector/runtime.mjs",
+      "bytes": 25679,
+      "sha256": "f6cbde9b34f1dc7ada619e1cf5c62a4ca41e524c6a064c7faa0928842d805e2c"
+    },
+    {
+      "path": "src/connector/storage.mjs",
+      "bytes": 4763,
+      "sha256": "d6779ce26428e51cb5e26cb1203a8b7ef6b8cb14ff620fccf9f237add788e49f"
+    },
+    {
+      "path": "src/connector/transport.mjs",
+      "bytes": 5849,
+      "sha256": "3927810caea03bdd321d37e5fa758a995f4ce6726dfbfe9a5b3323902d3661c4"
+    },
+    {
+      "path": "src/shared/connector-match-context.mjs",
+      "bytes": 4801,
+      "sha256": "6dde982bd6e9de11c9deaaf6c6f24b9576c73f65b41f79e44b4e9ea8aad39617"
+    },
+    {
+      "path": "src/shared/customization-values.mjs",
+      "bytes": 1078,
+      "sha256": "89ec36bf3fb2755a7c7a4d4a2bdea525e5c23c17452b111bd79cbae2fe01dd3b"
+    },
+    {
+      "path": "src/shared/match-capture-fields.mjs",
+      "bytes": 4210,
+      "sha256": "bffeef022c568b4df150445b7944b1f9b2279b75dc1c93272bf27d2e28134543"
+    },
+    {
+      "path": "src/shared/platform-protocol.mjs",
+      "bytes": 3090,
+      "sha256": "be051fbeef2e43d80e342708fcb5bc078e6645af4dc7df283f0a823d0f3b91cc"
+    },
+    {
+      "path": "src/shared/player-appearance.mjs",
+      "bytes": 256,
+      "sha256": "7598ed96ebfc1e2280ff75be049a72c1dd6db052bcfed761b8ca4df17383f262"
+    },
+    {
+      "path": "src/shared/player-customization.mjs",
+      "bytes": 767,
+      "sha256": "11eca67a6224f72c0614ef25522e11e0eb641eec2db258c48d1420873946f888"
+    },
+    {
+      "path": "src/shared/windows-folder-picker.mjs",
+      "bytes": 2590,
+      "sha256": "9dc893fcf71f0227471c8031d03408091249c26c5c188683636420e3dae6796d"
+    },
+    {
+      "path": "tools/build-wonderkid-final-ui.py",
+      "bytes": 7127,
+      "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+    },
+    {
+      "path": "tools/build-wonderkid-identity.py",
+      "bytes": 15003,
+      "sha256": "668b41006cc000cc5eaf22ea92f4489dd908675bc527c0bf138d34918c4d4d2e"
+    },
+    {
+      "path": "tools/build-wonderkid-local-recipe.py",
+      "bytes": 18077,
+      "sha256": "21dac244ba9a47545bf3b5e4a6459bf84f6f8ad0fd3e06889952564e8ca908bb"
+    },
+    {
+      "path": "tools/build-wonderkid-ui.py",
+      "bytes": 16367,
+      "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+    },
+    {
+      "path": "tools/connector/Build-ConnectorExecutables.ps1",
+      "bytes": 8494,
+      "sha256": "78a00a0f60954c963bd3cbbfb77d18aef64e41b642b6f4b3d0d687e4ae8c193b"
+    },
+    {
+      "path": "tools/connector/build-installer.ps1",
+      "bytes": 2045,
+      "sha256": "e2bc2e976e9b5b583494313fdc32c0f66a978f1ce7220ba2c4da6af3c3f7b93d"
+    },
+    {
+      "path": "tools/connector/build-package.mjs",
+      "bytes": 16513,
+      "sha256": "601e3f1e9f2ef0dcd195ab95a3d3099321c81b41e0c068d6633fb76b371de6d3"
+    },
+    {
+      "path": "tools/connector/distribution-guard.mjs",
+      "bytes": 4406,
+      "sha256": "d5b0d55e456cabc6b7c2613c7e7513fc0e7de4ba0b833662060096b50a148263"
+    },
+    {
+      "path": "tools/connector/distribution-provenance.mjs",
+      "bytes": 13674,
+      "sha256": "cad20883983cc5a9852609957fe35ac33b6a38797124105e52d90a49e5b31efe"
+    },
+    {
+      "path": "tools/connector/extractor.lock.json",
+      "bytes": 1032,
+      "sha256": "5cd06210c9a3350b607e4ea3455d02ebb1a06efc8f368cbcaa6eec18f2a40065"
+    },
+    {
+      "path": "tools/connector/freeze-distribution-inputs.mjs",
+      "bytes": 9697,
+      "sha256": "0d2bc35bf2f7f62786f4940ab976993c1e8c3f3c4788095764f3f3db3a18d138"
+    },
+    {
+      "path": "tools/connector/inno-smoke.mjs",
+      "bytes": 20989,
+      "sha256": "c096f88208e563c2662c3f5b78d5d8424accab622effc087fa90b1276a18a17c"
+    },
+    {
+      "path": "tools/connector/installer-inputs.mjs",
+      "bytes": 1727,
+      "sha256": "c3cdbccff7d732ac5fe1d1fe5b252b14d979cf7e0655797adf796af62ad45551"
+    },
+    {
+      "path": "tools/connector/installer-maintenance.mjs",
+      "bytes": 2085,
+      "sha256": "aebe716d62d471dfc82a75d1ce943eddaa6d846ab23a1600f84c295ee8ed1c48"
+    },
+    {
+      "path": "tools/connector/package-imports.mjs",
+      "bytes": 3359,
+      "sha256": "385f07690a32fad18e8c3f10864cd444c34296aea6764e444ac10281a04ad637"
+    },
+    {
+      "path": "tools/connector/prepare-toolchain.ps1",
+      "bytes": 11128,
+      "sha256": "b18958b5a7544f18933c1869af0fd9f56047ba6bf1f16be9380438501a5f66f7"
+    },
+    {
+      "path": "tools/connector/retired-web-modules.json",
+      "bytes": 15316,
+      "sha256": "b3f5854ba498e101b89261a92f5d3db75ceea199174c31cdcd8f7a154d278698"
+    },
+    {
+      "path": "tools/connector/run-inno-smoke.ps1",
+      "bytes": 8749,
+      "sha256": "f02f347510241c4edcfa12dc53874611c46f0809be6ab7190c1fdef677f65757"
+    },
+    {
+      "path": "tools/connector/runtime.lock.json",
+      "bytes": 580,
+      "sha256": "4a92818750c79b242d7fc4e17d919364d1647a7e853247bb99ea071110f97174"
+    },
+    {
+      "path": "tools/connector/ui-runtime.lock.json",
+      "bytes": 563,
+      "sha256": "7865a0bbb76ffdc2d0afe6e010f7597320f3a71ce36298ee64bca083fa32a8bb"
+    },
+    {
+      "path": "tools/connector/verify-distribution-installer.mjs",
+      "bytes": 15461,
+      "sha256": "489bf5fb5436058cfaee9ffae4043dcbb7d3a88ac2a5ab381c01decb478ebad4"
+    },
+    {
+      "path": "tools/connector/verify-installed-package.mjs",
+      "bytes": 4830,
+      "sha256": "ea43e3fe06993d426c5a048d97cc535cff6b029590c67830856e2b3a64940b73"
+    },
+    {
+      "path": "tools/extract-football-life-appearance.py",
+      "bytes": 5936,
+      "sha256": "32ed8ccb8b077bab67eeb6f1ee01aa152b379eed1e5cd3e39f2acd512f3b513b"
+    },
+    {
+      "path": "tools/extract-football-life-commentary.py",
+      "bytes": 2433,
+      "sha256": "133cdc50285d6edbbbb9cc7a21c8311b0c2c910d2bf39d67d54a05993e948dc0"
+    },
+    {
+      "path": "tools/extract-football-life-kits.py",
+      "bytes": 3841,
+      "sha256": "ae6699b750acf58cc49069ae3f07f9ab620d9054d4bf4e17ebc710694075210b"
+    },
+    {
+      "path": "tools/extract-football-life.py",
+      "bytes": 10089,
+      "sha256": "59753afb64e53a41e2fbad811307cc19bd56c8d82bd5bc227057abcd2c8616dc"
+    },
+    {
+      "path": "tools/extract-startup-flow.py",
+      "bytes": 9647,
+      "sha256": "fb0f9e9fac6ac4988f1b85e28cc758a7b440a63b05d2173b8c5aca2ad1eddc82"
+    },
+    {
+      "path": "tools/lib/native-highlight-runtime.mjs",
+      "bytes": 4965,
+      "sha256": "9f2e6dfd582007b2a452ba9085c416cecb11296f97e137f836fa1bd96d8827ad"
+    },
+    {
+      "path": "tools/native-highlight-runtime.lock.json",
+      "bytes": 319,
+      "sha256": "6dbc000961c7cc2d363c5a8bec94bada7f93f586e5d1d6e826c3405243cd7781"
+    },
+    {
+      "path": "tools/runtime-wonderkid-ui.py",
+      "bytes": 4549,
+      "sha256": "a75b9d427c9479bd9a9af12f18d3fb4fa3798459cf4ad2e1a417f0a00a6248fc"
+    },
+    {
+      "path": "tools/vendor/cpk/LICENSE",
+      "bytes": 1067,
+      "sha256": "ac40fd219f48aa7ce18bc4d5cdb952eacf310ffa0ba50dc7137a63fa924cc2b8"
+    },
+    {
+      "path": "tools/vendor/cpk/PROVENANCE.md",
+      "bytes": 1004,
+      "sha256": "9bc2a4ab68b66ae95aa1bd8eeb05b47218a8cbc2df5ec614f738f4f0e0dccec0"
+    },
+    {
+      "path": "tools/vendor/cpk/cpkread.py",
+      "bytes": 4928,
+      "sha256": "59750bcfa46abd318bddb6b47168fd7b3115e366b1ffaf114b9c9410567602a8"
+    },
+    {
+      "path": "tools/wonderkid_local_recipe.py",
+      "bytes": 12791,
+      "sha256": "c027ae3e10a3031d90c68c4f5a05edd3cde16c5e742d3345527968b09fc94f6b"
+    },
+    {
+      "path": "tools/wonderkid_local_source.py",
+      "bytes": 5087,
+      "sha256": "97725780b4e25d3b8cd81f9583e304c56c51e54a1ba966676b4ecc95a1045b28"
+    },
+    {
+      "path": "tools/wonderkid_matchday_art.py",
+      "bytes": 18262,
+      "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+    },
+    {
+      "path": "tools/wonderkid_matchday_layout.py",
+      "bytes": 16778,
+      "sha256": "d238027bb7cfeb2aeb264abfb9df30634d9da2a65869195caf3139078726f4cb"
+    },
+    {
+      "path": "tools/wonderkid_matchday_tips.py",
+      "bytes": 6169,
+      "sha256": "1d00e64334226d34a161fed283c598276bf7f0e4fdcb02a9f8d0c300aee87051"
+    },
+    {
+      "path": "tools/wonderkid_matchday_type.py",
+      "bytes": 10583,
+      "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+    },
+    {
+      "path": "tools/wonderkid_scoreboard_crests.py",
+      "bytes": 5703,
+      "sha256": "1d6efd1f06b12d992db30d618610eb9be30eaa1a9bfe4f09c0e2794119f05a02"
+    },
+    {
+      "path": "tools/wonderkid_ui_codec.py",
+      "bytes": 17007,
+      "sha256": "beca26d72f0915df43380ca5bb020d6c5a33e47807c514291df56955cf24ee0f"
+    },
+    {
+      "path": "tools/wonderkid_ui_common.py",
+      "bytes": 13754,
+      "sha256": "ff8d12446fbe46d00c7576bf8c15de79516a822ab8c74f961b216fc5466aa19d"
+    },
+    {
+      "path": "tools/wonderkid_ui_footer.py",
+      "bytes": 6155,
+      "sha256": "fabd9ae911f2262c5d0f3359a992659b28e5f94b1ff11df7b7074400fc18b6ed"
+    },
+    {
+      "path": "tools/wonderkid_ui_hud.py",
+      "bytes": 13922,
+      "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+    },
+    {
+      "path": "tools/wonderkid_ui_music.py",
+      "bytes": 7213,
+      "sha256": "058dbc25984805cde3579568728da776a3456925b3419392cd12264bd670b0ac"
+    },
+    {
+      "path": "tools/wonderkid_ui_pause_selection.py",
+      "bytes": 11431,
+      "sha256": "1048f1816893009881bcbecbc1482bc83a1adac42f45e283aff591df6e4e02bf"
+    },
+    {
+      "path": "tools/wonderkid_ui_selection.py",
+      "bytes": 14111,
+      "sha256": "c763a2d14e746bc5aec639263ed3436974e6fc445cf14d346400fbb5085328bd"
+    },
+    {
+      "path": "tools/wonderkid_ui_web_surfaces.py",
+      "bytes": 7429,
+      "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+    }
+  ],
+  "sourceTerms": {
+    "path": "LICENSE.txt",
+    "bytes": 3087,
+    "sha256": "e7f935bae580596217fc338d2c6db77986ce2e73893fe96537c8e28cfe466cdd"
+  },
+  "visibility": "public"
+}

@@ -1,0 +1,3416 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed-for-public-release",
+  "reviewedAt": "2026-12-12",
+  "categories": {
+    "project-implementation": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary",
+      "modifications": "Project-maintained implementation; see exact content snapshot and handoff evidence.",
+      "distributionRightsBasis": "Project operator authorized distribution of its project implementation. This engineering declaration excludes separately attributed upstream code and grants no game data rights.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "artifacts/copyright-audit-20261109/report.html",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md",
+        "artifacts/platform-coordination/brand-theme-distribution-handoff.md",
+        "Project source inspection; no complete NSS5 implementation or game data admitted."
+      ],
+      "allowedExtensions": [
+        ".mjs",
+        ".lua",
+        ".py",
+        ".ps1",
+        ".cs"
+      ]
+    },
+    "compatibility-metadata": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary",
+      "modifications": "Project-authored protocol witnesses, hashes, configuration or documentation; no game member bodies.",
+      "distributionRightsBasis": "Project operator authorized distribution of its project implementation. This engineering declaration excludes separately attributed upstream code and grants no game data rights.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "artifacts/copyright-audit-20261109/report.html",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md",
+        "artifacts/platform-coordination/brand-theme-distribution-handoff.md"
+      ],
+      "allowedExtensions": [
+        ".json",
+        ".md",
+        ".txt"
+      ]
+    },
+    "project-crest-art": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary",
+      "modifications": "PNG rasterization of project clubCrestSvg geometry.",
+      "distributionRightsBasis": "Project operator authorized distribution of its project implementation. This engineering declaration excludes separately attributed upstream code and grants no game data rights.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "artifacts/copyright-audit-20261109/report.html",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md",
+        "artifacts/platform-coordination/brand-theme-distribution-handoff.md",
+        "tools/build-football-life-crests.mjs",
+        "public/club-crest.mjs"
+      ],
+      "allowedExtensions": [
+        ".png"
+      ]
+    },
+    "project-brand-art": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary",
+      "modifications": "Fixed graphic output of the project Wonderkid identity; font files are separately licensed.",
+      "distributionRightsBasis": "Project operator authorized distribution of its project implementation. This engineering declaration excludes separately attributed upstream code and grants no game data rights.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "artifacts/copyright-audit-20261109/report.html",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md",
+        "artifacts/platform-coordination/brand-theme-distribution-handoff.md",
+        "installer/brand/README.md",
+        "installer/build-brand-artwork.py",
+        "docs/wonderkid-life-brand-assets.md"
+      ],
+      "allowedExtensions": [
+        ".png",
+        ".bmp",
+        ".ico",
+        ".svg"
+      ]
+    },
+    "build-control": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary",
+      "modifications": "Packaging source or metadata; not a permission grant for handled game data.",
+      "distributionRightsBasis": "Project operator authorized distribution of its project implementation. This engineering declaration excludes separately attributed upstream code and grants no game data rights.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "artifacts/copyright-audit-20261109/report.html",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md",
+        "artifacts/platform-coordination/brand-theme-distribution-handoff.md"
+      ],
+      "allowedExtensions": [
+        ".mjs",
+        ".json",
+        ".iss",
+        ".txt",
+        ".ps1",
+        ".md"
+      ]
+    },
+    "generated-application": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary",
+      "modifications": "Generated with pinned build tools. The external build record binds the output hashes. The two unsigned C# executables use deterministic compilation.",
+      "distributionRightsBasis": "Project operator authorized distribution of its project implementation. This engineering declaration excludes separately attributed upstream code and grants no game data rights.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "artifacts/copyright-audit-20261109/report.html",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md",
+        "artifacts/platform-coordination/brand-theme-distribution-handoff.md"
+      ],
+      "allowedExtensions": [
+        ".exe",
+        ".json",
+        "._pth"
+      ]
+    },
+    "mixed-football-life-database": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary AND MIT (Matozanato adapted font conversion)",
+      "modifications": "Project database adapter with font conversion adapted from upstream pesdb.py; source comments retain attribution.",
+      "distributionRightsBasis": "Project implementation authorization plus retained upstream MIT terms for the adapted conversion; no game-data redistribution permission.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "artifacts/copyright-audit-20261109/report.html",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md",
+        "artifacts/platform-coordination/brand-theme-distribution-handoff.md",
+        "tools/vendor/cpk/PROVENANCE.md",
+        "tools/vendor/cpk/LICENSE"
+      ],
+      "allowedExtensions": [
+        ".mjs"
+      ]
+    },
+    "local-generation-recipe": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary",
+      "modifications": "Explicit bounded region/color/shape operations, source identity hashes and compatibility parameters. No ready game member, stock atlas pixels or opaque binary delta.",
+      "distributionRightsBasis": "Project operator authorized distribution of its project implementation. This engineering declaration excludes separately attributed upstream code and grants no game data rights.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "tools/build-wonderkid-local-recipe.py",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md",
+        "Root-reviewed20member original-native-prefix and exactRGBA equivalence proof"
+      ],
+      "allowedExtensions": [
+        ".json"
+      ]
+    },
+    "original-native-art": {
+      "license": "LicenseRef-Wonderkid-Project-Proprietary",
+      "modifications": "Original project art rendered into PNG; each file lists its exact input source hashes and operation. Native atlas pixels are not included.",
+      "distributionRightsBasis": "Project operator authorized distribution of its project implementation. This engineering declaration excludes separately attributed upstream code and grants no game data rights.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "tools/build-wonderkid-local-recipe.py",
+        "integrations/wonderkid-ui/local-recipe/manifest.json",
+        "artifacts/platform-coordination/native-theme-local-generation-handoff.md"
+      ],
+      "allowedExtensions": [
+        ".png"
+      ]
+    },
+    "barlow-raster-font": {
+      "license": "OFL-1.1",
+      "modifications": "Original project art rendered into PNG; each file lists its exact input source hashes and operation. Native atlas pixels are not included.",
+      "distributionRightsBasis": "Rasterized Barlow type distributed with the Barlow copyright and OFL 1.1 notice.",
+      "derivedFromUserInstallation": false,
+      "reviewStatus": "reviewed",
+      "releaseBlockers": [],
+      "evidence": [
+        "installer/brand/OFL.txt",
+        "installer/THIRD-PARTY-NOTICES.txt"
+      ],
+      "allowedExtensions": [
+        ".png"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "sourcePath": "installer/THIRD-PARTY-NOTICES.txt",
+      "category": "compatibility-metadata",
+      "component": "core"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplan-mainchoiceplate-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplan-mainchoiceplate-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        }
+      ],
+      "modifications": "Original tactic choice surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplan-mainchoiceplate-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplan-mainchoiceplate-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        }
+      ],
+      "modifications": "Original tactic choice surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplangamefield-ts.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplangamefield-ts.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        }
+      ],
+      "modifications": "Original field drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplangamefield.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplangamefield.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        }
+      ],
+      "modifications": "Original field drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up.png",
+          "bytes": 1134,
+          "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-right.png",
+          "bytes": 944,
+          "sha256": "97a0c961307344a350c41d848db04ab9c81d4a69804d81bac9dad4264eb8b570"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-2.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-2.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-right.png",
+          "bytes": 870,
+          "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-3.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-3.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down-right.png",
+          "bytes": 944,
+          "sha256": "ecff27bdc8c8582656019ece5c9ec2f51d2d51dafeb2747b0e1cb3a1dcc82125"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-4.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-4.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down.png",
+          "bytes": 1119,
+          "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-6.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-6.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-selected.png",
+          "bytes": 1090,
+          "sha256": "e4e2d20a0b20bd4a4ea54221953f4e132fc271d397edb7116a68c3bf93b686e5"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-7.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-7.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-right-selected.png",
+          "bytes": 867,
+          "sha256": "d94871765fe28a84a3bc1a2e5303f2d7f61487e28a7bc6d4956782169b6bb80b"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-8.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-8.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-right-selected.png",
+          "bytes": 852,
+          "sha256": "f9387724f5ffb95904ab5b4a825c68b4eb1bf072f8b8d6124600ebf547c9ba50"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-gameplan-gmplaniconcondition-9.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-gameplan-gmplaniconcondition-9.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down-right-selected.png",
+          "bytes": 900,
+          "sha256": "4270162e2cfb195bea61e0d55e9cf2f896c7cd8af2f621c0ed2528d5c390561e"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-matchmenu-matchmenu-plate-plate-4-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-matchmenu-matchmenu-plate-plate-4-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        }
+      ],
+      "modifications": "Original idle/selected menu surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-matchmenu-matchmenu-plate-plate-4-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-matchmenu-matchmenu-plate-plate-4-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        }
+      ],
+      "modifications": "Original idle/selected menu surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-pausemenu-pausemenu-plate-info.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-info.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_web_surfaces.py",
+          "bytes": 7429,
+          "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+        },
+        {
+          "path": "tools/build-wonderkid-final-ui.py",
+          "bytes": 7127,
+          "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+        }
+      ],
+      "modifications": "Original paper/ink pause panel or selected tile; final footer seam"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-3-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-3-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_web_surfaces.py",
+          "bytes": 7429,
+          "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+        },
+        {
+          "path": "tools/build-wonderkid-final-ui.py",
+          "bytes": 7127,
+          "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+        }
+      ],
+      "modifications": "Original paper/ink pause panel or selected tile; final footer seam"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-3-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-3-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_web_surfaces.py",
+          "bytes": 7429,
+          "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+        },
+        {
+          "path": "tools/build-wonderkid-final-ui.py",
+          "bytes": 7127,
+          "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+        }
+      ],
+      "modifications": "Original paper/ink pause panel or selected tile; final footer seam"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-4-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-4-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_web_surfaces.py",
+          "bytes": 7429,
+          "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+        },
+        {
+          "path": "tools/build-wonderkid-final-ui.py",
+          "bytes": 7127,
+          "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+        }
+      ],
+      "modifications": "Original paper/ink pause panel or selected tile; final footer seam"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-4-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-pausemenu-pausemenu-plate-plate-4-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_web_surfaces.py",
+          "bytes": 7429,
+          "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+        },
+        {
+          "path": "tools/build-wonderkid-final-ui.py",
+          "bytes": 7127,
+          "sha256": "bf39c02e1c3f77ba89c559b62cc10ed7ecd908679fb79ae045bb882037d337c3"
+        }
+      ],
+      "modifications": "Original paper/ink pause panel or selected tile; final footer seam"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-resultplayerstats-resultplayerstats-pitch.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-resultplayerstats-resultplayerstats-pitch.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_web_surfaces.py",
+          "bytes": 7429,
+          "sha256": "714cb815ded391f4e6092c27c5abcf6b0cb8e63b58dcb7ab8197a2cd52d4d621"
+        }
+      ],
+      "modifications": "Original field geometry, supersampled and resized"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-general-titlepressstart-tex-titlepressstart-pes-logo.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-general-titlepressstart-tex-titlepressstart-pes-logo.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-identity.py",
+          "bytes": 15003,
+          "sha256": "668b41006cc000cc5eaf22ea92f4489dd908675bc527c0bf138d34918c4d4d2e"
+        },
+        {
+          "path": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+          "bytes": 21183,
+          "sha256": "c5ed0820fcea5a5ddef38ecb47db0841d36e7c98310c4548672dd7a401d27e5c"
+        }
+      ],
+      "modifications": "Original W2027 logo on a solid color canvas"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-corner-0-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-0-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_hud.py",
+          "bytes": 13922,
+          "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+        }
+      ],
+      "modifications": "Original square panel corner drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-corner-0-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-0-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_hud.py",
+          "bytes": 13922,
+          "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+        }
+      ],
+      "modifications": "Original square panel corner drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-corner-1-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-1-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_hud.py",
+          "bytes": 13922,
+          "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+        }
+      ],
+      "modifications": "Original square panel corner drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-corner-1-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-1-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_hud.py",
+          "bytes": 13922,
+          "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+        }
+      ],
+      "modifications": "Original square panel corner drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-corner-2-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-2-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_hud.py",
+          "bytes": 13922,
+          "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+        }
+      ],
+      "modifications": "Original square panel corner drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-corner-2-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-2-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_hud.py",
+          "bytes": 13922,
+          "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+        }
+      ],
+      "modifications": "Original square panel corner drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-corner-3-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-3-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_hud.py",
+          "bytes": 13922,
+          "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+        }
+      ],
+      "modifications": "Original square panel corner drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-corner-3-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-corner-3-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_hud.py",
+          "bytes": 13922,
+          "sha256": "d45f6c39380ac3c8056f46656fa98b6d75c555f688c9681c4d2726bd0def5cc2"
+        }
+      ],
+      "modifications": "Original square panel corner drawing"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-wordmark-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-wordmark-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-identity.py",
+          "bytes": 15003,
+          "sha256": "668b41006cc000cc5eaf22ea92f4489dd908675bc527c0bf138d34918c4d4d2e"
+        },
+        {
+          "path": "branding/wonderkid-game-ui-v1/w2027/w2027-broadcast-1024.png",
+          "bytes": 29880,
+          "sha256": "590ab46092063b35dd15cdb941cd9061ff62a3778d683cbe9231340512e1fc6a"
+        }
+      ],
+      "modifications": "Fit original outlined W2027 logo"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-licence-game2dpes-wordmark-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-licence-game2dpes-wordmark-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-identity.py",
+          "bytes": 15003,
+          "sha256": "668b41006cc000cc5eaf22ea92f4489dd908675bc527c0bf138d34918c4d4d2e"
+        },
+        {
+          "path": "branding/wonderkid-game-ui-v1/w2027/w2027-broadcast-1024.png",
+          "bytes": 29880,
+          "sha256": "590ab46092063b35dd15cdb941cd9061ff62a3778d683cbe9231340512e1fc6a"
+        }
+      ],
+      "modifications": "Fit original outlined W2027 logo"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-cmnplate-cmnplatebasepopupw-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmnplate-cmnplatebasepopupw-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_common.py",
+          "bytes": 13754,
+          "sha256": "ff8d12446fbe46d00c7576bf8c15de79516a822ab8c74f961b216fc5466aa19d"
+        }
+      ],
+      "modifications": "Original flat square corner with transparent 3px inset"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-cmnplate-cmnplatechoiceareap-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmnplate-cmnplatechoiceareap-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_common.py",
+          "bytes": 13754,
+          "sha256": "ff8d12446fbe46d00c7576bf8c15de79516a822ab8c74f961b216fc5466aa19d"
+        }
+      ],
+      "modifications": "Original flat square corner with transparent 3px inset"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-cmntexture-cmnbgmbar-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmntexture-cmnbgmbar-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_music.py",
+          "bytes": 7213,
+          "sha256": "058dbc25984805cde3579568728da776a3456925b3419392cd12264bd670b0ac"
+        }
+      ],
+      "modifications": "Draw original neutral square music surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-cmntexture-cmnbgmbar-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmntexture-cmnbgmbar-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_ui_music.py",
+          "bytes": 7213,
+          "sha256": "058dbc25984805cde3579568728da776a3456925b3419392cd12264bd670b0ac"
+        }
+      ],
+      "modifications": "Draw original neutral square music surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-cmntexture-cmnheader-logo-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmntexture-cmnheader-logo-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-identity.py",
+          "bytes": 15003,
+          "sha256": "668b41006cc000cc5eaf22ea92f4489dd908675bc527c0bf138d34918c4d4d2e"
+        },
+        {
+          "path": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+          "bytes": 21183,
+          "sha256": "c5ed0820fcea5a5ddef38ecb47db0841d36e7c98310c4548672dd7a401d27e5c"
+        }
+      ],
+      "modifications": "Fit original W2027 logo into transparent canvas"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-cmntexture-cmnheader-logo-2.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-cmntexture-cmnheader-logo-2.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-identity.py",
+          "bytes": 15003,
+          "sha256": "668b41006cc000cc5eaf22ea92f4489dd908675bc527c0bf138d34918c4d4d2e"
+        },
+        {
+          "path": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+          "bytes": 21183,
+          "sha256": "c5ed0820fcea5a5ddef38ecb47db0841d36e7c98310c4548672dd7a401d27e5c"
+        }
+      ],
+      "modifications": "Fit original W2027 logo into transparent canvas"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-systembg-tex-systembgcrossfade-0-pavilion.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgcrossfade-0-pavilion.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        },
+        {
+          "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+          "bytes": 1614170,
+          "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+        }
+      ],
+      "modifications": "Aspect-preserving Lanczos fit of original generated architectural art"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-systembg-tex-systembgcrossfade-1-pavilion.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgcrossfade-1-pavilion.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        },
+        {
+          "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+          "bytes": 1614170,
+          "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+        }
+      ],
+      "modifications": "Aspect-preserving Lanczos fit of original generated architectural art"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-systembg-tex-systembgcrossfade-2-pavilion.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgcrossfade-2-pavilion.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        },
+        {
+          "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+          "bytes": 1614170,
+          "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+        }
+      ],
+      "modifications": "Aspect-preserving Lanczos fit of original generated architectural art"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-systembg-tex-systembgcrossfade-3-pavilion.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgcrossfade-3-pavilion.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        },
+        {
+          "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+          "bytes": 1614170,
+          "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+        }
+      ],
+      "modifications": "Aspect-preserving Lanczos fit of original generated architectural art"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/common-menu-system-systembg-tex-systembgdefaultmenu-pavilion.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/common-menu-system-systembg-tex-systembgdefaultmenu-pavilion.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/build-wonderkid-ui.py",
+          "bytes": 16367,
+          "sha256": "9e1f68d8ce94ae1093b2b45d58e4560badabe507d621ab90098c2fa5ad694697"
+        },
+        {
+          "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+          "bytes": 1614170,
+          "sha256": "0e55a32950ad2d04e993093722e74c91fd2cf63696562b1d10dbf44794afd71f"
+        }
+      ],
+      "modifications": "Aspect-preserving Lanczos fit of original generated architectural art"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up.png",
+          "bytes": 1134,
+          "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-right.png",
+          "bytes": 944,
+          "sha256": "97a0c961307344a350c41d848db04ab9c81d4a69804d81bac9dad4264eb8b570"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-2.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-2.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-right.png",
+          "bytes": 870,
+          "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-3.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-3.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down-right.png",
+          "bytes": 944,
+          "sha256": "ecff27bdc8c8582656019ece5c9ec2f51d2d51dafeb2747b0e1cb3a1dcc82125"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-4.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-4.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down.png",
+          "bytes": 1119,
+          "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-6.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-6.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-selected.png",
+          "bytes": 1090,
+          "sha256": "e4e2d20a0b20bd4a4ea54221953f4e132fc271d397edb7116a68c3bf93b686e5"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-7.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-7.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-right-selected.png",
+          "bytes": 867,
+          "sha256": "d94871765fe28a84a3bc1a2e5303f2d7f61487e28a7bc6d4956782169b6bb80b"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-8.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-8.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-right-selected.png",
+          "bytes": 852,
+          "sha256": "f9387724f5ffb95904ab5b4a825c68b4eb1bf072f8b8d6124600ebf547c9ba50"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconcondition-9.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconcondition-9.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down-right-selected.png",
+          "bytes": 900,
+          "sha256": "4270162e2cfb195bea61e0d55e9cf2f896c7cd8af2f621c0ed2528d5c390561e"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up.png",
+          "bytes": 1134,
+          "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-right.png",
+          "bytes": 870,
+          "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-2.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/eng-menu-system-cmnicon-cmniconconditionlarge-2.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down.png",
+          "bytes": 1119,
+          "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-clubs.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-clubs.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+          "bytes": 113004,
+          "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+        },
+        {
+          "path": "branding/wonderkid-v1/logos/on-dark/wonderkid-512.png",
+          "bytes": 13292,
+          "sha256": "ff7e1cbd13182b866537c0cb2dd5d51a3004a63ea2f2609a890573932acb39a1"
+        }
+      ],
+      "modifications": "Draw the matchday clubs surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2d-kickerselect-star-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2d-kickerselect-star-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2d-kickerselect-star-0 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2d-kickerselect-star-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2d-kickerselect-star-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2d-kickerselect-star-1 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2d-quickmemberchange-icon-in.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2d-quickmemberchange-icon-in.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up.png",
+          "bytes": 1134,
+          "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+        }
+      ],
+      "modifications": "Draw the matchday game2d-quickmemberchange-icon-in surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2d-quickmemberchange-icon-out.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2d-quickmemberchange-icon-out.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down.png",
+          "bytes": 1119,
+          "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+        }
+      ],
+      "modifications": "Draw the matchday game2d-quickmemberchange-icon-out surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2dreplay-icon-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2dreplay-icon-0 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2dreplay-icon-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2dreplay-icon-1 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2dreplay-icon-2.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-2.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2dreplay-icon-2 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2dreplay-icon-3.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-3.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2dreplay-icon-3 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2dreplay-icon-4.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-4.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2dreplay-icon-4 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2dreplay-icon-5.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-5.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2dreplay-icon-5 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-game2dreplay-icon-6.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-game2dreplay-icon-6.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday game2dreplay-icon-6 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-labels-19.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-labels-19.png",
+      "category": "barlow-raster-font",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+          "bytes": 114036,
+          "sha256": "8d06b9fba9eea0e4f4eddfc81af1f88781b0754e8648323de573e85040b59dda"
+        },
+        {
+          "path": "tools/wonderkid_matchday_type.py",
+          "bytes": 10583,
+          "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+        }
+      ],
+      "modifications": "Rasterize match labels at 19px cap height"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-labels-34.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-labels-34.png",
+      "category": "barlow-raster-font",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+          "bytes": 114036,
+          "sha256": "8d06b9fba9eea0e4f4eddfc81af1f88781b0754e8648323de573e85040b59dda"
+        },
+        {
+          "path": "tools/wonderkid_matchday_type.py",
+          "bytes": 10583,
+          "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+        }
+      ],
+      "modifications": "Rasterize match labels at 34px cap height"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-labels-65.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-labels-65.png",
+      "category": "barlow-raster-font",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "installer/brand/BarlowSemiCondensed-SemiBoldItalic.ttf",
+          "bytes": 114036,
+          "sha256": "8d06b9fba9eea0e4f4eddfc81af1f88781b0754e8648323de573e85040b59dda"
+        },
+        {
+          "path": "tools/wonderkid_matchday_type.py",
+          "bytes": 10583,
+          "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+        }
+      ],
+      "modifications": "Rasterize match labels at 65px cap height"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-lineup.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-lineup.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+          "bytes": 113004,
+          "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+        }
+      ],
+      "modifications": "Draw the matchday lineup surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-menu-highlight.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-highlight.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday menu-highlight surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-menu-matchcancel.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-matchcancel.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday menu-matchcancel surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-menu-playerrecord.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-playerrecord.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday menu-playerrecord surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-menu-replay.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-replay.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday menu-replay surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-menu-totopmenu.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-menu-totopmenu.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday menu-totopmenu surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-pausemenu-iconchange-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-pausemenu-iconchange-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up.png",
+          "bytes": 1134,
+          "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+        }
+      ],
+      "modifications": "Draw the matchday pausemenu-iconchange-0 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-pausemenu-iconchange-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-pausemenu-iconchange-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down.png",
+          "bytes": 1119,
+          "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+        }
+      ],
+      "modifications": "Draw the matchday pausemenu-iconchange-1 surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-player.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-player.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        }
+      ],
+      "modifications": "Draw the matchday player surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-studio-panel.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-studio-panel.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-game-ui-v1/match-summary-dots.png",
+          "bytes": 68689,
+          "sha256": "854492c902a05464800414e632c77b1d2f8a0a89af752e67d61adfacc2ee10ea"
+        }
+      ],
+      "modifications": "Draw the matchday studio-panel surface"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/matchday-type.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/matchday-type.png",
+      "category": "barlow-raster-font",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+          "bytes": 113004,
+          "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+        },
+        {
+          "path": "tools/wonderkid_matchday_type.py",
+          "bytes": 10583,
+          "sha256": "3b0eb00ad6cecba2deae1da7f8157509dbdc624d3176f6bda6d1285e026bfe3c"
+        }
+      ],
+      "modifications": "Rasterize the Wonderkid display face for native match typography"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up.png",
+          "bytes": 1134,
+          "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-right.png",
+          "bytes": 944,
+          "sha256": "97a0c961307344a350c41d848db04ab9c81d4a69804d81bac9dad4264eb8b570"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-2.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-2.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-right.png",
+          "bytes": 870,
+          "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-3.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-3.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down-right.png",
+          "bytes": 944,
+          "sha256": "ecff27bdc8c8582656019ece5c9ec2f51d2d51dafeb2747b0e1cb3a1dcc82125"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-4.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-4.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down.png",
+          "bytes": 1119,
+          "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-6.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-6.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-selected.png",
+          "bytes": 1090,
+          "sha256": "e4e2d20a0b20bd4a4ea54221953f4e132fc271d397edb7116a68c3bf93b686e5"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-7.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-7.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up-right-selected.png",
+          "bytes": 867,
+          "sha256": "d94871765fe28a84a3bc1a2e5303f2d7f61487e28a7bc6d4956782169b6bb80b"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-8.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-8.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-right-selected.png",
+          "bytes": 852,
+          "sha256": "f9387724f5ffb95904ab5b4a825c68b4eb1bf072f8b8d6124600ebf547c9ba50"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconcondition-9.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconcondition-9.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down-right-selected.png",
+          "bytes": 900,
+          "sha256": "4270162e2cfb195bea61e0d55e9cf2f896c7cd8af2f621c0ed2528d5c390561e"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-0.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-0.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-up.png",
+          "bytes": 1134,
+          "sha256": "364a1d577ab3d8006a36c45b89707f429b070a0ba84db677902badbec9add310"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-1.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-1.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-right.png",
+          "bytes": 870,
+          "sha256": "929a1d2de267f55322b88c54fdb0f306ca58ee4ba93c1dcada281f6cfe881585"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-2.png",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/artwork/tur-menu-system-cmnicon-cmniconconditionlarge-2.png",
+      "category": "original-native-art",
+      "component": "core",
+      "inputs": [
+        {
+          "path": "tools/wonderkid_matchday_art.py",
+          "bytes": 18262,
+          "sha256": "8389356d1a4da5513ea20e6eaa655811b7ca1caa60641c540cb6296d9b13315f"
+        },
+        {
+          "path": "branding/wonderkid-discord/form-down.png",
+          "bytes": 1119,
+          "sha256": "4e82a9bc4ac99f4fd6a2fb378493a8734934257f539e1c190708bf00b6ea7127"
+        }
+      ],
+      "modifications": "Fit the Discord performance arrow to its native form slot"
+    },
+    {
+      "path": "assets/wonderkid-ui/manifest.json",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/manifest.json",
+      "category": "local-generation-recipe",
+      "component": "core"
+    },
+    {
+      "path": "assets/wonderkid-ui/recipe.json",
+      "sourcePath": "integrations/wonderkid-ui/local-recipe/recipe.json",
+      "category": "local-generation-recipe",
+      "component": "core"
+    },
+    {
+      "path": "connector.mjs",
+      "sourcePath": "connector.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "dependency-provenance.json",
+      "sourcePath": "installer/dependency-provenance.json",
+      "category": "compatibility-metadata",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-career.lua",
+      "sourcePath": "integrations/sider/wonderkid-career.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-celebration.lua",
+      "sourcePath": "integrations/sider/wonderkid-celebration.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-diagnostics.lua",
+      "sourcePath": "integrations/sider/wonderkid-diagnostics.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-dispatch.lua",
+      "sourcePath": "integrations/sider/wonderkid-direct-dispatch.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-match.lua",
+      "sourcePath": "integrations/sider/wonderkid-direct-match.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-side.lua",
+      "sourcePath": "integrations/sider/wonderkid-direct-side.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-teams.lua",
+      "sourcePath": "integrations/sider/wonderkid-direct-teams.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-direct-top.lua",
+      "sourcePath": "integrations/sider/wonderkid-direct-top.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-edit-isolation.lua",
+      "sourcePath": "integrations/sider/wonderkid-edit-isolation.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-emotion-probe.lua",
+      "sourcePath": "integrations/sider/wonderkid-emotion-probe.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-fixed-player.lua",
+      "sourcePath": "integrations/sider/wonderkid-fixed-player.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-game-profile.lua",
+      "sourcePath": "integrations/sider/wonderkid-game-profile.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-kickoff-exit.lua",
+      "sourcePath": "integrations/sider/wonderkid-kickoff-exit.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-match-roles.lua",
+      "sourcePath": "integrations/sider/wonderkid-match-roles.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-mental.lua",
+      "sourcePath": "integrations/sider/wonderkid-mental.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-menu-input.lua",
+      "sourcePath": "integrations/sider/wonderkid-menu-input.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-menu-native.lua",
+      "sourcePath": "integrations/sider/wonderkid-menu-native.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-menu-navigation.lua",
+      "sourcePath": "integrations/sider/wonderkid-menu-navigation.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-native-stats.lua",
+      "sourcePath": "integrations/sider/wonderkid-native-stats.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-performance.lua",
+      "sourcePath": "integrations/sider/wonderkid-performance.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-position-tracking.lua",
+      "sourcePath": "integrations/sider/wonderkid-position-tracking.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-startup-flow.lua",
+      "sourcePath": "integrations/sider/wonderkid-startup-flow.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-startup-logo-native.lua",
+      "sourcePath": "integrations/sider/wonderkid-startup-logo-native.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-startup-native.lua",
+      "sourcePath": "integrations/sider/wonderkid-startup-native.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-team-commentary.lua",
+      "sourcePath": "integrations/sider/wonderkid-team-commentary.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-ui-heatmap.lua",
+      "sourcePath": "integrations/sider/wonderkid-ui-heatmap.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-ui.lua",
+      "sourcePath": "integrations/sider/wonderkid-ui.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-web-heatmap-field.lua",
+      "sourcePath": "integrations/sider/wonderkid-web-heatmap-field.lua",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "licenses/dependency-source-notes.txt",
+      "sourcePath": "installer/licenses/dependency-source-notes.txt",
+      "category": "compatibility-metadata",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-0c307ed03aab-128.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-0c307ed03aab-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-0c307ed03aab-256.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-0c307ed03aab-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-0c307ed03aab-512.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-0c307ed03aab-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-3bcecd69ae74-128.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-3bcecd69ae74-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-3bcecd69ae74-256.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-3bcecd69ae74-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-3bcecd69ae74-512.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-3bcecd69ae74-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-87116a14be82-128.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-87116a14be82-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-87116a14be82-256.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-87116a14be82-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-87116a14be82-512.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-87116a14be82-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-9d65bcf503ed-128.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-9d65bcf503ed-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-9d65bcf503ed-256.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-9d65bcf503ed-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-9d65bcf503ed-512.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-9d65bcf503ed-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-e5217071b998-128.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-e5217071b998-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-e5217071b998-256.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-e5217071b998-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/bogaz-e5217071b998-512.png",
+      "sourcePath": "src/bridge/assets/crests/bogaz-e5217071b998-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-28e3d28d6e7b-128.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-28e3d28d6e7b-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-28e3d28d6e7b-256.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-28e3d28d6e7b-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-28e3d28d6e7b-512.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-28e3d28d6e7b-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-2ae538210e41-128.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-2ae538210e41-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-2ae538210e41-256.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-2ae538210e41-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-2ae538210e41-512.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-2ae538210e41-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-79ddb64aed5c-128.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-79ddb64aed5c-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-79ddb64aed5c-256.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-79ddb64aed5c-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-79ddb64aed5c-512.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-79ddb64aed5c-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-ad09c4d0e939-128.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-ad09c4d0e939-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-ad09c4d0e939-256.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-ad09c4d0e939-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-ad09c4d0e939-512.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-ad09c4d0e939-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-fc5795006b24-128.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-fc5795006b24-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-fc5795006b24-256.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-fc5795006b24-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/cinar-fc5795006b24-512.png",
+      "sourcePath": "src/bridge/assets/crests/cinar-fc5795006b24-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-5ec388b2ee52-128.png",
+      "sourcePath": "src/bridge/assets/crests/demir-5ec388b2ee52-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-5ec388b2ee52-256.png",
+      "sourcePath": "src/bridge/assets/crests/demir-5ec388b2ee52-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-5ec388b2ee52-512.png",
+      "sourcePath": "src/bridge/assets/crests/demir-5ec388b2ee52-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-ad732c0370a3-128.png",
+      "sourcePath": "src/bridge/assets/crests/demir-ad732c0370a3-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-ad732c0370a3-256.png",
+      "sourcePath": "src/bridge/assets/crests/demir-ad732c0370a3-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-ad732c0370a3-512.png",
+      "sourcePath": "src/bridge/assets/crests/demir-ad732c0370a3-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-c0378a5aecc6-128.png",
+      "sourcePath": "src/bridge/assets/crests/demir-c0378a5aecc6-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-c0378a5aecc6-256.png",
+      "sourcePath": "src/bridge/assets/crests/demir-c0378a5aecc6-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-c0378a5aecc6-512.png",
+      "sourcePath": "src/bridge/assets/crests/demir-c0378a5aecc6-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d310d554ea8b-128.png",
+      "sourcePath": "src/bridge/assets/crests/demir-d310d554ea8b-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d310d554ea8b-256.png",
+      "sourcePath": "src/bridge/assets/crests/demir-d310d554ea8b-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d310d554ea8b-512.png",
+      "sourcePath": "src/bridge/assets/crests/demir-d310d554ea8b-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d6a04ddf9270-128.png",
+      "sourcePath": "src/bridge/assets/crests/demir-d6a04ddf9270-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d6a04ddf9270-256.png",
+      "sourcePath": "src/bridge/assets/crests/demir-d6a04ddf9270-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/demir-d6a04ddf9270-512.png",
+      "sourcePath": "src/bridge/assets/crests/demir-d6a04ddf9270-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-01b62ee74fb9-128.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-01b62ee74fb9-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-01b62ee74fb9-256.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-01b62ee74fb9-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-01b62ee74fb9-512.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-01b62ee74fb9-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-128.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-256.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-512.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-4e7fe9cd1cd8-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-6a575c38174b-128.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-6a575c38174b-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-6a575c38174b-256.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-6a575c38174b-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-6a575c38174b-512.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-6a575c38174b-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-bfa7ac4d834a-128.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-bfa7ac4d834a-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-bfa7ac4d834a-256.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-bfa7ac4d834a-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-bfa7ac4d834a-512.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-bfa7ac4d834a-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-f822b58aaeb7-128.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-f822b58aaeb7-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-f822b58aaeb7-256.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-f822b58aaeb7-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/korfez-f822b58aaeb7-512.png",
+      "sourcePath": "src/bridge/assets/crests/korfez-f822b58aaeb7-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-5b1c461e893a-128.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-5b1c461e893a-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-5b1c461e893a-256.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-5b1c461e893a-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-5b1c461e893a-512.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-5b1c461e893a-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-6e6da3b95c56-128.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-6e6da3b95c56-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-6e6da3b95c56-256.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-6e6da3b95c56-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-6e6da3b95c56-512.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-6e6da3b95c56-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-8a250e957863-128.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-8a250e957863-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-8a250e957863-256.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-8a250e957863-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-8a250e957863-512.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-8a250e957863-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-cc31d129d1f4-128.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-cc31d129d1f4-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-cc31d129d1f4-256.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-cc31d129d1f4-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-cc31d129d1f4-512.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-cc31d129d1f4-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-e02b61e039ec-128.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-e02b61e039ec-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-e02b61e039ec-256.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-e02b61e039ec-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/kuzey-e02b61e039ec-512.png",
+      "sourcePath": "src/bridge/assets/crests/kuzey-e02b61e039ec-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-053e09d7ec00-128.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-053e09d7ec00-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-053e09d7ec00-256.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-053e09d7ec00-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-053e09d7ec00-512.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-053e09d7ec00-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-60416991147b-128.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-60416991147b-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-60416991147b-256.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-60416991147b-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-60416991147b-512.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-60416991147b-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-9e60648a4326-128.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-9e60648a4326-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-9e60648a4326-256.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-9e60648a4326-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-9e60648a4326-512.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-9e60648a4326-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-eebbc39ef691-128.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-eebbc39ef691-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-eebbc39ef691-256.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-eebbc39ef691-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-eebbc39ef691-512.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-eebbc39ef691-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-fa3cd8787359-128.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-fa3cd8787359-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-fa3cd8787359-256.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-fa3cd8787359-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/ovakent-fa3cd8787359-512.png",
+      "sourcePath": "src/bridge/assets/crests/ovakent-fa3cd8787359-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-4f40095c2b41-128.png",
+      "sourcePath": "src/bridge/assets/crests/toros-4f40095c2b41-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-4f40095c2b41-256.png",
+      "sourcePath": "src/bridge/assets/crests/toros-4f40095c2b41-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-4f40095c2b41-512.png",
+      "sourcePath": "src/bridge/assets/crests/toros-4f40095c2b41-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-769e6151b962-128.png",
+      "sourcePath": "src/bridge/assets/crests/toros-769e6151b962-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-769e6151b962-256.png",
+      "sourcePath": "src/bridge/assets/crests/toros-769e6151b962-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-769e6151b962-512.png",
+      "sourcePath": "src/bridge/assets/crests/toros-769e6151b962-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-90d798a1b259-128.png",
+      "sourcePath": "src/bridge/assets/crests/toros-90d798a1b259-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-90d798a1b259-256.png",
+      "sourcePath": "src/bridge/assets/crests/toros-90d798a1b259-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-90d798a1b259-512.png",
+      "sourcePath": "src/bridge/assets/crests/toros-90d798a1b259-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-d84787731e62-128.png",
+      "sourcePath": "src/bridge/assets/crests/toros-d84787731e62-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-d84787731e62-256.png",
+      "sourcePath": "src/bridge/assets/crests/toros-d84787731e62-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-d84787731e62-512.png",
+      "sourcePath": "src/bridge/assets/crests/toros-d84787731e62-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-ddd90fbd6146-128.png",
+      "sourcePath": "src/bridge/assets/crests/toros-ddd90fbd6146-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-ddd90fbd6146-256.png",
+      "sourcePath": "src/bridge/assets/crests/toros-ddd90fbd6146-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/toros-ddd90fbd6146-512.png",
+      "sourcePath": "src/bridge/assets/crests/toros-ddd90fbd6146-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-2a8c0c46b139-128.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-2a8c0c46b139-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-2a8c0c46b139-256.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-2a8c0c46b139-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-2a8c0c46b139-512.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-2a8c0c46b139-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-83aef1191eef-128.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-83aef1191eef-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-83aef1191eef-256.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-83aef1191eef-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-83aef1191eef-512.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-83aef1191eef-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-85141d231139-128.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-85141d231139-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-85141d231139-256.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-85141d231139-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-85141d231139-512.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-85141d231139-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-cb01301e50b3-128.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-cb01301e50b3-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-cb01301e50b3-256.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-cb01301e50b3-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-cb01301e50b3-512.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-cb01301e50b3-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-ccb3ab05518a-128.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-ccb3ab05518a-128.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-ccb3ab05518a-256.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-ccb3ab05518a-256.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/crests/yalikent-ccb3ab05518a-512.png",
+      "sourcePath": "src/bridge/assets/crests/yalikent-ccb3ab05518a-512.png",
+      "category": "project-crest-art",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/assets/match-visuals.json",
+      "sourcePath": "src/bridge/assets/match-visuals.json",
+      "category": "compatibility-metadata",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/delivered-match-plan.mjs",
+      "sourcePath": "src/bridge/delivered-match-plan.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/direct-match.mjs",
+      "sourcePath": "src/bridge/direct-match.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/fl27-local-native-source.json",
+      "sourcePath": "src/bridge/fl27-local-native-source.json",
+      "category": "compatibility-metadata",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/fl27-local-native-source.mjs",
+      "sourcePath": "src/bridge/fl27-local-native-source.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/fl27-window-exit.py",
+      "sourcePath": "src/bridge/fl27-window-exit.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/football-life-appearance.mjs",
+      "sourcePath": "src/bridge/football-life-appearance.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/football-life-commentary-loader.mjs",
+      "sourcePath": "src/bridge/football-life-commentary-loader.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/football-life-commentary.mjs",
+      "sourcePath": "src/bridge/football-life-commentary.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/football-life-crests.mjs",
+      "sourcePath": "src/bridge/football-life-crests.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/football-life-database.mjs",
+      "sourcePath": "src/bridge/football-life-database.mjs",
+      "category": "mixed-football-life-database",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/football-life-kits.mjs",
+      "sourcePath": "src/bridge/football-life-kits.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/executable-identity.mjs",
+      "sourcePath": "src/bridge/executable-identity.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/game-profiles.mjs",
+      "sourcePath": "src/bridge/game-profiles.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/native-football-life.mjs",
+      "sourcePath": "src/bridge/native-football-life.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/native-player-fields.mjs",
+      "sourcePath": "src/bridge/native-player-fields.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/native-protocol.mjs",
+      "sourcePath": "src/bridge/native-protocol.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/stadiums.mjs",
+      "sourcePath": "src/bridge/stadiums.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/startup-flow.mjs",
+      "sourcePath": "src/bridge/startup-flow.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/wonderkid-ui-local.mjs",
+      "sourcePath": "src/bridge/wonderkid-ui-local.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/bridge/wonderkid-ui.mjs",
+      "sourcePath": "src/bridge/wonderkid-ui.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/auth.mjs",
+      "sourcePath": "src/connector/auth.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/credentials.mjs",
+      "sourcePath": "src/connector/credentials.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/features.mjs",
+      "sourcePath": "src/connector/features.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/host.mjs",
+      "sourcePath": "src/connector/host.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/install-tracker.mjs",
+      "sourcePath": "src/connector/install-tracker.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/local-ui.mjs",
+      "sourcePath": "src/connector/local-ui.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/native-adapter.mjs",
+      "sourcePath": "src/connector/native-adapter.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/runtime.mjs",
+      "sourcePath": "src/connector/runtime.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/storage.mjs",
+      "sourcePath": "src/connector/storage.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/connector/transport.mjs",
+      "sourcePath": "src/connector/transport.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/shared/connector-match-context.mjs",
+      "sourcePath": "src/shared/connector-match-context.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/shared/customization-values.mjs",
+      "sourcePath": "src/shared/customization-values.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/shared/match-capture-fields.mjs",
+      "sourcePath": "src/shared/match-capture-fields.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/shared/platform-protocol.mjs",
+      "sourcePath": "src/shared/platform-protocol.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/shared/player-appearance.mjs",
+      "sourcePath": "src/shared/player-appearance.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/shared/player-customization.mjs",
+      "sourcePath": "src/shared/player-customization.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "src/shared/windows-folder-picker.mjs",
+      "sourcePath": "src/shared/windows-folder-picker.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/connector/installer-maintenance.mjs",
+      "sourcePath": "tools/connector/installer-maintenance.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/connector/retired-web-modules.json",
+      "sourcePath": "tools/connector/retired-web-modules.json",
+      "category": "compatibility-metadata",
+      "component": "core"
+    },
+    {
+      "path": "tools/connector/ui-runtime.lock.json",
+      "sourcePath": "tools/connector/ui-runtime.lock.json",
+      "category": "compatibility-metadata",
+      "component": "core"
+    },
+    {
+      "path": "tools/connector/verify-installed-package.mjs",
+      "sourcePath": "tools/connector/verify-installed-package.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/extract-football-life-appearance.py",
+      "sourcePath": "tools/extract-football-life-appearance.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/extract-football-life-commentary.py",
+      "sourcePath": "tools/extract-football-life-commentary.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/extract-football-life-kits.py",
+      "sourcePath": "tools/extract-football-life-kits.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/extract-football-life.py",
+      "sourcePath": "tools/extract-football-life.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/extract-startup-flow.py",
+      "sourcePath": "tools/extract-startup-flow.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/lib/native-highlight-runtime.mjs",
+      "sourcePath": "tools/lib/native-highlight-runtime.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/native-highlight-runtime.lock.json",
+      "sourcePath": "tools/native-highlight-runtime.lock.json",
+      "category": "compatibility-metadata",
+      "component": "core"
+    },
+    {
+      "path": "tools/runtime-wonderkid-ui.py",
+      "sourcePath": "tools/runtime-wonderkid-ui.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_local_recipe.py",
+      "sourcePath": "tools/wonderkid_local_recipe.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_local_source.py",
+      "sourcePath": "tools/wonderkid_local_source.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_matchday_layout.py",
+      "sourcePath": "tools/wonderkid_matchday_layout.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_matchday_tips.py",
+      "sourcePath": "tools/wonderkid_matchday_tips.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_matchday_type.py",
+      "sourcePath": "tools/wonderkid_matchday_type.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_scoreboard_crests.py",
+      "sourcePath": "tools/wonderkid_scoreboard_crests.py",
+      "category": "project-implementation",
+      "modifications": "Uses the installed game's native HUD and request-owned club artwork. The installer ships only the converter source.",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_ui_common.py",
+      "sourcePath": "tools/wonderkid_ui_common.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_ui_footer.py",
+      "sourcePath": "tools/wonderkid_ui_footer.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/wonderkid_ui_pause_selection.py",
+      "sourcePath": "tools/wonderkid_ui_pause_selection.py",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "integrations/sider/wonderkid-game-plan.lua",
+      "sourcePath": "integrations/sider/wonderkid-game-plan.lua",
+      "category": "project-implementation",
+      "evidence": [
+        "docs/won5-game-plan-spectator.md",
+        "https://linear.app/merteraslan/issue/WON-5"
+      ]
+    }
+  ],
+  "generatedFiles": [
+    {
+      "path": "Wonderkid Connector.exe",
+      "category": "generated-application",
+      "inputPaths": [
+        "tools/connector/build-package.mjs",
+        "tools/connector/Build-ConnectorExecutables.ps1",
+        "installer/WonderkidConnector.cs",
+        "installer/brand/BarlowCondensed-ExtraBoldItalic.ttf",
+        "installer/brand/wordmark-on-dark.png",
+        "branding/wonderkid-v1/windows/wonderkid.ico"
+      ]
+    },
+    {
+      "path": "runtime/WonderkidSessionHelper.exe",
+      "category": "generated-application",
+      "inputPaths": [
+        "tools/connector/build-package.mjs",
+        "tools/connector/Build-ConnectorExecutables.ps1",
+        "installer/WonderkidCredential.cs"
+      ]
+    },
+    {
+      "path": "connector-config.json",
+      "category": "generated-application",
+      "inputPaths": [
+        "tools/connector/build-package.mjs"
+      ]
+    },
+    {
+      "path": "runtime/python/python312._pth",
+      "category": "generated-application",
+      "inputPaths": [
+        "tools/connector/build-package.mjs",
+        "tools/connector/ui-runtime.lock.json"
+      ]
+    },
+    {
+      "path": "runtime/python/runtime.json",
+      "category": "generated-application",
+      "component": "core",
+      "inputPaths": [
+        "tools/connector/build-package.mjs",
+        "tools/native-highlight-runtime.lock.json",
+        "tools/connector/ui-runtime.lock.json",
+        "runtime/python/runtime.json"
+      ]
+    }
+  ],
+  "buildInputs": [
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/selected/excellent-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/selected/excellent-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/selected/good-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/selected/good-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/selected/normal-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/selected/normal-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/selected/poor-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/selected/poor-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/bad-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/square/bad-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/excellent-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/square/excellent-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/good-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/square/good-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/normal-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/square/normal-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/forms/square/poor-512.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/forms/square/poor-512.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/w2027/w2027-broadcast-1024.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/w2027/w2027-broadcast-1024.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+      "sourcePath": "branding/wonderkid-game-ui-v1/w2027/w2027-plain-1024.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "branding/wonderkid-v1/windows/wonderkid.ico",
+      "sourcePath": "branding/wonderkid-v1/windows/wonderkid.ico",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "installer/brand/wizard-life.bmp",
+      "sourcePath": "installer/brand/wizard-life.bmp",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "installer/brand/wizard-wordmark.bmp",
+      "sourcePath": "installer/brand/wizard-wordmark.bmp",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "installer/brand/wordmark-on-dark.png",
+      "sourcePath": "installer/brand/wordmark-on-dark.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "installer/build-brand-artwork.py",
+      "sourcePath": "installer/build-brand-artwork.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "installer/dependency-provenance.json",
+      "sourcePath": "installer/dependency-provenance.json",
+      "category": "build-control"
+    },
+    {
+      "path": "installer/distribution-policy.json",
+      "sourcePath": "installer/distribution-policy.json",
+      "category": "build-control"
+    },
+    {
+      "path": "installer/online-runtime-info.txt",
+      "sourcePath": "installer/online-runtime-info.txt",
+      "category": "build-control"
+    },
+    {
+      "path": "installer/Wonderkid.iss",
+      "sourcePath": "installer/Wonderkid.iss",
+      "category": "build-control"
+    },
+    {
+      "path": "installer/WonderkidConnector.cs",
+      "sourcePath": "installer/WonderkidConnector.cs",
+      "category": "project-implementation"
+    },
+    {
+      "path": "installer/WonderkidCredential.cs",
+      "sourcePath": "installer/WonderkidCredential.cs",
+      "category": "project-implementation"
+    },
+    {
+      "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+      "sourcePath": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.png",
+      "category": "project-brand-art"
+    },
+    {
+      "path": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.prompt.txt",
+      "sourcePath": "integrations/wonderkid-ui/artwork/pavilion-v3-header-safe.prompt.txt",
+      "category": "build-control"
+    },
+    {
+      "path": "runtime/python/runtime.json",
+      "sourcePath": "runtime/python/runtime.json",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/build-wonderkid-final-ui.py",
+      "sourcePath": "tools/build-wonderkid-final-ui.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "tools/build-wonderkid-identity.py",
+      "sourcePath": "tools/build-wonderkid-identity.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "tools/build-wonderkid-local-recipe.py",
+      "sourcePath": "tools/build-wonderkid-local-recipe.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "tools/build-wonderkid-ui.py",
+      "sourcePath": "tools/build-wonderkid-ui.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "tools/connector/Build-ConnectorExecutables.ps1",
+      "sourcePath": "tools/connector/Build-ConnectorExecutables.ps1",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/build-installer.ps1",
+      "sourcePath": "tools/connector/build-installer.ps1",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/prepare-toolchain.ps1",
+      "sourcePath": "tools/connector/prepare-toolchain.ps1",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/build-package.mjs",
+      "sourcePath": "tools/connector/build-package.mjs",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/distribution-guard.mjs",
+      "sourcePath": "tools/connector/distribution-guard.mjs",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/distribution-provenance.mjs",
+      "sourcePath": "tools/connector/distribution-provenance.mjs",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/freeze-distribution-inputs.mjs",
+      "sourcePath": "tools/connector/freeze-distribution-inputs.mjs",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/installer-inputs.mjs",
+      "sourcePath": "tools/connector/installer-inputs.mjs",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/package-imports.mjs",
+      "sourcePath": "tools/connector/package-imports.mjs",
+      "category": "project-implementation",
+      "component": "core"
+    },
+    {
+      "path": "tools/connector/runtime.lock.json",
+      "sourcePath": "tools/connector/runtime.lock.json",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/ui-runtime.lock.json",
+      "sourcePath": "tools/connector/ui-runtime.lock.json",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/connector/verify-distribution-installer.mjs",
+      "sourcePath": "tools/connector/verify-distribution-installer.mjs",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/native-highlight-runtime.lock.json",
+      "sourcePath": "tools/native-highlight-runtime.lock.json",
+      "category": "build-control"
+    },
+    {
+      "path": "tools/wonderkid_matchday_art.py",
+      "sourcePath": "tools/wonderkid_matchday_art.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "tools/wonderkid_ui_common.py",
+      "sourcePath": "tools/wonderkid_ui_common.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "tools/wonderkid_ui_hud.py",
+      "sourcePath": "tools/wonderkid_ui_hud.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "tools/wonderkid_ui_music.py",
+      "sourcePath": "tools/wonderkid_ui_music.py",
+      "category": "project-implementation"
+    },
+    {
+      "path": "tools/wonderkid_ui_web_surfaces.py",
+      "sourcePath": "tools/wonderkid_ui_web_surfaces.py",
+      "category": "project-implementation"
+    }
+  ],
+  "buildTools": [
+    {
+      "name": "Microsoft.Net.Compilers.Toolset",
+      "path": ".local/connector-exe-toolchain/compiler/tasks/net472/csc.exe",
+      "version": "4.14.0",
+      "sha256": "2dc1461b1a6e95be9c1beceb4b263141b7bb90e704029344a0c2d1a5693d9007",
+      "producers": [
+        "csc-launcher",
+        "csc-credential"
+      ],
+      "source": "installer/dependency-provenance.json",
+      "modifications": "None; local build tool executable is not included as an installer payload.",
+      "derivedFromUserInstallation": false,
+      "distributionRightsBasis": "Build-time use of the reviewed tool; no permission for processed game data or tool redistribution is inferred.",
+      "license": "Microsoft.Net.Compilers.Toolset and .NET Framework reference assembly terms. Build tools only."
+    },
+    {
+      "name": "Official Node.js",
+      "path": ".local/connector-build-tools/official-node-v24.22.1/node-v24.22.1-win-x64/node.exe",
+      "version": "24.22.1",
+      "sha256": "d702daa815eabbff763c7d3808e235cf031cf2ca70211b56847bc72f51e240e5",
+      "producers": [
+        "connector-config",
+        "python-search-path",
+        "python-runtime-manifest"
+      ],
+      "source": "tools/connector/runtime.lock.json",
+      "modifications": "None; local build tool executable is not included as an installer payload.",
+      "derivedFromUserInstallation": false,
+      "distributionRightsBasis": "Build-time use of the reviewed tool; no permission for processed game data or tool redistribution is inferred.",
+      "license": "MIT and bundled Node.js third-party notices"
+    },
+    {
+      "name": "Inno Setup Compiler",
+      "path": ".local/connector-build-tools/inno-7.1.1/ISCC.exe",
+      "version": "7.1.1",
+      "sha256": "e0f9f1dc32032650c6629f6dee41eb6d20ba140e4e3c07c25d8a24f9ba781644",
+      "producers": [
+        "inno-installer"
+      ],
+      "source": "tools/connector/runtime.lock.json",
+      "modifications": "None; local build tool executable is not included as an installer payload.",
+      "derivedFromUserInstallation": false,
+      "distributionRightsBasis": "Build-time use of the reviewed tool; no permission for processed game data or tool redistribution is inferred.",
+      "license": "Inno Setup License (official 7.1.1 compiler, not redistributed)"
+    }
+  ]
+}

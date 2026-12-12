@@ -1,0 +1,68 @@
+Wonderkid Connector — third-party components and distribution scope
+Applies to Wonderkid Connector v0.1.11 for Windows.
+
+This installer includes the official Node.js 24.22.1 Windows runtime and
+Python 3.12.10 embedded runtime. Their copyright and license notices are
+installed in runtime/node/LICENSE and runtime/python/LICENSE.txt.
+
+The CPK reader retains its upstream MIT license in tools/vendor/cpk.
+
+Current local menu format algorithms explicitly adopt DragonMinded/bemaniutils
+revision 1e66fcd780afb3088ce8e78c88615a143db492ee. Its complete Unlicense is in
+licenses/bemaniutils-Unlicense.txt. Exact source-function differences and
+unchanged generated native output hashes document the current implementation.
+Local Pillow decoding, strict bounds and
+append-only operations are described separately. The upstream README's purpose
+guidance is retained separately from its license. No affiliation with or
+endorsement by DragonMinded/bemaniutils is claimed. None of these tool-code
+permissions licenses the game data processed by the tools.
+
+Pillow 13.0.0 is included for local menu-image conversion. The exact
+CPython 3.12 Windows x64 wheel is listed in dependency-provenance.json.
+Pillow uses the MIT-CMU license; its complete bundled-library notices and
+upstream SBOM are retained in runtime/python/ui-packages/
+pillow-13.0.0.dist-info/licenses/LICENSE and pillow-13.0.0.dist-info/sboms/.
+Pillow's license does not license the user's game-derived image outputs.
+Parts of this software are copyright (C) 1996-2026 The FreeType Project
+(https://freetype.org). All rights reserved. The FreeType License is used.
+This software is based in part on the work of the Independent JPEG Group.
+
+The installer provides the core Connector. Upgrades preserve previously saved
+recordings and careers.
+
+This package supplies conversion code, patch instructions and selected
+Wonderkid artwork. To play a match using Connector, install a supported
+version of SmokePatch Football Life 27 separately. Connector reads the base
+menu and flow data from that installation and generates the files on your
+computer. Browser simulation can be played without installing either program.
+Ready-made game-derived menu/flow payloads are not
+approved distribution inputs. The final artifact's checked provenance
+manifest defines its actual contents.
+Neither a tool license, this notice nor local generation grants additional
+rights to the underlying game content.
+
+Wonderkid is an independent project and is not affiliated with, sponsored,
+approved or endorsed by Konami, SmokePatch or New Star Games. Product names
+identify compatibility or historical references; they do not imply an
+official partnership. Third-party names and marks remain with their owners.
+
+Barlow Condensed ExtraBold Italic and Barlow Semi Condensed SemiBold Italic
+(including the rasterized match label sheets) are Copyright 2017 The Barlow Project
+Authors (https://github.com/jpt/barlow), licensed under the SIL Open Font
+License 1.1. Its unmodified TTF is embedded for private native headings; its
+WOFF2 is served only from the local Connector. Neither font is installed
+system-wide. The full license is installed as licenses/Barlow-OFL.txt and
+public/assets/fonts/OFL.txt.
+
+Some static Wonderkid wordmark artwork was rendered from the Windows
+Bahnschrift font as a fixed word/phrase graphic. It is not a reusable font
+or glyph atlas, and no Bahnschrift font file is distributed. The basis is
+Microsoft's Windows-font output/logo guidance, subject to its conditions;
+this is distinct from the Barlow OFL and does not license font redistribution:
+https://learn.microsoft.com/en-us/typography/fonts/font-faq
+
+The installer is built with Inno Setup 7.1.1. Original Inno Setup copyright
+and website identification are retained. Its license is available at
+https://jrsoftware.org/files/is/license.txt. The separate GPL Innounp console
+tool used to inspect the final installer is a build/audit tool and is not
+part of the Wonderkid application payload.
